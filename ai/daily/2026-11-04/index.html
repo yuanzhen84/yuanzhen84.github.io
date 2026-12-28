@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>2026-11-04｜日报｜推理策略能否从执行结果中学到经验？ · 朕有话说</title>
+  <meta name="description" content="Agent 正在成为企业 AI 的主要增长动力，AI Coding 进入工程化竞争阶段。8 条精选资讯、Strategist 深度研究与研发实践启示。">
+  <link rel="canonical" href="https://yuanzhen84.github.io/ai/daily/2026-11-04/">
+  <meta property="og:site_name" content="朕有话说">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="2026-11-04｜日报｜推理策略能否从执行结果中学到经验？ · 朕有话说">
+  <meta property="og:description" content="Agent 正在成为企业 AI 的主要增长动力，AI Coding 进入工程化竞争阶段。8 条精选资讯、Strategist 深度研究与研发实践启示。">
+  <meta property="og:url" content="https://yuanzhen84.github.io/ai/daily/2026-11-04/">
+  <meta property="og:image" content="https://yuanzhen84.github.io/og-cover.jpg?v=9ee4f73c">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2026-11-04｜日报｜推理策略能否从执行结果中学到经验？ · 朕有话说">
+  <meta name="twitter:description" content="Agent 正在成为企业 AI 的主要增长动力，AI Coding 进入工程化竞争阶段。8 条精选资讯、Strategist 深度研究与研发实践启示。">
+  <meta name="twitter:image" content="https://yuanzhen84.github.io/og-cover.jpg?v=9ee4f73c">
+  <link rel="alternate" type="application/rss+xml" title="朕有话说 · RSS" href="/rss.xml">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png">
+  <link rel="stylesheet" href="/style.css?v=aef62193">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"2026-11-04｜日报｜推理策略能否从执行结果中学到经验？","description":"Agent 正在成为企业 AI 的主要增长动力，AI Coding 进入工程化竞争阶段。8 条精选资讯、Strategist 深度研究与研发实践启示。","datePublished":"2026-11-04","inLanguage":"zh-CN","mainEntityOfPage":"https://yuanzhen84.github.io/ai/daily/2026-11-04/","author":{"@type":"Person","name":"朕有话说"},"publisher":{"@type":"Organization","name":"朕有话说"}}</script>
+</head>
+<body class="story-version version-flight">
+  <script>try{if(localStorage.getItem('zhen-reading')==='light')document.body.classList.add('light');var fs=localStorage.getItem('zhen-font-size');if(fs)document.body.dataset.fontSize=fs;}catch{}</script>
+  <div class="progress"></div>
+  <header>
+  <a class="brand" href="/">
+    <span class="brand-seal-wrap">
+      <picture>
+        <source srcset="/brand-emblem.webp?v=58c306db" type="image/webp">
+        <img class="seal-art" src="/brand-emblem.png?v=58c306db" alt="盘龙环绕朕字徽章" width="52" height="52" decoding="async">
+      </picture>
+    </span>
+    <span>朕有话说<small>ZHEN · AI OBSERVATORY</small></span>
+  </a>
+  <nav aria-label="主导航"><a href="/" class="">观测站</a><a href="/knowledge-map/" class="">知识星图</a><a href="/ai/" class="active">情报</a><a href="/#articles" class="">观点</a></nav>
+  <button class="header-companions" type="button" data-issue-count="66" aria-label="狸花妈妈与三花小猫，点击查看观测站签语" title="狸花妈妈与三花小猫">
+    <span class="living-art-box header-cats-box">
+      <picture class="living-art-fallback">
+        <source srcset="/cats-family.webp?v=94b9d587" type="image/webp">
+        <img src="/cats-family.png?v=94b9d587" alt="依偎在一起的狸花妈妈和三花小猫" width="88" height="58" decoding="async">
+      </picture>
+      <canvas class="living-art-canvas" data-living-art="cats" data-src="/cats-family.webp?v=94b9d587" aria-hidden="true"></canvas>
+    </span>
+    <span class="cat-whisper" aria-live="polite">已持续收录 66 期 AI 情报 · 喵</span>
+  </button>
+  <div class="header-tools">
+    <button class="theme-toggle header-theme" type="button" aria-label="切换为浅色阅读" title="切换为浅色阅读">☼</button>
+    <button class="search" type="button" aria-label="搜索内容">⌕ 搜索 <kbd>⌘ K</kbd></button>
+  </div>
+</header>
+  <main><section class="reading-head">
+  <div class="breadcrumb"><a href="/">观测站</a> / <a href="/ai/">AI 情报</a></div>
+  <div class="eyebrow">ZHEN / READING</div>
+  <h1>2026-11-04｜日报｜推理策略能否从执行结果中学到经验？</h1>
+  <p class="lead">Agent 正在成为企业 AI 的主要增长动力，AI Coding 进入工程化竞争阶段。8 条精选资讯、Strategist 深度研究与研发实践启示。</p>
+  <div class="card-pills" style="margin-top:14px"><a class="concept-chip" href="/knowledge-map/?concept=%E6%9D%83%E9%99%90%E4%B8%8E%E6%8E%88%E6%9D%83">#权限与授权</a><a class="concept-chip" href="/knowledge-map/?concept=%E5%AE%89%E5%85%A8%E9%9A%94%E7%A6%BB">#安全隔离</a><a class="concept-chip" href="/knowledge-map/?concept=%E5%9B%9E%E5%BD%92%E4%B8%8E%E8%AF%84%E6%B5%8B">#回归与评测</a><a class="concept-chip" href="/knowledge-map/?concept=%E4%B8%8A%E4%B8%8B%E6%96%87%E6%B2%BB%E7%90%86">#上下文治理</a><a class="concept-chip" href="/knowledge-map/?concept=%E5%B7%A5%E5%85%B7%E5%8D%8F%E8%AE%AE">#工具协议</a><a class="concept-chip" href="/knowledge-map/?concept=%E4%BA%A4%E4%BB%98%E5%A4%8D%E7%94%A8">#交付复用</a></div>
+  <div class="reading-meta">
+    <span>2026-11-04 · 每日简报</span>
+    
+    <div class="reading-tools">
+      <button class="tool-btn quote-card-btn" type="button" data-quote-card data-quote-title="2026-11-04｜日报｜推理策略能否从执行结果中学到经验？" data-quote-text="Agent 正在成为企业 AI 的主要增长动力，AI Coding 进入工程化竞争阶段。8 条精选资讯、Strategist 深度研究与研发实践启示。" data-quote-meta="2026-11-04 · 每日简报" data-quote-date="2026-11-04" data-quote-url="/ai/daily/2026-11-04/" data-quote-tags="权限与授权|安全隔离|回归与评测">✦ 金句卡</button>
+      <button id="toggle-font" class="tool-btn" type="button">字号: 中</button>
+      <button id="toggle-zen" class="tool-btn" type="button" aria-pressed="false">聚焦阅读</button>
+      <button class="theme-toggle" type="button">☼ 浅色阅读</button>
+    </div>
+  </div>
+</section>
+<div class="reading-layout">
+  <aside class="toc">
+    <div class="eyebrow">目录 / CONTENTS</div>
+    <a href="#section-1">本期判断</a><a href="#section-2">证据与分析</a><a href="#section-3">对产品和研发的启示</a><a href="#section-4">后续跟踪</a>
+    <div id="toc-remaining" class="toc-remaining"></div>
+  </aside>
+  <article>
+    <details class="mobile-toc"><summary>目录 / CONTENTS（4 节）</summary><nav aria-label="文章目录"><a href="#section-1">本期判断</a><a href="#section-2">证据与分析</a><a href="#section-3">对产品和研发的启示</a><a href="#section-4">后续跟踪</a></nav></details>
+    <div class="reader-note">来源于已归档的 AI 资讯任务。文中研判与实践建议为 AI 辅助分析，请结合原始来源阅读。</div>
+    <div class="prose"><h2 id="section-1">本期判断</h2>
+<p><strong>今日主题：Agent 正在成为企业 AI 的主要增长动力，AI Coding 进入工程化竞争阶段。</strong></p>
+<p>资讯覆盖：2026年11月3日—11月4日早间（北京时间）。优先采用官方公告、原始论文和权威媒体报道。</p>
+<h3>一、今日核心判断</h3>
+<p>今天最值得关注的不是某个大模型的参数升级，而是三个更深层的变化。</p>
+<p><strong>第一，Agent 正在改变企业 AI 的商业模式。</strong> 最新企业 AI 调研显示，自动化任务执行带来的模型消耗正在快速增长。企业采购 AI 的逻辑，正在从购买员工使用席位，逐渐转向为完成的工作付费。</p>
+<p><strong>第二，AI Coding 正在形成新的工程体系。</strong> 编程 Agent 不再局限于 IDE 中的代码补全，而是开始覆盖任务分派、并行执行、云端隔离、代码审查、依赖管理和安全检测。</p>
+<p><strong>第三，Agent 的可复用能力正在成为研究热点。</strong> 新论文开始探索让 Agent 自动生成、评测和优化推理策略，而不是每次都由开发者手工设计工作流。</p>
+<p>对软件研发团队而言，值得关注的竞争力正在从“使用哪个 AI 编程工具”，转向“如何建立可复用、可评测、可治理的 AI 研发体系”。</p>
+<hr />
+<h2 id="section-2">证据与分析</h2>
+<h3>二、今日精选 8 条资讯</h3>
+<h4>01｜企业 AI 支出达到1770亿美元，Agent 成为增长引擎</h4>
+<p><strong>发布时间：2026年11月3日</strong></p>
+<p><strong>来源：</strong> <a href="https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/" rel="noopener noreferrer">Menlo Ventures 官方研究报告</a></p>
+<p>Menlo Ventures 发布《2026 State of Enterprise AI》报告，给出了值得关注的市场数据。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="资讯表格"><table>
+<thead>
+<tr>
+<th>核心指标</th>
+<th>报告数据</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>企业 AI 部署支出估计</td>
+<td>1768亿美元</td>
+</tr>
+<tr>
+<td>同比增长</td>
+<td>5.4倍</td>
+</tr>
+<tr>
+<td>AI 应用市场规模</td>
+<td>773亿美元</td>
+</tr>
+<tr>
+<td>AI Coding 市场规模</td>
+<td>340亿美元</td>
+</tr>
+<tr>
+<td>OpenRouter 上 Agent Token 占比</td>
+<td>80%</td>
+</tr>
+<tr>
+<td>前沿模型厂商部署支出占比</td>
+<td>69%</td>
+</tr>
+</tbody></table></div>
+<p>其中最重要的是 Agent 使用量的变化。</p>
+<p>报告指出，在 OpenRouter 平台上，Agent 已经贡献约80%的 Token 使用量。自今年2月 Agent 流量超过人工交互流量以来，Agent Token 消耗增长约37倍。</p>
+<p><strong>技术亮点：</strong> AI 的使用方式正在从人工发起的单轮问答，转向由软件自主发起的连续模型调用。</p>
+<p><strong>应用价值：</strong> 企业 AI 平台需要重新考虑成本治理、任务调度、Token 预算、执行成功率和工作流监控。</p>
+<p><strong>研判与应用启示：</strong> 对于运营商数据智能产品，未来需要关注的可能不只是 DataChat 的问答体验，而是 DAA​​gent 能否自主完成数据分析、异常诊断、报告生成等完整任务。</p>
+<p><strong>可信度说明：</strong> 以上为 Menlo Ventures 的市场估算和调查结果，不等同于全球企业 AI 支出的完整审计数据。80%的 Token 占比仅针对 OpenRouter 平台，不能直接推广到所有模型服务商。</p>
+<h4>02｜GitHub Copilot 正式进入 JetBrains Air</h4>
+<p><strong>发布时间：2026年11月3日</strong></p>
+<p><strong>来源：</strong> <a href="https://github.blog/changelog/2026-11-03-github-copilot-is-now-available-in-jetbrains-air" rel="noopener noreferrer">GitHub 官方发布公告</a></p>
+<p>GitHub 宣布 Copilot 已集成到 JetBrains Air，支持本地及云端编程任务。</p>
+<p>新能力包括：</p>
+<ul>
+<li>通过 Agent Client Protocol（ACP）集成 Copilot。</li>
+<li>同时运行多个 Agent 任务。</li>
+<li>在 IDE 内查看代码修改并进行审查。</li>
+<li>在独立云端环境中执行构建、测试和依赖安装。</li>
+<li>云端任务可使用现有 Copilot 订阅。</li>
+</ul>
+<p><strong>技术亮点：</strong> ACP 正在成为连接编程 Agent 与开发环境的重要协议之一。</p>
+<p>这意味着开发者可以在统一的任务管理环境中选择不同 Agent，而不是完全依赖某个工具自带的交互界面。</p>
+<p><strong>应用价值：</strong> 值得研究“统一 Agent 工作台 + 多编程 Agent + 隔离执行环境”的研发模式。</p>
+<p><strong>需要注意：</strong> 云端执行需要满足 Air Teams、组织管理员授权等条件，相关使用量和费用治理能力也存在限制。</p>
+<h4>03｜GitHub 开始支持 AI Agent Skills 的依赖版本管理</h4>
+<p><strong>发布时间：2026年11月3日</strong></p>
+<p><strong>来源：</strong> <a href="https://github.blog/changelog/2026-11-03-dependabot-version-updates-support-agent-package-manager" rel="noopener noreferrer">GitHub Dependabot 官方更新</a></p>
+<p>这是今天非常值得研发团队关注的一项更新。</p>
+<p>GitHub 宣布 Dependabot 已支持 Agent Package Manager（APM）的版本更新。</p>
+<p>APM 用于管理 AI Agent 使用的 Skills、提示词和指令等资源。</p>
+<p>通过本次更新，开发者可以：</p>
+<ul>
+<li>使用 <code>apm.yml</code> 声明依赖。</li>
+<li>使用 <code>apm.lock.yaml</code> 锁定依赖版本。</li>
+<li>让 Dependabot 自动创建依赖更新 PR。</li>
+<li>将 Agent 能力资源纳入版本管理。</li>
+</ul>
+<p><strong>技术亮点：</strong> Agent Skills 开始具备与传统软件依赖类似的工程管理能力。</p>
+<p>过去，团队通常把提示词和 Skills 当作文本文件维护。随着 Agent 应用规模扩大，这种方式会遇到版本漂移、能力冲突、复用困难和更新不可控等问题。</p>
+<p><strong>应用价值：</strong> 可以研究建立部门级 Agent Skills 仓库，将代码审查、测试用例生成、问题定位、研发报告等能力沉淀为可复用资源。</p>
+<p><strong>限制：</strong> 本次更新支持依赖版本更新，不代表已经支持 APM 依赖的安全漏洞自动修复。</p>
+<h4>04｜CodeQL 新增面向 AI 生成数据的威胁模型</h4>
+<p><strong>发布时间：2026年11月3日</strong></p>
+<p><strong>来源：</strong> <a href="https://github.blog/changelog/2026-11-03-codeql-2-27-3-adds-python-3-15-features-and-json-data-extensions" rel="noopener noreferrer">GitHub CodeQL 2.27.3 发布说明</a></p>
+<p>GitHub 发布 CodeQL 2.27.3，新增一项与 AI 软件安全密切相关的能力。</p>
+<p>开发者现在可以启用实验性的 <code>ai</code> 威胁模型，用于定义和分析大模型生成数据所带来的潜在安全风险。</p>
+<p>本次还增加了 Python 3.15 新语法支持，以及 JSON 格式的数据扩展能力。</p>
+<p><strong>技术亮点：</strong> 静态代码分析开始明确考虑 LLM 生成数据作为不可信输入的情况。</p>
+<p>例如，Agent 从模型获得一段 SQL、文件路径或工具参数时，这些内容不应天然被视为可信数据。</p>
+<p><strong>应用价值：</strong> 在 AI Agent 系统中，应将模型输出纳入输入校验、权限控制和安全扫描体系。</p>
+<p><strong>需要注意：</strong> 新威胁模型不自带完整的数据源定义，需要开发者根据实际系统配置。</p>
+<h4>05｜新论文 Strategist：让 Agent 自动进化推理策略</h4>
+<p><strong>论文提交时间：2026年11月2日18:51 UTC（北京时间11月3日02:51）</strong></p>
+<p><strong>来源：</strong> <a href="https://arxiv.org/abs/2611.03618" rel="noopener noreferrer">arXiv 原始论文：Strategist</a></p>
+<p>研究人员提出了一种名为 Strategist 的元 Agent 框架。</p>
+<p>传统 Agent 的推理策略通常由开发者设计，例如：</p>
+<p>任务拆解 → 工具调用 → 结果检查 → 重新规划。</p>
+<p>Strategist 尝试让 Agent 自己完成推理策略的设计和优化。</p>
+<p>其核心机制是：</p>
+<ol>
+<li>从已有策略库检索相关策略。</li>
+<li>根据当前任务生成新的可执行策略。</li>
+<li>在测试样本上运行并评估。</li>
+<li>根据评估结果修改策略。</li>
+<li>将策略沉淀到可复用的策略库。</li>
+</ol>
+<p>论文报告，在30项基准测试中，Strategist 在24项上优于最强对照方法；平均准确率为74.7%，对照方法为74.0%，推理成本降低39%。</p>
+<p><strong>技术亮点：</strong> 不仅优化模型输出，还尝试优化模型调用方式本身。</p>
+<p><strong>应用价值：</strong> 对复杂数据分析 Agent、多步骤诊断 Agent、自动化软件开发 Agent 都有研究价值。</p>
+<p><strong>可信度说明：</strong> 这些结果来自论文作者报告，尚不能视为独立复现结论。</p>
+<h4>06｜百度推出 Apollo World，利用世界模型训练自动驾驶系统</h4>
+<p><strong>发布时间：2026年11月3日</strong></p>
+<p><strong>来源：</strong> <a href="https://www.reuters.com/technology/chinas-baidu-launches-ai-model-simulating-road-environment-robotaxis-2026-11-03/" rel="noopener noreferrer">Reuters 原始报道</a></p>
+<p>Baidu 推出 Apollo World，利用 AI 模拟道路环境，支持自动驾驶系统训练。</p>
+<p>根据报道，百度表示，该系统每天最多能够生成相当于10万公里行驶里程的模拟数据，并提供摄像头、激光雷达等传感器数据。</p>
+<p><strong>技术亮点：</strong> 通过生成式环境模拟，扩大自动驾驶系统能够接触的场景范围，减少对真实道路测试数据的单一依赖。</p>
+<p><strong>应用价值：</strong> 世界模型与仿真环境的结合值得关注。类似思路也可以用于网络故障模拟、复杂业务场景测试和 Agent 行为验证。</p>
+<p><strong>可信度说明：</strong> 模拟能力数据为企业公布的指标，并非独立测试结果。</p>
+<h4>07｜AI Token 开始成为中国电商促销商品</h4>
+<p><strong>发布时间：2026年11月3日</strong></p>
+<p><strong>来源：</strong> <a href="https://www.reuters.com/business/retail-consumer/chinas-lipstick-king-touts-ai-tokens-first-singles-day-festival-2026-11-03/" rel="noopener noreferrer">Reuters 原始报道</a></p>
+<p>今年双十一期间，AI Token 套餐成为电商平台的新型销售品类。</p>
+<p>据报道，直播间在30分钟内售出10万份阿里巴巴 QwenWork 办公 AI 服务月度会员，涉及约2万亿 Token。</p>
+<p><strong>技术亮点：</strong> AI 能力正在从按用户订阅，进一步发展出按计算资源、Token 和任务消耗计费的商业模式。</p>
+<p><strong>应用价值：</strong> 对企业 AI 产品而言，Token 成本优化、任务级成本核算和服务分层定价的重要性将进一步提高。</p>
+<p><strong>研判与应用启示：</strong> 未来运营商数据智能产品的商业模式，可以研究“平台基础服务 + 智能任务调用量 + 高价值业务场景”的组合方式，但需要先验证客户是否愿意按任务效果付费。</p>
+<h4>08｜欧洲企业合作建设自主可控 AI 算力服务</h4>
+<p><strong>发布时间：2026年11月3日</strong></p>
+<p><strong>来源：</strong> <a href="https://www.reuters.com/business/retail-consumer/schwarz-digits-bull-partner-up-build-european-ai-computing-services-2026-11-03/" rel="noopener noreferrer">Reuters 原始报道</a></p>
+<p>欧洲企业 Schwarz Digits 与 Bull 签署初步合作协议，计划建设在欧洲司法管辖范围内运行的 AI 算力服务。</p>
+<p>合作涉及云平台、服务器和 AI 应用基础设施。</p>
+<p><strong>技术亮点：</strong> AI 基础设施的竞争不再仅仅围绕算力性能，还包括数据主权、部署地域、供应链控制和合规治理。</p>
+<p><strong>应用价值：</strong> 对面向海外运营商的 AI 产品，私有化部署、数据驻留、模型可替换和本地算力适配能力值得提前储备。</p>
+<p><strong>可信度说明：</strong> 当前属于初步合作协议，不能等同于完整算力平台已经建成。</p>
+<hr />
+<h3>三、今日深度研究：Strategist 与 Agent 推理策略自动优化</h3>
+<p><strong>今日研究推荐：<a href="https://arxiv.org/abs/2611.03618" rel="noopener noreferrer">Strategist: Evolving Reasoning with Agents</a></strong></p>
+<p>推荐指数：★★★★★</p>
+<p>这项研究值得关注的原因，是它将 Agent 系统的优化对象从模型本身扩展到了推理策略。</p>
+<h4>1. 为什么值得研究？</h4>
+<p>当前很多企业 Agent 的工作流是人工设计的。</p>
+<p>例如，一个网络问题诊断 Agent 可能采用以下流程：</p>
+<pre><code class="language-text">接收问题
+    ↓
+识别网络异常类型
+    ↓
+查询网络指标
+    ↓
+分析异常原因
+    ↓
+生成诊断结论
+</code></pre>
+<p>这种方式存在一个问题：面对不同类型的问题，固定的工作流不一定最优。</p>
+<p>对于简单问题，过多的分析步骤会增加 Token 消耗和响应时延；对于复杂问题，固定流程又可能缺少必要的验证步骤。</p>
+<p>Strategist 的研究方向，是让系统根据任务特点自动寻找更合适的推理流程。</p>
+<h4>2. 核心技术架构</h4>
+<p>可以将其理解为三层：</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="资讯表格"><table>
+<thead>
+<tr>
+<th>层次</th>
+<th>主要职责</th>
+<th>对应能力</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>策略生成层</td>
+<td>生成和修改推理策略</td>
+<td>Meta-Agent</td>
+</tr>
+<tr>
+<td>策略执行层</td>
+<td>根据策略完成具体任务</td>
+<td>Task-Agent</td>
+</tr>
+<tr>
+<td>策略沉淀层</td>
+<td>保存和复用有效策略</td>
+<td>Blueprint Library</td>
+</tr>
+</tbody></table></div>
+<p>与普通多 Agent 编排相比，关键区别在于：<strong>系统不仅执行既定流程，还能够通过测试反馈改进流程。</strong></p>
+<p>这为 Agent 从静态编排向自适应编排演进提供了一种研究思路。</p>
+<h4>3. 建议的上手路径</h4>
+<p><strong>第一阶段：理解论文。</strong></p>
+<p>阅读原始论文，重点关注 Blueprint 表达方式、策略搜索机制、评测方法和成本控制。</p>
+<p><strong>第二阶段：建立小型实验。</strong></p>
+<p>选择20—30个可验证的数据分析任务，例如异常检测、指标归因或 SQL 生成。</p>
+<p>分别采用固定工作流和多种候选推理策略执行任务。</p>
+<p><strong>第三阶段：比较效果。</strong></p>
+<p>建议重点观察以下指标：</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="资讯表格"><table>
+<thead>
+<tr>
+<th>指标</th>
+<th>评测目的</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>任务成功率</td>
+<td>判断是否真正完成任务</td>
+</tr>
+<tr>
+<td>平均 Token 消耗</td>
+<td>评估推理成本</td>
+</tr>
+<tr>
+<td>平均执行时长</td>
+<td>评估任务效率</td>
+</tr>
+<tr>
+<td>工具调用次数</td>
+<td>判断流程是否冗余</td>
+</tr>
+<tr>
+<td>错误恢复成功率</td>
+<td>评估复杂任务鲁棒性</td>
+</tr>
+<tr>
+<td>跨任务复用率</td>
+<td>判断策略是否具有泛化价值</td>
+</tr>
+</tbody></table></div>
+<p><strong>第四阶段：研究业务应用。</strong></p>
+<p>如果实验有效，可以进一步研究在 DataChat、DAAgent 等数据智能系统中，引入任务类型识别、策略检索和动态编排机制。</p>
+<p>需要强调的是，这属于基于论文提出的实验建议，并非 Strategist 已经在运营商场景中得到验证。</p>
+<hr />
+<h2 id="section-3">对产品和研发的启示</h2>
+<h3>四、对软件研发团队的三条实践启示</h3>
+<h4>启示一：建立部门级 Agent Skills 资产体系</h4>
+<p><strong>优先级：高｜建议启动周期：2周</strong></p>
+<p>结合 GitHub 对 Agent Package Manager 的支持，建议把 Agent Skills 从个人经验逐渐转变为团队工程资产。</p>
+<p>可以优先选择代码审查、测试用例生成、需求分析、缺陷定位和技术文档生成等高频场景。</p>
+<p>每个 Skill 应具备明确的输入输出、版本信息、维护责任人、测试用例和适用边界。</p>
+<p><strong>预期价值：</strong> 减少团队成员重复编写提示词和工作流的成本，提高 AI 能力复用程度。</p>
+<h4>启示二：从 AI Coding 工具评测升级为 Agent 研发体系评测</h4>
+<p><strong>优先级：高｜建议启动周期：2—4周</strong></p>
+<p>不建议仅根据模型排行榜判断 Codex、Claude Code、Cursor 等工具的优劣。</p>
+<p>更有价值的做法是构建一套真实研发任务集，覆盖代码理解、功能开发、跨文件修改、自动化测试、问题修复和代码审查。</p>
+<p>在统一任务条件下，评估完成质量、人工干预次数、耗时、成本及安全风险。</p>
+<p><strong>预期价值：</strong> 形成基于真实项目数据的 AI Coding 工具选择依据，而不是依赖个人使用感受。</p>
+<h4>启示三：将 Agent 成本治理纳入产品架构设计</h4>
+<p><strong>优先级：中高｜建议启动周期：1个月</strong></p>
+<p>随着 Agent 调用量增长，模型成本不应仅在采购环节管理，而应进入软件系统的架构设计。</p>
+<p>建议研究任务级 Token 预算、模型分级路由、工具调用限制、执行轨迹监控，以及失败任务自动终止机制。</p>
+<p>对于 Smart Datacube、DataChat、DAAgent 等产品方向，可以优先验证一个具体问题：</p>
+<p><strong>在保证任务正确率的前提下，能否通过动态选择模型和推理策略，降低单位业务任务的 AI 推理成本？</strong></p>
+<p>这一问题兼具研发效率和产品竞争力价值。</p>
+<hr />
+<h2 id="section-4">后续跟踪</h2>
+<h3>五、今日技术趋势雷达</h3>
+<div class="table-scroll" tabindex="0" role="region" aria-label="资讯表格"><table>
+<thead>
+<tr>
+<th>技术方向</th>
+<th>今日观察</th>
+<th>建议</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Agent 商业化</td>
+<td>企业 AI 消耗加速向 Agent 任务迁移</td>
+<td>重点跟踪</td>
+</tr>
+<tr>
+<td>AI Coding</td>
+<td>云端执行、协议集成、并行任务持续发展</td>
+<td>开展评测</td>
+</tr>
+<tr>
+<td>Agent Skills</td>
+<td>版本管理和依赖治理能力增强</td>
+<td>优先试点</td>
+</tr>
+<tr>
+<td>Agent 自优化</td>
+<td>推理策略自动演进出现新研究</td>
+<td>技术预研</td>
+</tr>
+<tr>
+<td>AI 安全</td>
+<td>模型生成数据进入静态分析威胁建模范围</td>
+<td>纳入规范</td>
+</tr>
+<tr>
+<td>世界模型</td>
+<td>仿真数据用于复杂系统训练</td>
+<td>持续观察</td>
+</tr>
+<tr>
+<td>AI 商业模式</td>
+<td>Token 与任务消耗成为新的计费对象</td>
+<td>商业研究</td>
+</tr>
+<tr>
+<td>AI 基础设施</td>
+<td>数据主权与本地部署需求受到重视</td>
+<td>架构储备</td>
+</tr>
+</tbody></table></div>
+<h3>六、今日最值得带回团队的一句话</h3>
+<blockquote>
+<p><strong>AI 时代的软件研发竞争力，不仅取决于团队能使用多强的模型，更取决于能否把模型能力沉淀为可复用、可评测、可治理、可持续优化的工程体系。</strong></p>
+</blockquote>
+<p>这是基于今日资讯形成的 AI 辅助综合判断，并非任何一家厂商的官方结论。</p>
+<hr />
+<p><strong>信息核验说明</strong></p>
+<p>本期共精选8条资讯，其中 GitHub 官方更新3条、原始研究论文1条、投资机构研究报告1条、Reuters 报道3条。</p>
+<p>检索同时覆盖了 X、GitHub、YouTube、今日头条及相关公开信息，但未能在指定时间窗口内获得足够可独立核实的 X 原帖、YouTube 视频和今日头条首发内容，因此没有用二次转载填充数量。</p>
+<p>本期未发现能够充分核实的 Codex、Claude Code 或 Cursor 在最近24小时内发布的重大新版本，因此没有将较早的产品更新冒充今日新闻。</p>
+<p><strong>今日优先阅读：</strong> <a href="https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/" rel="noopener noreferrer">Menlo Ventures 企业 AI 年度报告</a>、<a href="https://arxiv.org/abs/2611.03618" rel="noopener noreferrer">Strategist 原始论文</a>、<a href="https://github.blog/changelog/2026-11-03-dependabot-version-updates-support-agent-package-manager" rel="noopener noreferrer">GitHub Agent Skills 依赖管理更新</a>。</p>
+</div>
+    <div class="ai-share-bar">
+    <span>研究工具 · 快速引用或带入 AI 深入讨论</span>
+    <div class="ai-share-actions">
+      <button id="copy-citation" class="tool-btn" type="button">复制 Markdown 引用</button>
+      <button id="copy-ai-context" class="tool-btn" type="button">✦ 复制给 AI 追问</button>
+    </div>
+  </div>
+    <nav class="issue-nav" aria-label="相邻期次"><div></div><a class="nav-next" href="/ai/daily/2026-11-05/"><small>下一期 · 2026-11-05 →</small><span>2026-11-05｜日报｜多 Agent 并行开发怎样隔离 Git 变更？</span></a></nav>
+    <section class="related-box">
+        <h3>被后续内容引用与回应（双向反链 · 2）</h3>
+        <div class="related-list"><a class="related-item" href="/ai/weekly/2026-11-04_09/">
+          <small>每周研究 · 2026-11-09</small>
+          <strong>2026-11-04 至 2026-11-09｜周报｜从生成代码到交付任务，工具链还缺哪些环节？ ↗</strong>
+        </a><a class="related-item" href="/ai/monthly/2026-10/">
+          <small>月度学报 · 2026-11-04</small>
+          <strong>2026-10｜月报｜模型、技能和执行授权如何进入研发工作流？ ↗</strong>
+        </a></div>
+      </section>
+    <section class="related-box">
+        <h3>相关阅读与延伸讨论</h3>
+        <div class="related-list"><a class="related-item" href="/ai/daily/2026-11-05/">
+          <small>相关讨论 · 权限与授权 / 安全隔离 · 2026-11-05</small>
+          <strong>2026-11-05｜日报｜多 Agent 并行开发怎样隔离 Git 变更？ ↗</strong>
+        </a><a class="related-item" href="/ai/daily/2026-11-06/">
+          <small>相关讨论 · 权限与授权 / 安全隔离 · 2026-11-06</small>
+          <strong>2026-11-06｜日报｜持续运行的研发 Agent 如何承接长期任务？ ↗</strong>
+        </a><a class="related-item" href="/ai/daily/2026-11-09/">
+          <small>相关讨论 · 权限与授权 / 安全隔离 · 2026-11-09</small>
+          <strong>2026-11-09｜日报｜从代码生成到完整交付，评测少了什么？ ↗</strong>
+        </a></div>
+      </section>
+    <div class="issue-end">
+      <a href="/ai/">浏览全部情报 ↗</a>
+      <a href="/knowledge-map/">在知识星图中探索 ↗</a>
+      <a href="/#articles">阅读观点文章 ↗</a>
+    </div>
+  </article>
+</div></main>
+  <footer class="family-footer">
+  <div class="footer-copy">
+    <span>© 2026 朕有话说 · 观前沿，积所学，言所思。</span>
+    <div class="footer-links">
+      <a href="/ai/">AI 情报归档 ↗</a>
+      <a href="/topics/">主题与概念 ↗</a>
+      <a href="/knowledge-map/">知识星图 2.0 ↗</a>
+      <a href="/rss.xml">RSS 订阅 ↗</a>
+    </div>
+  </div>
+  <div class="living-art-box footer-scene-box">
+    <picture class="living-art-fallback">
+      <source srcset="/mother-cats-footer.webp?v=991c6886" type="image/webp">
+      <img class="footer-family-scene" src="/mother-cats-footer.png?v=991c6886" alt="妈妈坐在长凳上，轻抚狸花妈妈，三花小猫依偎在身旁" width="320" height="214" loading="lazy" decoding="async">
+    </picture>
+    <canvas class="living-art-canvas footer-family-canvas" data-living-art="footer" data-lazy="true" data-src="/mother-cats-footer.webp?v=991c6886" aria-hidden="true"></canvas>
+  </div>
+</footer>
+  <div id="hover-preview" role="tooltip" aria-hidden="true"></div>
+  <dialog id="search-dialog" aria-label="全站命令与全文搜索">
+    <div class="search-head">
+      <span id="search-meta" class="search-meta">全文搜索文章、主题或期刊 · 输入 &gt; 执行快捷命令</span>
+      <button id="close-search" type="button" aria-label="关闭搜索">关闭 ×</button>
+    </div>
+    <input id="search-input" type="search" aria-label="搜索关键词或命令" placeholder="输入关键词全文检索，或输入 > 查看快捷命令…">
+    <div class="search-shortcuts" aria-label="快捷入口">
+      <button type="button" data-search-preset=">">&gt; 快捷命令</button>
+      <button type="button" data-search-preset="数据语义">#数据语义</button>
+      <button type="button" data-search-preset="权限与授权">#权限与授权</button>
+      <button type="button" data-search-preset="交付复用">#交付复用</button>
+      <button type="button" data-search-preset="Claude Code">Claude Code</button>
+    </div>
+    <div id="search-results"></div>
+  </dialog>
+  <dialog id="quote-poster-dialog" class="poster-dialog" aria-label="导出玄黑哑金金句海报">
+    <div class="poster-head">
+      <div>
+        <span class="eyebrow">ZHEN QUOTE POSTER</span>
+        <strong class="poster-head-title">玄黑哑金金句海报</strong>
+      </div>
+      <button id="close-poster" type="button" aria-label="关闭海报弹窗">关闭 ×</button>
+    </div>
+    <div class="poster-body">
+      <div class="poster-preview-wrap">
+        <canvas id="quote-poster-canvas" width="1080" height="1440"></canvas>
+      </div>
+      <div class="poster-controls">
+        <label class="poster-field">
+          <span>金句正文（支持先划选文中段落再点击生成，或直接编辑）</span>
+          <textarea id="poster-quote-input" rows="4" maxlength="220"></textarea>
+        </label>
+        <div class="poster-theme-row" role="group" aria-label="海报版式切换">
+          <button type="button" class="tool-btn is-active" data-poster-theme="dark">玄黑哑金</button>
+          <button type="button" class="tool-btn" data-poster-theme="light">宣纸古籍</button>
+        </div>
+        <div class="poster-actions">
+          <button type="button" class="primary" id="poster-download">下载高清 PNG <span>↓</span></button>
+          <button type="button" class="tool-btn" id="poster-copy">复制图片</button>
+        </div>
+        <div class="poster-status" id="poster-status" aria-live="polite">1080 × 1440 高清竖版海报 · 纯本地零延迟生成</div>
+      </div>
+    </div>
+  </dialog>
+  <script src="/site.js?v=589c6a95" defer></script>
+  <script src="/living-art.js?v=b70c1dac" defer></script>
+</body>
+</html>

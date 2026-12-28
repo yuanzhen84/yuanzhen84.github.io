@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>2026-11-27｜日报｜AI代码审查的默认付款方为何需要显式治理？ · 朕有话说</title>
+  <meta name="description" content="AI研发工具的组织级落地，需要把调用权限、费用归属和审计责任一起设为明确配置。模型是否能完成审查，与组织是否愿意承担默认费用，是两类问题。本期据一项已核实的历史公告讨论这一边界，不将旧公告包装为当日新闻。">
+  <link rel="canonical" href="https://yuanzhen84.github.io/ai/daily/2026-11-27/">
+  <meta property="og:site_name" content="朕有话说">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="2026-11-27｜日报｜AI代码审查的默认付款方为何需要显式治理？ · 朕有话说">
+  <meta property="og:description" content="AI研发工具的组织级落地，需要把调用权限、费用归属和审计责任一起设为明确配置。模型是否能完成审查，与组织是否愿意承担默认费用，是两类问题。本期据一项已核实的历史公告讨论这一边界，不将旧公告包装为当日新闻。">
+  <meta property="og:url" content="https://yuanzhen84.github.io/ai/daily/2026-11-27/">
+  <meta property="og:image" content="https://yuanzhen84.github.io/og-cover.jpg?v=9ee4f73c">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2026-11-27｜日报｜AI代码审查的默认付款方为何需要显式治理？ · 朕有话说">
+  <meta name="twitter:description" content="AI研发工具的组织级落地，需要把调用权限、费用归属和审计责任一起设为明确配置。模型是否能完成审查，与组织是否愿意承担默认费用，是两类问题。本期据一项已核实的历史公告讨论这一边界，不将旧公告包装为当日新闻。">
+  <meta name="twitter:image" content="https://yuanzhen84.github.io/og-cover.jpg?v=9ee4f73c">
+  <link rel="alternate" type="application/rss+xml" title="朕有话说 · RSS" href="/rss.xml">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png">
+  <link rel="stylesheet" href="/style.css?v=aef62193">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"2026-11-27｜日报｜AI代码审查的默认付款方为何需要显式治理？","description":"AI研发工具的组织级落地，需要把调用权限、费用归属和审计责任一起设为明确配置。模型是否能完成审查，与组织是否愿意承担默认费用，是两类问题。本期据一项已核实的历史公告讨论这一边界，不将旧公告包装为当日新闻。","datePublished":"2026-11-27","inLanguage":"zh-CN","mainEntityOfPage":"https://yuanzhen84.github.io/ai/daily/2026-11-27/","author":{"@type":"Person","name":"朕有话说"},"publisher":{"@type":"Organization","name":"朕有话说"}}</script>
+</head>
+<body class="story-version version-flight">
+  <script>try{if(localStorage.getItem('zhen-reading')==='light')document.body.classList.add('light');var fs=localStorage.getItem('zhen-font-size');if(fs)document.body.dataset.fontSize=fs;}catch{}</script>
+  <div class="progress"></div>
+  <header>
+  <a class="brand" href="/">
+    <span class="brand-seal-wrap">
+      <picture>
+        <source srcset="/brand-emblem.webp?v=58c306db" type="image/webp">
+        <img class="seal-art" src="/brand-emblem.png?v=58c306db" alt="盘龙环绕朕字徽章" width="52" height="52" decoding="async">
+      </picture>
+    </span>
+    <span>朕有话说<small>ZHEN · AI OBSERVATORY</small></span>
+  </a>
+  <nav aria-label="主导航"><a href="/" class="">观测站</a><a href="/knowledge-map/" class="">知识星图</a><a href="/ai/" class="active">情报</a><a href="/#articles" class="">观点</a></nav>
+  <button class="header-companions" type="button" data-issue-count="66" aria-label="狸花妈妈与三花小猫，点击查看观测站签语" title="狸花妈妈与三花小猫">
+    <span class="living-art-box header-cats-box">
+      <picture class="living-art-fallback">
+        <source srcset="/cats-family.webp?v=94b9d587" type="image/webp">
+        <img src="/cats-family.png?v=94b9d587" alt="依偎在一起的狸花妈妈和三花小猫" width="88" height="58" decoding="async">
+      </picture>
+      <canvas class="living-art-canvas" data-living-art="cats" data-src="/cats-family.webp?v=94b9d587" aria-hidden="true"></canvas>
+    </span>
+    <span class="cat-whisper" aria-live="polite">已持续收录 66 期 AI 情报 · 喵</span>
+  </button>
+  <div class="header-tools">
+    <button class="theme-toggle header-theme" type="button" aria-label="切换为浅色阅读" title="切换为浅色阅读">☼</button>
+    <button class="search" type="button" aria-label="搜索内容">⌕ 搜索 <kbd>⌘ K</kbd></button>
+  </div>
+</header>
+  <main><section class="reading-head">
+  <div class="breadcrumb"><a href="/">观测站</a> / <a href="/ai/">AI 情报</a></div>
+  <div class="eyebrow">ZHEN / READING</div>
+  <h1>2026-11-27｜日报｜AI代码审查的默认付款方为何需要显式治理？</h1>
+  
+  <div class="card-pills" style="margin-top:14px"><a class="concept-chip" href="/knowledge-map/?concept=%E6%9D%83%E9%99%90%E4%B8%8E%E6%8E%88%E6%9D%83">#权限与授权</a><a class="concept-chip" href="/knowledge-map/?concept=%E4%BA%A4%E4%BB%98%E5%A4%8D%E7%94%A8">#交付复用</a></div>
+  <div class="reading-meta">
+    <span>2026-11-27 · 每日简报</span>
+    
+    <div class="reading-tools">
+      <button class="tool-btn quote-card-btn" type="button" data-quote-card data-quote-title="2026-11-27｜日报｜AI代码审查的默认付款方为何需要显式治理？" data-quote-text="AI研发工具的组织级落地，需要把调用权限、费用归属和审计责任一起设为明确配置。模型是否能完成审查，与组织是否愿意承担默认费用，是两类问题。本期据一项已核实的历史公告讨论这一边界，不将旧公告包装为当日新闻。" data-quote-meta="2026-11-27 · 每日简报" data-quote-date="2026-11-27" data-quote-url="/ai/daily/2026-11-27/" data-quote-tags="权限与授权|交付复用">✦ 金句卡</button>
+      <button id="toggle-font" class="tool-btn" type="button">字号: 中</button>
+      <button id="toggle-zen" class="tool-btn" type="button" aria-pressed="false">聚焦阅读</button>
+      <button class="theme-toggle" type="button">☼ 浅色阅读</button>
+    </div>
+  </div>
+</section>
+<div class="reading-layout">
+  <aside class="toc">
+    <div class="eyebrow">目录 / CONTENTS</div>
+    <a href="#section-1">本期判断</a><a href="#section-2">证据与分析</a><a href="#section-3">对产品和研发的启示</a><a href="#section-4">后续跟踪</a>
+    <div id="toc-remaining" class="toc-remaining"></div>
+  </aside>
+  <article>
+    <details class="mobile-toc"><summary>目录 / CONTENTS（4 节）</summary><nav aria-label="文章目录"><a href="#section-1">本期判断</a><a href="#section-2">证据与分析</a><a href="#section-3">对产品和研发的启示</a><a href="#section-4">后续跟踪</a></nav></details>
+    <div class="reader-note">来源于已归档的 AI 资讯任务。文中研判与实践建议为 AI 辅助分析，请结合原始来源阅读。</div>
+    <div class="prose"><blockquote>
+<p>历史补编：2026年12月1日回查公开来源生成，覆盖2026年11月27日。不代表当日实时检索；本期未核实到足够可靠的当日重大新增，以下11月25日公告为窗口外背景。</p>
+</blockquote>
+<h2 id="section-1">本期判断</h2>
+<p>AI研发工具的组织级落地，需要把调用权限、费用归属和审计责任一起设为明确配置。模型是否能完成审查，与组织是否愿意承担默认费用，是两类问题。本期据一项已核实的历史公告讨论这一边界，不将旧公告包装为当日新闻。</p>
+<h2 id="section-2">证据与分析</h2>
+<p>GitHub在11月25日公告：适用的Copilot Business与Enterprise组织若尚未指定代码审查付款方式，部分成员的审查费用将于12月30日起默认计入组织；已有明确选择继续保留。公告还说明存在付费使用和账户限制等例外。应以管理员界面的实际配置及官方说明为准，不宜推断所有仓库都会增加费用。</p>
+<p>原始来源：<a href="https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/" rel="noopener noreferrer">GitHub代码审查付款规则公告</a>，发布日期2026-11-25，补编核查日期2026-12-01。</p>
+<p>上述是政策变化，不能用来证明审查准确率提高，也没有提供组织费用变化的独立实测。我们的分析是：部署AI工具时，应识别哪些行为由成员主动触发，哪些由仓库策略自动触发，以及二者的费用是否进入同一预算。默认值一旦变化，旧配置可能产生不同的经营结果。</p>
+<h2 id="section-3">对产品和研发的启示</h2>
+<p>对于开放研发工具链，可以把“谁发起、谁批准、谁付款、谁查看结果”作为四个独立字段审视。组织不应仅凭许可证覆盖推断所有后续调用免费，也不应在缺乏数据时预设节约比例。</p>
+<p>建议先清点组织级和仓库级策略，确认管理员是否明确选择付款方式，并在已有运营数据中观察触发频率、人工采纳和返工情况。这里是管理建议，不表示已经完成配置变更，也不要求开展本项目范围之外的性能测试。</p>
+<h2 id="section-4">后续跟踪</h2>
+<p>跟踪12月30日规则是否如期生效及官方是否修订例外条件；如未来获得实际账单和使用数据，再讨论费用与交付价值的关系。在此之前，不把规则变化等同于支出必然上涨。</p>
+</div>
+    <div class="ai-share-bar">
+    <span>研究工具 · 快速引用或带入 AI 深入讨论</span>
+    <div class="ai-share-actions">
+      <button id="copy-citation" class="tool-btn" type="button">复制 Markdown 引用</button>
+      <button id="copy-ai-context" class="tool-btn" type="button">✦ 复制给 AI 追问</button>
+    </div>
+  </div>
+    <nav class="issue-nav" aria-label="相邻期次"><a class="nav-prev" href="/ai/daily/2026-11-26/"><small>← 上一期 · 2026-11-26</small><span>2026-11-26｜日报｜运营商引入 Agent，怎样把执行权限写进交付条件？</span></a><a class="nav-next" href="/ai/daily/2026-11-28/"><small>下一期 · 2026-11-28 →</small><span>2026-11-28｜日报｜沙箱越界评估为何不能等同于真实事故率？</span></a></nav>
+    
+    <section class="related-box">
+        <h3>相关阅读与延伸讨论</h3>
+        <div class="related-list"><a class="related-item" href="/ai/daily/2026-11-29/">
+          <small>相关讨论 · 权限与授权 / 交付复用 · 2026-11-29</small>
+          <strong>2026-11-29｜日报｜MCP连接成功为何不等于业务操作已获授权？ ↗</strong>
+        </a><a class="related-item" href="/ai/daily/2026-11-25/">
+          <small>相关讨论 · 权限与授权 / 交付复用 · 2026-11-25</small>
+          <strong>2026-11-25｜日报｜网络 Agent 协作时，谁负责解释和停止一次决策？ ↗</strong>
+        </a><a class="related-item" href="/ai/daily/2026-12-15/">
+          <small>相关讨论 · 权限与授权 / 交付复用 · 2026-12-15</small>
+          <strong>2026-12-15｜日报｜没有底表也能创建业务对象，谁来保管第一条事实？ ↗</strong>
+        </a></div>
+      </section>
+    <div class="issue-end">
+      <a href="/ai/">浏览全部情报 ↗</a>
+      <a href="/knowledge-map/">在知识星图中探索 ↗</a>
+      <a href="/#articles">阅读观点文章 ↗</a>
+    </div>
+  </article>
+</div></main>
+  <footer class="family-footer">
+  <div class="footer-copy">
+    <span>© 2026 朕有话说 · 观前沿，积所学，言所思。</span>
+    <div class="footer-links">
+      <a href="/ai/">AI 情报归档 ↗</a>
+      <a href="/topics/">主题与概念 ↗</a>
+      <a href="/knowledge-map/">知识星图 2.0 ↗</a>
+      <a href="/rss.xml">RSS 订阅 ↗</a>
+    </div>
+  </div>
+  <div class="living-art-box footer-scene-box">
+    <picture class="living-art-fallback">
+      <source srcset="/mother-cats-footer.webp?v=991c6886" type="image/webp">
+      <img class="footer-family-scene" src="/mother-cats-footer.png?v=991c6886" alt="妈妈坐在长凳上，轻抚狸花妈妈，三花小猫依偎在身旁" width="320" height="214" loading="lazy" decoding="async">
+    </picture>
+    <canvas class="living-art-canvas footer-family-canvas" data-living-art="footer" data-lazy="true" data-src="/mother-cats-footer.webp?v=991c6886" aria-hidden="true"></canvas>
+  </div>
+</footer>
+  <div id="hover-preview" role="tooltip" aria-hidden="true"></div>
+  <dialog id="search-dialog" aria-label="全站命令与全文搜索">
+    <div class="search-head">
+      <span id="search-meta" class="search-meta">全文搜索文章、主题或期刊 · 输入 &gt; 执行快捷命令</span>
+      <button id="close-search" type="button" aria-label="关闭搜索">关闭 ×</button>
+    </div>
+    <input id="search-input" type="search" aria-label="搜索关键词或命令" placeholder="输入关键词全文检索，或输入 > 查看快捷命令…">
+    <div class="search-shortcuts" aria-label="快捷入口">
+      <button type="button" data-search-preset=">">&gt; 快捷命令</button>
+      <button type="button" data-search-preset="数据语义">#数据语义</button>
+      <button type="button" data-search-preset="权限与授权">#权限与授权</button>
+      <button type="button" data-search-preset="交付复用">#交付复用</button>
+      <button type="button" data-search-preset="Claude Code">Claude Code</button>
+    </div>
+    <div id="search-results"></div>
+  </dialog>
+  <dialog id="quote-poster-dialog" class="poster-dialog" aria-label="导出玄黑哑金金句海报">
+    <div class="poster-head">
+      <div>
+        <span class="eyebrow">ZHEN QUOTE POSTER</span>
+        <strong class="poster-head-title">玄黑哑金金句海报</strong>
+      </div>
+      <button id="close-poster" type="button" aria-label="关闭海报弹窗">关闭 ×</button>
+    </div>
+    <div class="poster-body">
+      <div class="poster-preview-wrap">
+        <canvas id="quote-poster-canvas" width="1080" height="1440"></canvas>
+      </div>
+      <div class="poster-controls">
+        <label class="poster-field">
+          <span>金句正文（支持先划选文中段落再点击生成，或直接编辑）</span>
+          <textarea id="poster-quote-input" rows="4" maxlength="220"></textarea>
+        </label>
+        <div class="poster-theme-row" role="group" aria-label="海报版式切换">
+          <button type="button" class="tool-btn is-active" data-poster-theme="dark">玄黑哑金</button>
+          <button type="button" class="tool-btn" data-poster-theme="light">宣纸古籍</button>
+        </div>
+        <div class="poster-actions">
+          <button type="button" class="primary" id="poster-download">下载高清 PNG <span>↓</span></button>
+          <button type="button" class="tool-btn" id="poster-copy">复制图片</button>
+        </div>
+        <div class="poster-status" id="poster-status" aria-live="polite">1080 × 1440 高清竖版海报 · 纯本地零延迟生成</div>
+      </div>
+    </div>
+  </dialog>
+  <script src="/site.js?v=589c6a95" defer></script>
+  <script src="/living-art.js?v=b70c1dac" defer></script>
+</body>
+</html>

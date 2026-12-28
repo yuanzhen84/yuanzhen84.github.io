@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>2026-12-06｜日报｜没有完整数据字典，历史SQL能教会模型多少？ · 朕有话说</title>
+  <meta name="description" content="月底一张表叫“客户”，另一张也叫“客户”，两张表在过去三年被连过上千次。">
+  <link rel="canonical" href="https://yuanzhen84.github.io/ai/daily/2026-12-06/">
+  <meta property="og:site_name" content="朕有话说">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="2026-12-06｜日报｜没有完整数据字典，历史SQL能教会模型多少？ · 朕有话说">
+  <meta property="og:description" content="月底一张表叫“客户”，另一张也叫“客户”，两张表在过去三年被连过上千次。">
+  <meta property="og:url" content="https://yuanzhen84.github.io/ai/daily/2026-12-06/">
+  <meta property="og:image" content="https://yuanzhen84.github.io/og-cover.jpg?v=9ee4f73c">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2026-12-06｜日报｜没有完整数据字典，历史SQL能教会模型多少？ · 朕有话说">
+  <meta name="twitter:description" content="月底一张表叫“客户”，另一张也叫“客户”，两张表在过去三年被连过上千次。">
+  <meta name="twitter:image" content="https://yuanzhen84.github.io/og-cover.jpg?v=9ee4f73c">
+  <link rel="alternate" type="application/rss+xml" title="朕有话说 · RSS" href="/rss.xml">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png">
+  <link rel="stylesheet" href="/style.css?v=aef62193">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"2026-12-06｜日报｜没有完整数据字典，历史SQL能教会模型多少？","description":"月底一张表叫“客户”，另一张也叫“客户”，两张表在过去三年被连过上千次。","datePublished":"2026-12-06","inLanguage":"zh-CN","mainEntityOfPage":"https://yuanzhen84.github.io/ai/daily/2026-12-06/","author":{"@type":"Person","name":"朕有话说"},"publisher":{"@type":"Organization","name":"朕有话说"}}</script>
+</head>
+<body class="story-version version-flight">
+  <script>try{if(localStorage.getItem('zhen-reading')==='light')document.body.classList.add('light');var fs=localStorage.getItem('zhen-font-size');if(fs)document.body.dataset.fontSize=fs;}catch{}</script>
+  <div class="progress"></div>
+  <header>
+  <a class="brand" href="/">
+    <span class="brand-seal-wrap">
+      <picture>
+        <source srcset="/brand-emblem.webp?v=58c306db" type="image/webp">
+        <img class="seal-art" src="/brand-emblem.png?v=58c306db" alt="盘龙环绕朕字徽章" width="52" height="52" decoding="async">
+      </picture>
+    </span>
+    <span>朕有话说<small>ZHEN · AI OBSERVATORY</small></span>
+  </a>
+  <nav aria-label="主导航"><a href="/" class="">观测站</a><a href="/knowledge-map/" class="">知识星图</a><a href="/ai/" class="active">情报</a><a href="/#articles" class="">观点</a></nav>
+  <button class="header-companions" type="button" data-issue-count="66" aria-label="狸花妈妈与三花小猫，点击查看观测站签语" title="狸花妈妈与三花小猫">
+    <span class="living-art-box header-cats-box">
+      <picture class="living-art-fallback">
+        <source srcset="/cats-family.webp?v=94b9d587" type="image/webp">
+        <img src="/cats-family.png?v=94b9d587" alt="依偎在一起的狸花妈妈和三花小猫" width="88" height="58" decoding="async">
+      </picture>
+      <canvas class="living-art-canvas" data-living-art="cats" data-src="/cats-family.webp?v=94b9d587" aria-hidden="true"></canvas>
+    </span>
+    <span class="cat-whisper" aria-live="polite">已持续收录 66 期 AI 情报 · 喵</span>
+  </button>
+  <div class="header-tools">
+    <button class="theme-toggle header-theme" type="button" aria-label="切换为浅色阅读" title="切换为浅色阅读">☼</button>
+    <button class="search" type="button" aria-label="搜索内容">⌕ 搜索 <kbd>⌘ K</kbd></button>
+  </div>
+</header>
+  <main><section class="reading-head">
+  <div class="breadcrumb"><a href="/">观测站</a> / <a href="/ai/">AI 情报</a></div>
+  <div class="eyebrow">ZHEN / READING</div>
+  <h1>2026-12-06｜日报｜没有完整数据字典，历史SQL能教会模型多少？</h1>
+  
+  <div class="card-pills" style="margin-top:14px"><a class="concept-chip" href="/knowledge-map/?concept=%E6%9D%83%E9%99%90%E4%B8%8E%E6%8E%88%E6%9D%83">#权限与授权</a><a class="concept-chip" href="/knowledge-map/?concept=%E5%9B%9E%E5%BD%92%E4%B8%8E%E8%AF%84%E6%B5%8B">#回归与评测</a><a class="concept-chip" href="/knowledge-map/?concept=%E4%B8%8A%E4%B8%8B%E6%96%87%E6%B2%BB%E7%90%86">#上下文治理</a><a class="concept-chip" href="/knowledge-map/?concept=%E4%BA%A4%E4%BB%98%E5%A4%8D%E7%94%A8">#交付复用</a><a class="concept-chip" href="/knowledge-map/?concept=%E6%95%B0%E6%8D%AE%E8%AF%AD%E4%B9%89">#数据语义</a></div>
+  <div class="reading-meta">
+    <span>2026-12-06 · 每日简报</span>
+    
+    <div class="reading-tools">
+      <button class="tool-btn quote-card-btn" type="button" data-quote-card data-quote-title="2026-12-06｜日报｜没有完整数据字典，历史SQL能教会模型多少？" data-quote-text="月底一张表叫“客户”，另一张也叫“客户”，两张表在过去三年被连过上千次。" data-quote-meta="2026-12-06 · 每日简报" data-quote-date="2026-12-06" data-quote-url="/ai/daily/2026-12-06/" data-quote-tags="权限与授权|回归与评测|上下文治理">✦ 金句卡</button>
+      <button id="toggle-font" class="tool-btn" type="button">字号: 中</button>
+      <button id="toggle-zen" class="tool-btn" type="button" aria-pressed="false">聚焦阅读</button>
+      <button class="theme-toggle" type="button">☼ 浅色阅读</button>
+    </div>
+  </div>
+</section>
+<div class="reading-layout">
+  <aside class="toc">
+    <div class="eyebrow">目录 / CONTENTS</div>
+    <a href="#section-1">本期判断</a><a href="#section-2">证据与分析</a><a href="#section-3">对产品和研发的启示</a><a href="#section-4">后续跟踪</a>
+    <div id="toc-remaining" class="toc-remaining"></div>
+  </aside>
+  <article>
+    <details class="mobile-toc"><summary>目录 / CONTENTS（4 节）</summary><nav aria-label="文章目录"><a href="#section-1">本期判断</a><a href="#section-2">证据与分析</a><a href="#section-3">对产品和研发的启示</a><a href="#section-4">后续跟踪</a></nav></details>
+    <div class="reader-note">来源于已归档的 AI 资讯任务。文中研判与实践建议为 AI 辅助分析，请结合原始来源阅读。</div>
+    <div class="prose"><h2 id="section-1">本期判断</h2>
+<p>月底一张表叫“客户”，另一张也叫“客户”，两张表在过去三年被连过上千次。这个事实值得用来缩小搜索范围，却不足以证明同样的连接仍适合今天的收入分析。最先值得交给模型的工作是找出候选关系和例外，让专家集中裁决那些会改变结果的分歧。</p>
+<blockquote>
+<p>历史重编 · 2026-12-18（北京时间）。本期证据截至 2026-12-06，早期材料作背景，文中算例为分析示例。</p>
+</blockquote>
+<h2 id="section-2">证据与分析</h2>
+<h3>今日技术深读｜从常用连接找线索，怎样识别沿用多年的错误</h3>
+<p>本周回看10月24日提交的 <a href="https://arxiv.org/abs/2610.33946v1" rel="noopener noreferrer">Schema-Free Text-to-SQL 论文初稿</a>。研究者从查询日志中解析表的共同出现、连接关系和字段用法，构造知识图，再按问题中的业务实体检索相关结构。作者在工业环境专家评价和 Beaver 基准中报告了相对相似度检索的改善。其前提是已有查询留下足够信息；刚投产的系统、长期无人查询的字段未必具备这种条件。</p>
+<p><strong>最常见的一条连接是怎样误导模型的</strong></p>
+<p>设一个客户在两个月内先后使用两个号码，月末主表只显示当前号码。过去的营销清单一直按当前号码找客户，因为发送短信只需知道今天能联系谁。分析师现在要按事件发生时的客户归属统计两个月收入，沿用原连接就可能把旧号码的收入分给后来使用它的人。两段 SQL 都能正常运行，也都有很多历史先例。真正改变结论的是时间语义。</p>
+<p>可以先从日志提取一条高频连接及其常见筛选条件，再主动找使用同一对表却加入起止日期的少数查询。把两类样本放到同一组发生过转户的记录上，展示多出来和消失的行。业务人员只需判断当前任务在问哪一种归属。若专家认可差异，保存的应该是“用于触达”和“用于历史归属”两条带条件的关系，而不是强行选出唯一正确的连接。</p>
+<p><strong>日志里还埋着使用偏差</strong></p>
+<p>同一个定时任务每天跑几十次，不能算几十位独立分析师都赞同。可按查询结构去掉参数变化和自动重试，再按团队、用途和生效期分组。近期查询突然集中使用一个临时表，原因可能是上游正在维修。把临时绕行当成企业长期定义，维修结束后反而让模型走错路。原始日志中的个人标识与常量也不必进入检索上下文，结构和受控样本已能回答多数问题。</p>
+<p>当业务指标稳定、权威定义清晰时，从获批指标直接生成查询更省事。只有文档与实际使用脱节、跨域问题不断出现时，才有必要付出维护关系图的成本。</p>
+<p><strong>让模型主动找一次反对自己的证据</strong></p>
+<p>假设模型建议按当前持有人统计收入。可以请它再找一份近期做过追溯调账、且使用同一套源表的查询，把两者连接条件并排放置。如果只搜与原问题措辞最相近的脚本，往往找不到那份被命名为“异常冲销”的关键材料。按表组合反查，再从差异条件找业务原因，检索方向恰好相反。</p>
+<p>保留这种反向查找还有一个好处。两支团队各维护一套看似矛盾的规则，可能因为一方按出账日、另一方按到账日确认收入。让两人对着一笔跨月交易说明理由，比让双方评审整份自动生成的数据字典更省时间。找不到反例时，也要区分没有历史材料、无权读取和确实没有其他写法。</p>
+<h3>多源信号雷达</h3>
+<ul>
+<li>【技术文档】12月4日原站说明如何从GCP读取Unity Catalog管理的Iceberg表，涉及标准元数据和Parquet文件（<a href="https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp" rel="noopener noreferrer">Databricks</a>）｜跨引擎看见相同列，还要查过滤规则和授权身份是否一致</li>
+<li>【技术文档】11月17日领域本体教程先处理业务意义和规则，再讨论物理模式（<a href="https://neo4j.com/blog/developer/the-knowledge-layer-for-enterprise-ai-domain-ontology/" rel="noopener noreferrer">Neo4j</a>）｜可以拿历史SQL挖出候选关系，再要求领域人员解释其中最常用的例外</li>
+<li>【商业财务】11月26日杭州创新论坛讨论具身智能与工业设备互联（<a href="https://www.gsma.com/newsroom/press-release/gsma-innovation-forum-in-hangzhou-explores-how-ai-is-becoming-embedded-across-devices-robots-and-industry/" rel="noopener noreferrer">GSMA</a>）｜不同设备产生的同名状态要注明协议和测量条件，跨行业复制首先遇到语义差异</li>
+</ul>
+<h2 id="section-3">对产品和研发的启示</h2>
+<p>建议先交付一份能点开来源的关系候选清单。每行给出常用查询意图、连接键、过滤条件、反例和最后确认人。模型可自动建议哪些旧报表可能受到口径变化影响。正式发布指标仍要由业务负责人确认，特别是涉及结算和跨部门考核时。</p>
+<p>本周从表结构、合同例外到共享资源看到的共同约束是错误也可能被高效复用。比起增加更多可选表，先减少一次错误连接被复制到多张报表的机会，更容易解释这项投入的价值。</p>
+<h2 id="section-4">后续跟踪</h2>
+<p>后续查找带时间切分的评估，验证只用旧日志能否适应新表、新业务和新口径。若提升主要集中在训练期已有查询的改写，应把该能力定位为旧报表检索与迁移辅助。</p>
+</div>
+    <div class="ai-share-bar">
+    <span>研究工具 · 快速引用或带入 AI 深入讨论</span>
+    <div class="ai-share-actions">
+      <button id="copy-citation" class="tool-btn" type="button">复制 Markdown 引用</button>
+      <button id="copy-ai-context" class="tool-btn" type="button">✦ 复制给 AI 追问</button>
+    </div>
+  </div>
+    <nav class="issue-nav" aria-label="相邻期次"><a class="nav-prev" href="/ai/daily/2026-12-05/"><small>← 上一期 · 2026-12-05</small><span>2026-12-05｜日报｜共享数据服务遇到突发流量，谁该先排队？</span></a><a class="nav-next" href="/ai/daily/2026-12-07/"><small>下一期 · 2026-12-07 →</small><span>2026-12-07｜日报｜模型服务中断时，什么时候可以换一家继续？</span></a></nav>
+    
+    <section class="related-box">
+        <h3>相关阅读与延伸讨论</h3>
+        <div class="related-list"><a class="related-item" href="/ai/daily/2026-12-16/">
+          <small>相关讨论 · 权限与授权 / 回归与评测 · 2026-12-16</small>
+          <strong>2026-12-16｜日报｜助手学到的业务经验，何时值得升为企业定义？ ↗</strong>
+        </a><a class="related-item" href="/ai/daily/2026-12-17/">
+          <small>相关讨论 · 权限与授权 / 回归与评测 · 2026-12-17</small>
+          <strong>2026-12-17｜日报｜无人机传回读数以后，谁能把它变成一张有效工单？ ↗</strong>
+        </a><a class="related-item" href="/ai/weekly/2026-11-04_09/">
+          <small>相关讨论 · 权限与授权 / 回归与评测 · 2026-11-09</small>
+          <strong>2026-11-04 至 2026-11-09｜周报｜从生成代码到交付任务，工具链还缺哪些环节？ ↗</strong>
+        </a></div>
+      </section>
+    <div class="issue-end">
+      <a href="/ai/">浏览全部情报 ↗</a>
+      <a href="/knowledge-map/">在知识星图中探索 ↗</a>
+      <a href="/#articles">阅读观点文章 ↗</a>
+    </div>
+  </article>
+</div></main>
+  <footer class="family-footer">
+  <div class="footer-copy">
+    <span>© 2026 朕有话说 · 观前沿，积所学，言所思。</span>
+    <div class="footer-links">
+      <a href="/ai/">AI 情报归档 ↗</a>
+      <a href="/topics/">主题与概念 ↗</a>
+      <a href="/knowledge-map/">知识星图 2.0 ↗</a>
+      <a href="/rss.xml">RSS 订阅 ↗</a>
+    </div>
+  </div>
+  <div class="living-art-box footer-scene-box">
+    <picture class="living-art-fallback">
+      <source srcset="/mother-cats-footer.webp?v=991c6886" type="image/webp">
+      <img class="footer-family-scene" src="/mother-cats-footer.png?v=991c6886" alt="妈妈坐在长凳上，轻抚狸花妈妈，三花小猫依偎在身旁" width="320" height="214" loading="lazy" decoding="async">
+    </picture>
+    <canvas class="living-art-canvas footer-family-canvas" data-living-art="footer" data-lazy="true" data-src="/mother-cats-footer.webp?v=991c6886" aria-hidden="true"></canvas>
+  </div>
+</footer>
+  <div id="hover-preview" role="tooltip" aria-hidden="true"></div>
+  <dialog id="search-dialog" aria-label="全站命令与全文搜索">
+    <div class="search-head">
+      <span id="search-meta" class="search-meta">全文搜索文章、主题或期刊 · 输入 &gt; 执行快捷命令</span>
+      <button id="close-search" type="button" aria-label="关闭搜索">关闭 ×</button>
+    </div>
+    <input id="search-input" type="search" aria-label="搜索关键词或命令" placeholder="输入关键词全文检索，或输入 > 查看快捷命令…">
+    <div class="search-shortcuts" aria-label="快捷入口">
+      <button type="button" data-search-preset=">">&gt; 快捷命令</button>
+      <button type="button" data-search-preset="数据语义">#数据语义</button>
+      <button type="button" data-search-preset="权限与授权">#权限与授权</button>
+      <button type="button" data-search-preset="交付复用">#交付复用</button>
+      <button type="button" data-search-preset="Claude Code">Claude Code</button>
+    </div>
+    <div id="search-results"></div>
+  </dialog>
+  <dialog id="quote-poster-dialog" class="poster-dialog" aria-label="导出玄黑哑金金句海报">
+    <div class="poster-head">
+      <div>
+        <span class="eyebrow">ZHEN QUOTE POSTER</span>
+        <strong class="poster-head-title">玄黑哑金金句海报</strong>
+      </div>
+      <button id="close-poster" type="button" aria-label="关闭海报弹窗">关闭 ×</button>
+    </div>
+    <div class="poster-body">
+      <div class="poster-preview-wrap">
+        <canvas id="quote-poster-canvas" width="1080" height="1440"></canvas>
+      </div>
+      <div class="poster-controls">
+        <label class="poster-field">
+          <span>金句正文（支持先划选文中段落再点击生成，或直接编辑）</span>
+          <textarea id="poster-quote-input" rows="4" maxlength="220"></textarea>
+        </label>
+        <div class="poster-theme-row" role="group" aria-label="海报版式切换">
+          <button type="button" class="tool-btn is-active" data-poster-theme="dark">玄黑哑金</button>
+          <button type="button" class="tool-btn" data-poster-theme="light">宣纸古籍</button>
+        </div>
+        <div class="poster-actions">
+          <button type="button" class="primary" id="poster-download">下载高清 PNG <span>↓</span></button>
+          <button type="button" class="tool-btn" id="poster-copy">复制图片</button>
+        </div>
+        <div class="poster-status" id="poster-status" aria-live="polite">1080 × 1440 高清竖版海报 · 纯本地零延迟生成</div>
+      </div>
+    </div>
+  </dialog>
+  <script src="/site.js?v=589c6a95" defer></script>
+  <script src="/living-art.js?v=b70c1dac" defer></script>
+</body>
+</html>

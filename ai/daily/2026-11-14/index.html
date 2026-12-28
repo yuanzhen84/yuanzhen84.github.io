@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>2026-11-14｜日报｜多会话研发工作台如何划定项目信任边界？ · 朕有话说</title>
+  <meta name="description" content="今日核心判断：AI Agent 的工程化正在同时向两个方向推进——更强的任务执行能力，以及更严格的安全与授权边界。">
+  <link rel="canonical" href="https://yuanzhen84.github.io/ai/daily/2026-11-14/">
+  <meta property="og:site_name" content="朕有话说">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="2026-11-14｜日报｜多会话研发工作台如何划定项目信任边界？ · 朕有话说">
+  <meta property="og:description" content="今日核心判断：AI Agent 的工程化正在同时向两个方向推进——更强的任务执行能力，以及更严格的安全与授权边界。">
+  <meta property="og:url" content="https://yuanzhen84.github.io/ai/daily/2026-11-14/">
+  <meta property="og:image" content="https://yuanzhen84.github.io/og-cover.jpg?v=9ee4f73c">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2026-11-14｜日报｜多会话研发工作台如何划定项目信任边界？ · 朕有话说">
+  <meta name="twitter:description" content="今日核心判断：AI Agent 的工程化正在同时向两个方向推进——更强的任务执行能力，以及更严格的安全与授权边界。">
+  <meta name="twitter:image" content="https://yuanzhen84.github.io/og-cover.jpg?v=9ee4f73c">
+  <link rel="alternate" type="application/rss+xml" title="朕有话说 · RSS" href="/rss.xml">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png">
+  <link rel="stylesheet" href="/style.css?v=aef62193">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"2026-11-14｜日报｜多会话研发工作台如何划定项目信任边界？","description":"今日核心判断：AI Agent 的工程化正在同时向两个方向推进——更强的任务执行能力，以及更严格的安全与授权边界。","datePublished":"2026-11-14","inLanguage":"zh-CN","mainEntityOfPage":"https://yuanzhen84.github.io/ai/daily/2026-11-14/","author":{"@type":"Person","name":"朕有话说"},"publisher":{"@type":"Organization","name":"朕有话说"}}</script>
+</head>
+<body class="story-version version-flight">
+  <script>try{if(localStorage.getItem('zhen-reading')==='light')document.body.classList.add('light');var fs=localStorage.getItem('zhen-font-size');if(fs)document.body.dataset.fontSize=fs;}catch{}</script>
+  <div class="progress"></div>
+  <header>
+  <a class="brand" href="/">
+    <span class="brand-seal-wrap">
+      <picture>
+        <source srcset="/brand-emblem.webp?v=58c306db" type="image/webp">
+        <img class="seal-art" src="/brand-emblem.png?v=58c306db" alt="盘龙环绕朕字徽章" width="52" height="52" decoding="async">
+      </picture>
+    </span>
+    <span>朕有话说<small>ZHEN · AI OBSERVATORY</small></span>
+  </a>
+  <nav aria-label="主导航"><a href="/" class="">观测站</a><a href="/knowledge-map/" class="">知识星图</a><a href="/ai/" class="active">情报</a><a href="/#articles" class="">观点</a></nav>
+  <button class="header-companions" type="button" data-issue-count="66" aria-label="狸花妈妈与三花小猫，点击查看观测站签语" title="狸花妈妈与三花小猫">
+    <span class="living-art-box header-cats-box">
+      <picture class="living-art-fallback">
+        <source srcset="/cats-family.webp?v=94b9d587" type="image/webp">
+        <img src="/cats-family.png?v=94b9d587" alt="依偎在一起的狸花妈妈和三花小猫" width="88" height="58" decoding="async">
+      </picture>
+      <canvas class="living-art-canvas" data-living-art="cats" data-src="/cats-family.webp?v=94b9d587" aria-hidden="true"></canvas>
+    </span>
+    <span class="cat-whisper" aria-live="polite">已持续收录 66 期 AI 情报 · 喵</span>
+  </button>
+  <div class="header-tools">
+    <button class="theme-toggle header-theme" type="button" aria-label="切换为浅色阅读" title="切换为浅色阅读">☼</button>
+    <button class="search" type="button" aria-label="搜索内容">⌕ 搜索 <kbd>⌘ K</kbd></button>
+  </div>
+</header>
+  <main><section class="reading-head">
+  <div class="breadcrumb"><a href="/">观测站</a> / <a href="/ai/">AI 情报</a></div>
+  <div class="eyebrow">ZHEN / READING</div>
+  <h1>2026-11-14｜日报｜多会话研发工作台如何划定项目信任边界？</h1>
+  
+  <div class="card-pills" style="margin-top:14px"><a class="concept-chip" href="/knowledge-map/?concept=%E6%9D%83%E9%99%90%E4%B8%8E%E6%8E%88%E6%9D%83">#权限与授权</a><a class="concept-chip" href="/knowledge-map/?concept=%E5%AE%89%E5%85%A8%E9%9A%94%E7%A6%BB">#安全隔离</a><a class="concept-chip" href="/knowledge-map/?concept=%E5%9B%9E%E5%BD%92%E4%B8%8E%E8%AF%84%E6%B5%8B">#回归与评测</a><a class="concept-chip" href="/knowledge-map/?concept=%E4%B8%8A%E4%B8%8B%E6%96%87%E6%B2%BB%E7%90%86">#上下文治理</a><a class="concept-chip" href="/knowledge-map/?concept=%E5%B7%A5%E5%85%B7%E5%8D%8F%E8%AE%AE">#工具协议</a><a class="concept-chip" href="/knowledge-map/?concept=%E4%BA%A4%E4%BB%98%E5%A4%8D%E7%94%A8">#交付复用</a></div>
+  <div class="reading-meta">
+    <span>2026-11-14 · 每日简报</span>
+    
+    <div class="reading-tools">
+      <button class="tool-btn quote-card-btn" type="button" data-quote-card data-quote-title="2026-11-14｜日报｜多会话研发工作台如何划定项目信任边界？" data-quote-text="今日核心判断：AI Agent 的工程化正在同时向两个方向推进——更强的任务执行能力，以及更严格的安全与授权边界。" data-quote-meta="2026-11-14 · 每日简报" data-quote-date="2026-11-14" data-quote-url="/ai/daily/2026-11-14/" data-quote-tags="权限与授权|安全隔离|回归与评测">✦ 金句卡</button>
+      <button id="toggle-font" class="tool-btn" type="button">字号: 中</button>
+      <button id="toggle-zen" class="tool-btn" type="button" aria-pressed="false">聚焦阅读</button>
+      <button class="theme-toggle" type="button">☼ 浅色阅读</button>
+    </div>
+  </div>
+</section>
+<div class="reading-layout">
+  <aside class="toc">
+    <div class="eyebrow">目录 / CONTENTS</div>
+    <a href="#section-1">本期判断</a><a href="#section-2">证据与分析</a><a href="#section-3">对产品和研发的启示</a><a href="#section-4">后续跟踪</a>
+    <div id="toc-remaining" class="toc-remaining"></div>
+  </aside>
+  <article>
+    <details class="mobile-toc"><summary>目录 / CONTENTS（4 节）</summary><nav aria-label="文章目录"><a href="#section-1">本期判断</a><a href="#section-2">证据与分析</a><a href="#section-3">对产品和研发的启示</a><a href="#section-4">后续跟踪</a></nav></details>
+    <div class="reader-note">来源于已归档的 AI 资讯任务。文中研判与实践建议为 AI 辅助分析，请结合原始来源阅读。</div>
+    <div class="prose"><h2 id="section-1">本期判断</h2>
+<p>北京时间 07:43 · 检索窗口：11月13日07:43—11月14日07:43（北京时间）</p>
+<p><strong>今日核心判断：AI Agent 的工程化正在同时向两个方向推进——更强的任务执行能力，以及更严格的安全与授权边界。</strong></p>
+<p>本期核实了3项符合主题且具有原始来源的重要更新。没有为了达到5条而重复昨日模型发布，或将旧消息包装为新动态。</p>
+<p><strong>3 条核实动态</strong></p>
+<p><strong>1 项重点研究</strong></p>
+<p><strong>3 条研发实践建议</strong></p>
+<p>本期均有官方原始来源。两项公告仅有发布日期，未公开精确时分，无法严格确认处于滚动24小时内。</p>
+<h2 id="section-2">证据与分析</h2>
+<h3>一、今日重点动态</h3>
+<h4>01｜Codex CLI 0.169.0 发布：多侧边会话、历史任务搜索与更严格的项目信任控制</h4>
+<p>2026年11月13日 08:37 UTC（北京时间16:37） · 官方 GitHub Release · AI Coding</p>
+<p>(优先研究)</p>
+<p><strong>事实摘要：</strong> OpenAI 发布 Codex CLI 0.169.0，主要更新包括多侧边聊天标签页、重启后恢复本地侧边会话、历史任务搜索、长会话执行细节折叠，以及自定义模型提供商配置。</p>
+<p>安全方面，<code>codex exec</code> 在不受信任的目录中继续禁用项目配置和 MCP Server，即使启用了 <code>--sandbox workspace-write</code> 也不会自动授予信任。需要通过明确的 <code>--trust</code> 操作授权。此外修复了 Windows 沙箱及 PowerShell 路径处理问题。</p>
+<p><strong>技术亮点：</strong> Codex CLI 从单会话终端工具，进一步发展为支持多任务上下文管理的开发工作台，同时强化执行环境的信任边界。</p>
+<p><strong>应用价值：</strong> 适合研发人员在主开发任务之外并行开展文档查询、代码审查和技术问题分析。对于部门统一使用 Codex，项目信任配置和 MCP 权限需要纳入安全规范。</p>
+<p><strong>分析判断：</strong> 多会话能力提高的是上下文组织和任务切换效率，不代表多个 Agent 自动协作。实际提效仍需测试。</p>
+<p>可信度：高，官方版本记录；具体效果尚无独立实测。</p>
+<p>原文：<a href="https://github.com/openai/codex/releases/tag/rust-v0.169.0" rel="noopener noreferrer">Codex CLI 0.169.0 Release Notes</a></p>
+<hr />
+<h4>02｜GitHub AI Scan 支持 REST API 批量管理：AI 安全扫描走向平台治理</h4>
+<p>2026年11月13日，精确时间未披露 · GitHub Changelog · 研发质量 / 安全治理</p>
+<p><strong>事实摘要：</strong> GitHub 宣布，AI Scan for repositories 可以通过 REST API 在组织和仓库层面开启或关闭。新增 <code>repository_scan</code> 配置，支持通过脚本和基础设施即代码统一管理。</p>
+<p>组织策略可以限制仓库级设置，企业策略禁止时 API 返回 <code>422</code>。启用功能不会自动开始扫描，扫描仍需触发并消耗相应 AI Credits。该能力处于公开预览阶段。</p>
+<p><strong>技术亮点：</strong> 将 AI 安全扫描从人工配置转为可编程的组织级策略管理，并与现有 PR 扫描配置统一。</p>
+<p><strong>应用价值：</strong> 适合拥有多个产品仓库的研发部门，按业务重要性、代码敏感程度和成本预算分批启用 AI 扫描。</p>
+<p><strong>分析判断：</strong> AI Coding 越普及，越需要把代码安全检查作为交付流水线的标准能力，而不是依赖开发者个人判断。</p>
+<p>可信度：高，官方更新日志；仅确认发布日期。</p>
+<p>原文：<a href="https://github.blog/changelog/2026-11-13-manage-ai-scan-for-repositories-using-the-rest-api/" rel="noopener noreferrer">GitHub AI Scan REST API 更新</a></p>
+<hr />
+<h4>03｜OpenAI 发布 ChatGPT Wallet：Agent 商业执行引入逐笔授权和支付令牌</h4>
+<p>2026年11月13日，精确时间未披露 · OpenAI 官方 · Agent 商业应用</p>
+<p><strong>事实摘要：</strong> OpenAI 发布 ChatGPT Wallet，与 American Express、Mastercard 和 Visa 合作。用户添加银行卡后，Agent 可发起购买流程，但每笔交易需要用户审核并通过生物识别等安全检查确认。</p>
+<p>支付网络提供替代真实银行卡信息的支付令牌，商家和 Agent 不直接获得用户真实卡片信息。首批面向美国符合条件的 ChatGPT Pro 成年用户，通过 Dots 逐步开放。</p>
+<p><strong>技术亮点：</strong> Agent 不只是建议购买，而是进入真实交易执行流程；通过逐笔确认、支付令牌和交易记录限制自动执行风险。</p>
+<p><strong>应用价值：</strong> 对运营商自助服务、套餐变更、增值业务订购和业务流程 Agent 有参考意义：业务执行必须与授权、风控、审计分层设计。</p>
+<p><strong>分析判断：</strong> 未来企业 Agent 的竞争力不仅取决于能否调用工具，更取决于能否在明确授权范围内可靠执行业务。</p>
+<p>可信度：高，官方产品公告；实际商户兼容性及成功率尚待验证。</p>
+<p>原文：<a href="https://openai.com/index/introducing-chatgpt-wallet/" rel="noopener noreferrer">OpenAI：Introducing ChatGPT Wallet</a></p>
+<hr />
+<h3>二、深度研究：Codex CLI 0.169.0 的多会话工作台与信任机制</h3>
+<p><a href="https://github.com/openai/codex" rel="noopener noreferrer">OpenAI Codex 官方仓库</a></p>
+<p><strong>研究目标：</strong> 验证新版本是否能改善开发人员在多个相关任务之间切换时的效率，并检查 MCP、沙箱和项目信任配置是否满足部门安全要求。</p>
+<h4>建议的工作方式</h4>
+<p><strong>主会话：实现研发任务</strong></p>
+<p>需求理解 → 编码 → 测试 → 提交</p>
+<p><strong>侧边会话 A</strong></p>
+<p>查阅 API / 技术文档</p>
+<p><strong>侧边会话 B</strong></p>
+<p>问题分析 / 审查建议</p>
+<p><strong>统一人工验收</strong></p>
+<p>代码质量 · 测试结果 · 权限检查 · 交付时间</p>
+<p>示意为建议的研发使用方式，不表示 Codex 已自动实现多 Agent 任务调度。</p>
+<h4>上手路径</h4>
+<ol>
+<li><p><strong>准备独立测试仓库。</strong> 使用不包含生产密钥或敏感客户数据的项目，记录当前 Codex CLI 版本。</p>
+</li>
+<li><p><strong>升级并验证版本。</strong> 参考官方仓库安装说明，运行 <code>codex --version</code>，确认升级到0.169.0。</p>
+</li>
+<li><p><strong>启用实验工作台。</strong> 在 <code>~/.codex/config.toml</code> 中设置：</p>
+<pre><code class="language-toml">[features]
+tui_workspace = true
+</code></pre>
+<p>此功能为可选能力，实际交互方式以对应版本的帮助信息为准。</p>
+</li>
+<li><p><strong>进行三组对照实验。</strong> 分别使用单会话、主会话加侧边会话、以及现有人工工作流，完成相同复杂度的代码任务。</p>
+</li>
+<li><p><strong>测试安全边界。</strong> 在不受信任的测试目录验证 MCP 配置不会被自动启用；仅在经过审查的目录中显式授予信任。不要在生产仓库中尝试绕过安全限制。</p>
+</li>
+</ol>
+<p>建议记录以下指标：</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="资讯表格"><table>
+<thead>
+<tr>
+<th>指标</th>
+<th>观察目标</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>任务完成时间</td>
+<td>多会话是否减少等待和切换</td>
+</tr>
+<tr>
+<td>人工干预次数</td>
+<td>是否降低重复解释上下文的成本</td>
+</tr>
+<tr>
+<td>测试通过率</td>
+<td>是否保持交付质量</td>
+</tr>
+<tr>
+<td>上下文错误次数</td>
+<td>多会话是否引入混淆</td>
+</tr>
+<tr>
+<td>MCP 权限异常</td>
+<td>是否存在越权或误授权</td>
+</tr>
+</tbody></table></div>
+<h2 id="section-3">对产品和研发的启示</h2>
+<h3>三、给研发团队的三条实践建议</h3>
+<p><strong>1. 开展 Codex 多会话工程效能试点</strong></p>
+<p>周期：2周</p>
+<p>选取10名开发人员、20个可比任务，测试新工作台对编码、调试和审查工作的实际影响。</p>
+<p><strong>验收指标：</strong> 任务完成时间、测试通过率、人工干预次数；不预设提效百分比。</p>
+<hr />
+<p><strong>2. 建立 AI Coding 的统一安全基线</strong></p>
+<p>周期：3周</p>
+<p>将项目目录信任、MCP Server 白名单、代码扫描、密钥保护和人工审查要求纳入部门 AI Coding 使用规范。</p>
+<p><strong>验收指标：</strong> 重点仓库安全基线覆盖率、误授权次数、严重漏洞漏检情况。</p>
+<hr />
+<p><strong>3. 为 DataChat / DAAgent 建立业务执行授权分层</strong></p>
+<p>周期：4周</p>
+<p>参考 ChatGPT Wallet 的设计，将业务操作划分为只读查询、低风险写入、高风险交易三类，明确审批、权限验证、审计与回滚要求。</p>
+<p><strong>验收指标：</strong> 高风险操作授权覆盖率、审计记录完整率、未经授权执行次数。</p>
+<h2 id="section-4">后续跟踪</h2>
+<h3>四、来源覆盖与核验说明</h3>
+<p>本期实际检索和核对了 OpenAI 官方公告、GitHub 官方 Changelog、Codex 官方 GitHub Release、Anthropic 官方发布页、Google AI 官方页面，以及部分技术资讯索引。</p>
+<p>检索中还发现了 Gemini 4 Hydrogen、Claude Fable 5.2、Google A2UI 等内容，但它们已在此前简报中出现或不属于本期首次发布，因此没有重复收录。</p>
+<p>X、YouTube、今日头条、arXiv、Hugging Face、TM Forum 等渠道本次未获得可充分核验的新增独立事件，不能声称完成了这些平台的全面监测。也没有找到足够可靠的新证据，支持在本期单独收录 Claude Code、Cursor、OpenCode 或运营商领域的重大新版本。</p>
+<p><strong>本期最值得带回团队的结论：</strong> Codex 的多任务交互能力在增强，但真正决定企业能否规模化使用 AI Agent 的，是清晰的权限边界、可重复的质量评测和可审计的业务执行机制。</p>
+</div>
+    <div class="ai-share-bar">
+    <span>研究工具 · 快速引用或带入 AI 深入讨论</span>
+    <div class="ai-share-actions">
+      <button id="copy-citation" class="tool-btn" type="button">复制 Markdown 引用</button>
+      <button id="copy-ai-context" class="tool-btn" type="button">✦ 复制给 AI 追问</button>
+    </div>
+  </div>
+    <nav class="issue-nav" aria-label="相邻期次"><a class="nav-prev" href="/ai/daily/2026-11-13/"><small>← 上一期 · 2026-11-13</small><span>2026-11-13｜日报｜动态界面如何承接 Agent 的执行结果？</span></a><a class="nav-next" href="/ai/daily/2026-11-15/"><small>下一期 · 2026-11-15 →</small><span>2026-11-15｜日报｜编码工具升级后怎样识别安全回归？</span></a></nav>
+    <section class="related-box">
+        <h3>被后续内容引用与回应（双向反链 · 1）</h3>
+        <div class="related-list"><a class="related-item" href="/ai/weekly/2026-11-10_16/">
+          <small>每周研究 · 2026-11-16</small>
+          <strong>2026-11-10 至 2026-11-16｜周报｜Agent 工具升级后，怎样判断交付能力真的提高了？ ↗</strong>
+        </a></div>
+      </section>
+    <section class="related-box">
+        <h3>相关阅读与延伸讨论</h3>
+        <div class="related-list"><a class="related-item" href="/ai/daily/2026-11-17/">
+          <small>相关讨论 · 权限与授权 / 安全隔离 · 2026-11-17</small>
+          <strong>2026-11-17｜日报｜企业迁移 Copilot Harness 时要保留哪些治理能力？ ↗</strong>
+        </a><a class="related-item" href="/ai/daily/2026-11-18/">
+          <small>相关讨论 · 权限与授权 / 安全隔离 · 2026-11-18</small>
+          <strong>2026-11-18｜日报｜怎样用 Copilot Evals 比较执行过程？ ↗</strong>
+        </a><a class="related-item" href="/ai/daily/2026-11-20/">
+          <small>相关讨论 · 权限与授权 / 安全隔离 · 2026-11-20</small>
+          <strong>2026-11-20｜日报｜MCP 工具调用失败时应怎样处理？ ↗</strong>
+        </a></div>
+      </section>
+    <div class="issue-end">
+      <a href="/ai/">浏览全部情报 ↗</a>
+      <a href="/knowledge-map/">在知识星图中探索 ↗</a>
+      <a href="/#articles">阅读观点文章 ↗</a>
+    </div>
+  </article>
+</div></main>
+  <footer class="family-footer">
+  <div class="footer-copy">
+    <span>© 2026 朕有话说 · 观前沿，积所学，言所思。</span>
+    <div class="footer-links">
+      <a href="/ai/">AI 情报归档 ↗</a>
+      <a href="/topics/">主题与概念 ↗</a>
+      <a href="/knowledge-map/">知识星图 2.0 ↗</a>
+      <a href="/rss.xml">RSS 订阅 ↗</a>
+    </div>
+  </div>
+  <div class="living-art-box footer-scene-box">
+    <picture class="living-art-fallback">
+      <source srcset="/mother-cats-footer.webp?v=991c6886" type="image/webp">
+      <img class="footer-family-scene" src="/mother-cats-footer.png?v=991c6886" alt="妈妈坐在长凳上，轻抚狸花妈妈，三花小猫依偎在身旁" width="320" height="214" loading="lazy" decoding="async">
+    </picture>
+    <canvas class="living-art-canvas footer-family-canvas" data-living-art="footer" data-lazy="true" data-src="/mother-cats-footer.webp?v=991c6886" aria-hidden="true"></canvas>
+  </div>
+</footer>
+  <div id="hover-preview" role="tooltip" aria-hidden="true"></div>
+  <dialog id="search-dialog" aria-label="全站命令与全文搜索">
+    <div class="search-head">
+      <span id="search-meta" class="search-meta">全文搜索文章、主题或期刊 · 输入 &gt; 执行快捷命令</span>
+      <button id="close-search" type="button" aria-label="关闭搜索">关闭 ×</button>
+    </div>
+    <input id="search-input" type="search" aria-label="搜索关键词或命令" placeholder="输入关键词全文检索，或输入 > 查看快捷命令…">
+    <div class="search-shortcuts" aria-label="快捷入口">
+      <button type="button" data-search-preset=">">&gt; 快捷命令</button>
+      <button type="button" data-search-preset="数据语义">#数据语义</button>
+      <button type="button" data-search-preset="权限与授权">#权限与授权</button>
+      <button type="button" data-search-preset="交付复用">#交付复用</button>
+      <button type="button" data-search-preset="Claude Code">Claude Code</button>
+    </div>
+    <div id="search-results"></div>
+  </dialog>
+  <dialog id="quote-poster-dialog" class="poster-dialog" aria-label="导出玄黑哑金金句海报">
+    <div class="poster-head">
+      <div>
+        <span class="eyebrow">ZHEN QUOTE POSTER</span>
+        <strong class="poster-head-title">玄黑哑金金句海报</strong>
+      </div>
+      <button id="close-poster" type="button" aria-label="关闭海报弹窗">关闭 ×</button>
+    </div>
+    <div class="poster-body">
+      <div class="poster-preview-wrap">
+        <canvas id="quote-poster-canvas" width="1080" height="1440"></canvas>
+      </div>
+      <div class="poster-controls">
+        <label class="poster-field">
+          <span>金句正文（支持先划选文中段落再点击生成，或直接编辑）</span>
+          <textarea id="poster-quote-input" rows="4" maxlength="220"></textarea>
+        </label>
+        <div class="poster-theme-row" role="group" aria-label="海报版式切换">
+          <button type="button" class="tool-btn is-active" data-poster-theme="dark">玄黑哑金</button>
+          <button type="button" class="tool-btn" data-poster-theme="light">宣纸古籍</button>
+        </div>
+        <div class="poster-actions">
+          <button type="button" class="primary" id="poster-download">下载高清 PNG <span>↓</span></button>
+          <button type="button" class="tool-btn" id="poster-copy">复制图片</button>
+        </div>
+        <div class="poster-status" id="poster-status" aria-live="polite">1080 × 1440 高清竖版海报 · 纯本地零延迟生成</div>
+      </div>
+    </div>
+  </dialog>
+  <script src="/site.js?v=589c6a95" defer></script>
+  <script src="/living-art.js?v=b70c1dac" defer></script>
+</body>
+</html>

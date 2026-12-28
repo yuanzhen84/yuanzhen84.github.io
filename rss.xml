@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>朕有话说 · AI 前沿观测站</title>
+  <link>https://yuanzhen84.github.io/</link>
+  <atom:link href="https://yuanzhen84.github.io/rss.xml" rel="self" type="application/rss+xml" />
+  <description>个人 AI 前沿观测、技术积累与观点分享：每日 AI 情报、每周研究、月度学报与工程实践长文。</description>
+  <language>zh-CN</language>
+  <lastBuildDate>Mon, 28 Dec 2026 00:00:00 GMT</lastBuildDate>
+  <item>
+    <title>2026-12-28｜日报｜收件箱只查两次数据库，为什么还要看最后一条消息？</title>
+    <link>https://yuanzhen84.github.io/ai/daily/2026-12-28/</link>
+    <guid isPermaLink="true">https://yuanzhen84.github.io/ai/daily/2026-12-28/</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>每日简报</category>
+    <description>打开助手的收件箱，用户要先判断哪件事还需要自己接手。把几十个会话的摘要合并读取，能减少往返数据库的次数。要知道这个改动是否真的有用，还得看列表有没有漏掉刚发生的变化，以及单个超长会话是否拖慢整页。</description>
+  </item>
+  <item>
+    <title>2026-12-27｜日报｜屏幕上只多了一个换行，交给下游的文件还一样吗？</title>
+    <link>https://yuanzhen84.github.io/ai/daily/2026-12-27/</link>
+    <guid isPermaLink="true">https://yuanzhen84.github.io/ai/daily/2026-12-27/</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>每日简报</category>
+    <description>同一条查询有两位读者。坐在终端前的人希望下一行提示符清清楚楚，接收输出的程序却可能要求结果逐字节保持原样。把两者的要求分开，可以避免一次排版调整悄悄改变交接文件。</description>
+  </item>
+  <item>
+    <title>2026-12-21 至 2026-12-27｜周报｜撤掉一条错误关系，怎样保住另一份有效授权？</title>
+    <link>https://yuanzhen84.github.io/ai/weekly/2026-12-21_2026-12-27/</link>
+    <guid isPermaLink="true">https://yuanzhen84.github.io/ai/weekly/2026-12-21_2026-12-27/</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <category>每周研究</category>
+    <description>- 技术突破：把“修改关系”做成一次可以预演的业务操作。请使用者指出一个应该改变的对象，再指出一个必须保持原样的邻近对象。系统据此展示修改前后的具体差异，最后从实际消费方回读。</description>
+  </item>
+  <item>
+    <title>2026-12-26｜日报｜同一次网关升级，为什么一部手机登不进，另一部稍后才掉线？</title>
+    <link>https://yuanzhen84.github.io/ai/daily/2026-12-26/</link>
+    <guid isPermaLink="true">https://yuanzhen84.github.io/ai/daily/2026-12-26/</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <category>每日简报</category>
+    <description>登录成功只能证明第一段流程走通了。手机要在用户不重新输入凭据的情况下继续工作，还要能读懂下一次续期的返回结果。网关多加一个字段，可能使两类手机在完全不同的时刻暴露同一类兼容问题。</description>
+  </item>
+  <item>
+    <title>2026-12-25｜日报｜助手说要清理临时文件，它看得见将被删掉的内容吗？</title>
+    <link>https://yuanzhen84.github.io/ai/daily/2026-12-25/</link>
+    <guid isPermaLink="true">https://yuanzhen84.github.io/ai/daily/2026-12-25/</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>每日简报</category>
+    <description>把“清理本次试算产生的文件”交给助手，最容易产生分歧的词是“本次”。人想到的是一次作业，工具看见的可能是一个目录。要判断助手能否自动执行，先看它能否把即将受影响的文件逐一对应到这次作业。</description>
+  </item>
+  <item>
+    <title>2026-12-24｜日报｜只想撤掉一张表的标签，为什么可能删掉整个术语？</title>
+    <link>https://yuanzhen84.github.io/ai/daily/2026-12-24/</link>
+    <guid isPermaLink="true">https://yuanzhen84.github.io/ai/daily/2026-12-24/</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <category>每日简报</category>
+    <description>给一张订单表撤掉“净收入”标签，和让全公司停用“净收入”这个术语，是两件影响范围完全不同的事。两个数据目录打通后，界面上看似温和的“归档”可能在另一端触发不可撤销的删除。让助手替人维护目录之前，先让它说清楚要改变哪个对象、哪些地方仍然引用它，以及改完到哪里核对。</description>
+  </item>
+  <item>
+    <title>2026-12-23｜日报｜助手升级后，昨天的对话为什么变成了空白？</title>
+    <link>https://yuanzhen84.github.io/ai/daily/2026-12-23/</link>
+    <guid isPermaLink="true">https://yuanzhen84.github.io/ai/daily/2026-12-23/</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <category>每日简报</category>
+    <description>昨天的对话还在存储里，今天的助手却可能读到一张白纸。LangGraph 修复的一处兼容问题说明，升级时要分别核对两件事，旧消息能否按原来的方式还原，以及还原之后下一条消息该往哪里写。</description>
+  </item>
+  <item>
+    <title>2026-12-22｜日报｜贷款合同改了，哪一季的杠杆率要重算？</title>
+    <link>https://yuanzhen84.github.io/ai/daily/2026-12-22/</link>
+    <guid isPermaLink="true">https://yuanzhen84.github.io/ai/daily/2026-12-22/</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>每日简报</category>
+    <description>贷款人问“离违约线还有多远”，最容易漏掉的一步，是确认每个季度究竟受哪一版合同约束。把修订条款放进检索结果，只解决了材料能否找到的问题。分析师还得能沿着一个数字，查回当季适用的定义、财报取值和计算过程。</description>
+  </item>
+  <item>
+    <title>2026-12-21｜日报｜客户改了一句话，原来的隐私检查还算数吗？</title>
+    <link>https://yuanzhen84.github.io/ai/daily/2026-12-21/</link>
+    <guid isPermaLink="true">https://yuanzhen84.github.io/ai/daily/2026-12-21/</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>每日简报</category>
+    <description>客服把一段已经检查过的对话交给模型，随后客户编辑了原消息，补上了联系方式。此时会话编号、消息条数甚至消息编号都可能保持原样。决定能否继续处理的关键，变成了上一次检查究竟覆盖了哪一版内容。</description>
+  </item>
+  <item>
+    <title>2026-12-20｜日报｜模型提前拟好下一段，什么时候必须作废？</title>
+    <link>https://yuanzhen84.github.io/ai/daily/2026-12-20/</link>
+    <guid isPermaLink="true">https://yuanzhen84.github.io/ai/daily/2026-12-20/</guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    <category>每日简报</category>
+    <description>提前生成下一段文字可以减少等待，也会产生最终用不上的计算。判断这项优化是否适合本地推理，要看用户等待期间有多少工作可以提前做，以及一旦猜错，能否把没有采用的结果彻底丢弃。</description>
+  </item>
+  <item>
+    <title>2026-12-14 至 2026-12-20｜周报｜两张报表都是八成，为什么回访名单对不上？</title>
+    <link>https://yuanzhen84.github.io/ai/weekly/2026-12-14_2026-12-20/</link>
+    <guid isPermaLink="true">https://yuanzhen84.github.io/ai/weekly/2026-12-14_2026-12-20/</guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    <category>每周研究</category>
+    <description>- 技术突破：优先让助手从旧查询、报表和说明书中找出会改变客户去留的条件，并生成能区分这些条件的样本。先解决名单的可解释性，再扩大自动生成查询的范围。</description>
+  </item>
+  <item>
+    <title>2026-12-19｜日报｜图算法移出数据库，为什么业务查询仍可能变慢？</title>
+    <link>https://yuanzhen84.github.io/ai/daily/2026-12-19/</link>
+    <guid isPermaLink="true">https://yuanzhen84.github.io/ai/daily/2026-12-19/</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <category>每日简报</category>
+    <description>图算法搬到独立机器上，在线数据库可以省下保存计算用图和运行算法的内存。业务查询能快多少，还得看取数和写回是否挤在同一个高峰。对限时交付的任务，原本显眼的内存不足还可能变成较难察觉的排队超时。</description>
+  </item>
+  <item>
+    <title>2026-12-18｜日报｜客服录音转写，为什么限定输出文字反而错得更多？</title>
+    <link>https://yuanzhen84.github.io/ai/daily/2026-12-18/</link>
+    <guid isPermaLink="true">https://yuanzhen84.github.io/ai/daily/2026-12-18/</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>每日简报</category>
+    <description>一段阿拉伯语录音，模型却用泰米尔文字回答。把可输出的字母限定为阿拉伯字母，看似能直接消除这类错误，实验中却有上千段录音只剩下不含字母的输出。对依靠转写结果生成工单的团队而言，最值得追问的是，换一套指令或规则以后，原先一眼就能发现的错误去了哪里？</description>
+  </item>
+  <item>
+    <title>2026-12-17｜日报｜无人机传回读数以后，谁能把它变成一张有效工单？</title>
+    <link>https://yuanzhen84.github.io/ai/daily/2026-12-17/</link>
+    <guid isPermaLink="true">https://yuanzhen84.github.io/ai/daily/2026-12-17/</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>每日简报</category>
+    <description>一张异常热区图能帮助人决定去哪里看，却不足以决定由谁维修。要让模型把现场信号交给运营部门，至少要把观测位置、设备身份、时间和责任范围对齐。检验一套方案能否复制到下一个园区，可以先看哪些关系必须重新确认。</description>
+  </item>
+  <item>
+    <title>2026-12-16｜日报｜助手学到的业务经验，何时值得升为企业定义？</title>
+    <link>https://yuanzhen84.github.io/ai/daily/2026-12-16/</link>
+    <guid isPermaLink="true">https://yuanzhen84.github.io/ai/daily/2026-12-16/</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <category>每日简报</category>
+    <description>同一个问题交给两个助手，可能分别得到两条经过各自团队反复修正的好答案。把它们收进公共目录之后，冲突才刚刚显现。共享本体的价值取决于能否解释每条经验的适用范围，并且允许低频但有依据的例外继续存在。</description>
+  </item>
+  <item>
+    <title>2026-12-15｜日报｜没有底表也能创建业务对象，谁来保管第一条事实？</title>
+    <link>https://yuanzhen84.github.io/ai/daily/2026-12-15/</link>
+    <guid isPermaLink="true">https://yuanzhen84.github.io/ai/daily/2026-12-15/</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <category>每日简报</category>
+    <description>客户刚提出一笔账单异议时，往往还没有正式工单。过去为让这条信息进入分析系统，团队可能先建一张空表，再写入首条记录。允许业务动作直接产生对象，可以缩短这条路，也把重复创建、正式编号和撤销责任提前到了产品设计阶段。</description>
+  </item>
+  <item>
+    <title>2026-12-14｜日报｜两位助手同时改一份知识，谁该保留最后一句话？</title>
+    <link>https://yuanzhen84.github.io/ai/daily/2026-12-14/</link>
+    <guid isPermaLink="true">https://yuanzhen84.github.io/ai/daily/2026-12-14/</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <category>每日简报</category>
+    <description>两个助手都从同一份客户说明出发，一个更正联系方式，另一个补上解约条件。若后提交的人用整篇新文本覆盖旧文件，两次修改都能得到成功提示，最后却只剩一次。协作编辑最先需要的能力，是在提交时认出助手依赖的原件已经变了。</description>
+  </item>
+  <item>
+    <title>2026-12-13｜日报｜湖仓直接服务客户后，哪些副本仍值得保留？</title>
+    <link>https://yuanzhen84.github.io/ai/daily/2026-12-13/</link>
+    <guid isPermaLink="true">https://yuanzhen84.github.io/ai/daily/2026-12-13/</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    <category>每日简报</category>
+    <description>同一张客流表被分析师和客户应用共同使用，最有价值的变化是少维护几条同步链。高峰时能否稳定返回、历史数字能否复原，仍需要分别证明。把所有副本同时撤掉，会让原来由不同系统吸收的风险集中到一处。</description>
+  </item>
+  <item>
+    <title>2026-12-07 至 2026-12-13｜周报｜给助手一张企业关系图之后，谁来改正它的理解？</title>
+    <link>https://yuanzhen84.github.io/ai/weekly/2026-12-07_2026-12-13/</link>
+    <guid isPermaLink="true">https://yuanzhen84.github.io/ai/weekly/2026-12-07_2026-12-13/</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    <category>每周研究</category>
+    <description>把一个业务词拆成可选择的定义、可核对的证据和可撤回的变更。关系图最该展示的是几条路径会把同一客户送往哪些不同的处理结果。</description>
+  </item>
+  <item>
+    <title>2026-12-12｜日报｜只重跑失败步骤，怎样知道已完成的结果还能用？</title>
+    <link>https://yuanzhen84.github.io/ai/daily/2026-12-12/</link>
+    <guid isPermaLink="true">https://yuanzhen84.github.io/ai/daily/2026-12-12/</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <category>每日简报</category>
+    <description>一个五步任务跑完四步，因为最后一步失败而全部重做，显然浪费。可若第三步生成了昨天的受众名单，今天继续发送就可能越过客户的新选择。恢复时真正值得保留的是仍然成立的工作，完成标记只给出了查找它们的起点。</description>
+  </item>
+  <item>
+    <title>2026-12-11｜日报｜能查回昨天的表，为什么还算不回昨天的账？</title>
+    <link>https://yuanzhen84.github.io/ai/daily/2026-12-11/</link>
+    <guid isPermaLink="true">https://yuanzhen84.github.io/ai/daily/2026-12-11/</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    <category>每日简报</category>
+    <description>一张收入表回到周一，客户归属表却还停在周五，得到的数字可能在两个时点都没有出现过。历史查询把恢复数据的成本降下来，能否复现业务结果，取决于是否把参与计算的所有输入、规则和截止条件一并留下。</description>
+  </item>
+  <item>
+    <title>2026-12-10｜日报｜一张图能解释谁看得见数据，也能证明谁执行过吗？</title>
+    <link>https://yuanzhen84.github.io/ai/daily/2026-12-10/</link>
+    <guid isPermaLink="true">https://yuanzhen84.github.io/ai/daily/2026-12-10/</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <category>每日简报</category>
+    <description>当经理能看到客户总数却打不开名单，最需要的答案是限制发生在哪里。权限图可以帮助定位原因，解释一次具体操作还要查当时采用了哪个身份、哪一版策略和哪个入口。把两者混在一起，会让今天的授权状态替过去的操作作证。</description>
+  </item>
+  <item>
+    <title>2026-12-09｜日报｜销售、财务和客服说的活跃客户，是同一批人吗？</title>
+    <link>https://yuanzhen84.github.io/ai/daily/2026-12-09/</link>
+    <guid isPermaLink="true">https://yuanzhen84.github.io/ai/daily/2026-12-09/</guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    <category>每日简报</category>
+    <description>同一个客户昨天还在联系客服，本月没有付费，最近却有销售跟进。三个部门都可以正确地给他贴上不同标签。企业关系图的价值，在于帮人找出哪一种关系支持本次提问，也能指出哪两种解释会带来不同动作。</description>
+  </item>
+  <item>
+    <title>2026-12-08｜日报｜每个答案都附SQL，为什么业务专家还得复核？</title>
+    <link>https://yuanzhen84.github.io/ai/daily/2026-12-08/</link>
+    <guid isPermaLink="true">https://yuanzhen84.github.io/ai/daily/2026-12-08/</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <category>每日简报</category>
+    <description>把五天的排队压缩成一次自助查询，价值取决于问题怎样结束。用户只拿到一个数字，后面仍要请专家还原人群和时间范围，等待只是换了地方。一份可以让用户自己找出误解的答案，至少应解释纳入了谁、排除了谁，以及问题改一个词会变多少。</description>
+  </item>
+  <item>
+    <title>2026-12-07｜日报｜模型服务中断时，什么时候可以换一家继续？</title>
+    <link>https://yuanzhen84.github.io/ai/daily/2026-12-07/</link>
+    <guid isPermaLink="true">https://yuanzhen84.github.io/ai/daily/2026-12-07/</guid>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    <category>每日简报</category>
+    <description>切换模型最容易证明的是恢复了响应，最难证明的是没有重复做事。对一个能查询、发通知和改订单的助手，故障发生在首次输出之前、输出一半之后，还是外部工具返回途中，会导向三种不同的处理办法。</description>
+  </item>
+  <item>
+    <title>2026-12-06｜日报｜没有完整数据字典，历史SQL能教会模型多少？</title>
+    <link>https://yuanzhen84.github.io/ai/daily/2026-12-06/</link>
+    <guid isPermaLink="true">https://yuanzhen84.github.io/ai/daily/2026-12-06/</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    <category>每日简报</category>
+    <description>月底一张表叫“客户”，另一张也叫“客户”，两张表在过去三年被连过上千次。</description>
+  </item>
+  <item>
+    <title>2026-11-30 至 2026-12-06｜周报｜同一位客户，为什么营销清单和收入报表不能共用一条连接？</title>
+    <link>https://yuanzhen84.github.io/ai/weekly/2026-11-30_2026-12-06/</link>
+    <guid isPermaLink="true">https://yuanzhen84.github.io/ai/weekly/2026-11-30_2026-12-06/</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    <category>每周研究</category>
+    <description>从历史查询里发现关系，再用转户、追溯生效等少数分歧样本确认适用范围。最有用的产物是一条能被业务人员否决的连接建议。</description>
+  </item>
+  <item>
+    <title>2026-12-05｜日报｜共享数据服务遇到突发流量，谁该先排队？</title>
+    <link>https://yuanzhen84.github.io/ai/daily/2026-12-05/</link>
+    <guid isPermaLink="true">https://yuanzhen84.github.io/ai/daily/2026-12-05/</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    <category>每日简报</category>
+    <description>共享服务最难的时刻，是一个租户突然变重，其他租户的正常请求也跟着失败。给每个租户设同一条每秒请求上限，容易同时放过重活、挡住轻活。更有效的判断信号来自两个地方，处理请求的实例是否已经吃紧，以及谁占用了当前稀缺资源。</description>
+  </item>
+  <item>
+    <title>2026-12-04｜日报｜同样三条账户事件，换个顺序还该触发复核吗？</title>
+    <link>https://yuanzhen84.github.io/ai/daily/2026-12-04/</link>
+    <guid isPermaLink="true">https://yuanzhen84.github.io/ai/daily/2026-12-04/</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <category>每日简报</category>
+    <description>两个账户都换过设备、修改过联系信息并办理过业务，关系图上看起来几乎一样。对客户服务团队而言，几分钟内连续变化与半年内逐步完成的操作，处置优先级却可能相差很大。图分析若只保留“发生过”，会丢掉最有解释力的差别。</description>
+  </item>
+  <item>
+    <title>2026-12-03｜日报｜合同进了知识图，为什么还得回到原文找例外？</title>
+    <link>https://yuanzhen84.github.io/ai/daily/2026-12-03/</link>
+    <guid isPermaLink="true">https://yuanzhen84.github.io/ai/daily/2026-12-03/</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <category>每日简报</category>
+    <description>业务问的是“今天能不能给这家分公司用集团折扣”，抽取器给出的却是“集团与供应商签了合同”。两句话之间隔着适用主体、例外条款和生效时间。文档转图最值得投入的环节，是让一线能够指出哪一段话支持了本次判断，并有地方纠正它。</description>
+  </item>
+</channel>
+</rss>

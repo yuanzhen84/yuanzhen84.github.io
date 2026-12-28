@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>2026-12-05｜日报｜共享数据服务遇到突发流量，谁该先排队？ · 朕有话说</title>
+  <meta name="description" content="共享服务最难的时刻，是一个租户突然变重，其他租户的正常请求也跟着失败。给每个租户设同一条每秒请求上限，容易同时放过重活、挡住轻活。更有效的判断信号来自两个地方，处理请求的实例是否已经吃紧，以及谁占用了当前稀缺资源。">
+  <link rel="canonical" href="https://yuanzhen84.github.io/ai/daily/2026-12-05/">
+  <meta property="og:site_name" content="朕有话说">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="2026-12-05｜日报｜共享数据服务遇到突发流量，谁该先排队？ · 朕有话说">
+  <meta property="og:description" content="共享服务最难的时刻，是一个租户突然变重，其他租户的正常请求也跟着失败。给每个租户设同一条每秒请求上限，容易同时放过重活、挡住轻活。更有效的判断信号来自两个地方，处理请求的实例是否已经吃紧，以及谁占用了当前稀缺资源。">
+  <meta property="og:url" content="https://yuanzhen84.github.io/ai/daily/2026-12-05/">
+  <meta property="og:image" content="https://yuanzhen84.github.io/og-cover.jpg?v=9ee4f73c">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2026-12-05｜日报｜共享数据服务遇到突发流量，谁该先排队？ · 朕有话说">
+  <meta name="twitter:description" content="共享服务最难的时刻，是一个租户突然变重，其他租户的正常请求也跟着失败。给每个租户设同一条每秒请求上限，容易同时放过重活、挡住轻活。更有效的判断信号来自两个地方，处理请求的实例是否已经吃紧，以及谁占用了当前稀缺资源。">
+  <meta name="twitter:image" content="https://yuanzhen84.github.io/og-cover.jpg?v=9ee4f73c">
+  <link rel="alternate" type="application/rss+xml" title="朕有话说 · RSS" href="/rss.xml">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png">
+  <link rel="stylesheet" href="/style.css?v=aef62193">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"2026-12-05｜日报｜共享数据服务遇到突发流量，谁该先排队？","description":"共享服务最难的时刻，是一个租户突然变重，其他租户的正常请求也跟着失败。给每个租户设同一条每秒请求上限，容易同时放过重活、挡住轻活。更有效的判断信号来自两个地方，处理请求的实例是否已经吃紧，以及谁占用了当前稀缺资源。","datePublished":"2026-12-05","inLanguage":"zh-CN","mainEntityOfPage":"https://yuanzhen84.github.io/ai/daily/2026-12-05/","author":{"@type":"Person","name":"朕有话说"},"publisher":{"@type":"Organization","name":"朕有话说"}}</script>
+</head>
+<body class="story-version version-flight">
+  <script>try{if(localStorage.getItem('zhen-reading')==='light')document.body.classList.add('light');var fs=localStorage.getItem('zhen-font-size');if(fs)document.body.dataset.fontSize=fs;}catch{}</script>
+  <div class="progress"></div>
+  <header>
+  <a class="brand" href="/">
+    <span class="brand-seal-wrap">
+      <picture>
+        <source srcset="/brand-emblem.webp?v=58c306db" type="image/webp">
+        <img class="seal-art" src="/brand-emblem.png?v=58c306db" alt="盘龙环绕朕字徽章" width="52" height="52" decoding="async">
+      </picture>
+    </span>
+    <span>朕有话说<small>ZHEN · AI OBSERVATORY</small></span>
+  </a>
+  <nav aria-label="主导航"><a href="/" class="">观测站</a><a href="/knowledge-map/" class="">知识星图</a><a href="/ai/" class="active">情报</a><a href="/#articles" class="">观点</a></nav>
+  <button class="header-companions" type="button" data-issue-count="66" aria-label="狸花妈妈与三花小猫，点击查看观测站签语" title="狸花妈妈与三花小猫">
+    <span class="living-art-box header-cats-box">
+      <picture class="living-art-fallback">
+        <source srcset="/cats-family.webp?v=94b9d587" type="image/webp">
+        <img src="/cats-family.png?v=94b9d587" alt="依偎在一起的狸花妈妈和三花小猫" width="88" height="58" decoding="async">
+      </picture>
+      <canvas class="living-art-canvas" data-living-art="cats" data-src="/cats-family.webp?v=94b9d587" aria-hidden="true"></canvas>
+    </span>
+    <span class="cat-whisper" aria-live="polite">已持续收录 66 期 AI 情报 · 喵</span>
+  </button>
+  <div class="header-tools">
+    <button class="theme-toggle header-theme" type="button" aria-label="切换为浅色阅读" title="切换为浅色阅读">☼</button>
+    <button class="search" type="button" aria-label="搜索内容">⌕ 搜索 <kbd>⌘ K</kbd></button>
+  </div>
+</header>
+  <main><section class="reading-head">
+  <div class="breadcrumb"><a href="/">观测站</a> / <a href="/ai/">AI 情报</a></div>
+  <div class="eyebrow">ZHEN / READING</div>
+  <h1>2026-12-05｜日报｜共享数据服务遇到突发流量，谁该先排队？</h1>
+  
+  <div class="card-pills" style="margin-top:14px"><a class="concept-chip" href="/knowledge-map/?concept=%E5%AE%89%E5%85%A8%E9%9A%94%E7%A6%BB">#安全隔离</a><a class="concept-chip" href="/knowledge-map/?concept=%E5%B7%A5%E5%85%B7%E5%8D%8F%E8%AE%AE">#工具协议</a></div>
+  <div class="reading-meta">
+    <span>2026-12-05 · 每日简报</span>
+    
+    <div class="reading-tools">
+      <button class="tool-btn quote-card-btn" type="button" data-quote-card data-quote-title="2026-12-05｜日报｜共享数据服务遇到突发流量，谁该先排队？" data-quote-text="共享服务最难的时刻，是一个租户突然变重，其他租户的正常请求也跟着失败。给每个租户设同一条每秒请求上限，容易同时放过重活、挡住轻活。更有效的判断信号来自两个地方，处理请求的实例是否已经吃紧，以及谁占用了当前稀缺资源。" data-quote-meta="2026-12-05 · 每日简报" data-quote-date="2026-12-05" data-quote-url="/ai/daily/2026-12-05/" data-quote-tags="安全隔离|工具协议">✦ 金句卡</button>
+      <button id="toggle-font" class="tool-btn" type="button">字号: 中</button>
+      <button id="toggle-zen" class="tool-btn" type="button" aria-pressed="false">聚焦阅读</button>
+      <button class="theme-toggle" type="button">☼ 浅色阅读</button>
+    </div>
+  </div>
+</section>
+<div class="reading-layout">
+  <aside class="toc">
+    <div class="eyebrow">目录 / CONTENTS</div>
+    <a href="#section-1">本期判断</a><a href="#section-2">证据与分析</a><a href="#section-3">对产品和研发的启示</a><a href="#section-4">后续跟踪</a>
+    <div id="toc-remaining" class="toc-remaining"></div>
+  </aside>
+  <article>
+    <details class="mobile-toc"><summary>目录 / CONTENTS（4 节）</summary><nav aria-label="文章目录"><a href="#section-1">本期判断</a><a href="#section-2">证据与分析</a><a href="#section-3">对产品和研发的启示</a><a href="#section-4">后续跟踪</a></nav></details>
+    <div class="reader-note">来源于已归档的 AI 资讯任务。文中研判与实践建议为 AI 辅助分析，请结合原始来源阅读。</div>
+    <div class="prose"><h2 id="section-1">本期判断</h2>
+<p>共享服务最难的时刻，是一个租户突然变重，其他租户的正常请求也跟着失败。给每个租户设同一条每秒请求上限，容易同时放过重活、挡住轻活。更有效的判断信号来自两个地方，处理请求的实例是否已经吃紧，以及谁占用了当前稀缺资源。</p>
+<blockquote>
+<p>历史重编 · 2026-12-18（北京时间）。本期证据截至 2026-12-05，早期材料作背景，文中算例为分析示例。</p>
+</blockquote>
+<h2 id="section-2">证据与分析</h2>
+<h3>今日技术深读｜请求数相同，资源占用可以相差百倍</h3>
+<p><a href="https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems" rel="noopener noreferrer">Databricks 的多租户准入控制复盘</a> 于北京时间12月5日可见。文章把实例本地的健康信号、动态并发控制和按工作区或账户区分的公平调度放在一起。作者比较两起相似过载事件，未引发过载的租户可用性从91.43%升至99.79%，九十分位延迟从327毫秒降至52毫秒。两次事件所处环境并非完全相同，这组数值适合说明要观察哪些群体，不适合直接承诺采购后的收益。</p>
+<p><strong>从一个简单算例看静态限额的漏洞</strong></p>
+<p>假设甲每秒发出一百次元数据读取，每次占住一个执行位置十毫秒；乙每秒也发一百次，但每次等待下游一秒。在稳定到达且不考虑其他开销时，甲平均需要一个执行位置，乙约需一百个。按请求数公平分配，两者对系统造成的压力却相差两个数量级。如果下游突然变慢，昨天合适的限额今天也可能失效。</p>
+<p>实例先看自己的饱和程度，有机会在整个集群平均指标变化之前限制新工作。只做这一层仍不够。若大家共用一条先进先出的长队，某个长任务占据队首，轻量查询照样排不进去。再按租户区分等待和占用，才能让尚有合理份额的请求继续进入。局部控制也有边界，同一租户可能经多个入口访问同一个稀缺下游，此时还需在共享资源处核对总体开销。</p>
+<p><strong>模型调用放大了谁的请求</strong></p>
+<p>假设一线分析师只点了一次“解释本周流失”，助手拆出十次取数，又对其中三次反复重试。网关若只记一次用户请求，后端看见的消耗很难追溯；若每个子任务都当成独立客户，它们又可能挤掉其他人的短查询。建议保留原始任务、租户和子调用的对应关系，明确重试是否继续占用原任务预算。超过等待期限时，返回可解释的部分结果，并注明未完成的维度。</p>
+<p><strong>空闲时借出去的容量能否及时收回</strong></p>
+<p>假设夜里有三个区域的报表同时重算，第四个区域一直空闲。硬切成四份，可以给第四个区域留下明确保障，却让前三个区域等得更久。允许临时借用空闲份额能缩短夜间处理，但早班开始后若长任务不能暂停，所谓保留份额仍会被占住。比较调度策略，要看业务从静到忙的转换阶段，尤其是新来的第一批交互请求。</p>
+<p>批量作业可以按分区分段提交，把下一段能否进入执行池作为回收容量的机会。对不能安全拆分的长事务，单独的资源池可能更简单。两种办法都需要上层工作流配合，知道哪一段可以延期、哪一段必须完整提交。准入控制在这里与任务编排发生了直接联系。</p>
+<h3>多源信号雷达</h3>
+<ul>
+<li>【产品发布】原站12月4日的1.13.32版将SSH资源的主机密钥校验改为默认开启（<a href="https://github.com/dagster-io/dagster/releases/tag/1.13.32" rel="noopener noreferrer">Dagster</a>）｜升级后出现的批量连接失败应先查配置差异，盲目重跑会继续消耗队列｜归类依据：数据工程项目的官方变更记录</li>
+<li>【技术文档】12月4日公布10月都柏林人工智能与社会小型研讨会报告（<a href="https://www.w3.org/news/2026/w3c-workshop-report-ai-and-society-mini-workshop/" rel="noopener noreferrer">W3C</a>）｜评价共享资源时要单列受影响用户，平均响应时间会掩盖小租户持续失去服务的情形</li>
+<li>【产品发布】11月27日的3.3.1版列出配置通知、服务订阅可靠性及MCP兼容性改进（<a href="https://github.com/alibaba/nacos/releases/tag/3.3.1" rel="noopener noreferrer">阿里Nacos</a>）｜调度策略依赖服务发现，实例看到的配置版本也要进入故障记录</li>
+</ul>
+<h2 id="section-3">对产品和研发的启示</h2>
+<p>按业务重要性预留固定资源，适合账期结算等时间窗口明确、损失可估的任务；交互式探索更适合动态调度。一个可操作的分界是，哪些工作有明确的最晚完成时刻，哪些工作愿意用等待换取更低成本。不要把所有“智能”请求统一提到最高优先级。</p>
+<p>复盘时分别看过载发起方和其他租户，保留被拒绝、排队、超时和重试的数量。若只算成功请求的平均延迟，简单丢弃慢请求也能让指标显得更漂亮。</p>
+<h2 id="section-4">后续跟踪</h2>
+<p>寻找带有相邻租户业务结果的过载复盘，特别关注下游变慢时的重试总量。若实例很空而共享存储持续饱和，优先把控制位置移到存储入口。</p>
+</div>
+    <div class="ai-share-bar">
+    <span>研究工具 · 快速引用或带入 AI 深入讨论</span>
+    <div class="ai-share-actions">
+      <button id="copy-citation" class="tool-btn" type="button">复制 Markdown 引用</button>
+      <button id="copy-ai-context" class="tool-btn" type="button">✦ 复制给 AI 追问</button>
+    </div>
+  </div>
+    <nav class="issue-nav" aria-label="相邻期次"><a class="nav-prev" href="/ai/daily/2026-12-04/"><small>← 上一期 · 2026-12-04</small><span>2026-12-04｜日报｜同样三条账户事件，换个顺序还该触发复核吗？</span></a><a class="nav-next" href="/ai/daily/2026-12-06/"><small>下一期 · 2026-12-06 →</small><span>2026-12-06｜日报｜没有完整数据字典，历史SQL能教会模型多少？</span></a></nav>
+    
+    
+    <div class="issue-end">
+      <a href="/ai/">浏览全部情报 ↗</a>
+      <a href="/knowledge-map/">在知识星图中探索 ↗</a>
+      <a href="/#articles">阅读观点文章 ↗</a>
+    </div>
+  </article>
+</div></main>
+  <footer class="family-footer">
+  <div class="footer-copy">
+    <span>© 2026 朕有话说 · 观前沿，积所学，言所思。</span>
+    <div class="footer-links">
+      <a href="/ai/">AI 情报归档 ↗</a>
+      <a href="/topics/">主题与概念 ↗</a>
+      <a href="/knowledge-map/">知识星图 2.0 ↗</a>
+      <a href="/rss.xml">RSS 订阅 ↗</a>
+    </div>
+  </div>
+  <div class="living-art-box footer-scene-box">
+    <picture class="living-art-fallback">
+      <source srcset="/mother-cats-footer.webp?v=991c6886" type="image/webp">
+      <img class="footer-family-scene" src="/mother-cats-footer.png?v=991c6886" alt="妈妈坐在长凳上，轻抚狸花妈妈，三花小猫依偎在身旁" width="320" height="214" loading="lazy" decoding="async">
+    </picture>
+    <canvas class="living-art-canvas footer-family-canvas" data-living-art="footer" data-lazy="true" data-src="/mother-cats-footer.webp?v=991c6886" aria-hidden="true"></canvas>
+  </div>
+</footer>
+  <div id="hover-preview" role="tooltip" aria-hidden="true"></div>
+  <dialog id="search-dialog" aria-label="全站命令与全文搜索">
+    <div class="search-head">
+      <span id="search-meta" class="search-meta">全文搜索文章、主题或期刊 · 输入 &gt; 执行快捷命令</span>
+      <button id="close-search" type="button" aria-label="关闭搜索">关闭 ×</button>
+    </div>
+    <input id="search-input" type="search" aria-label="搜索关键词或命令" placeholder="输入关键词全文检索，或输入 > 查看快捷命令…">
+    <div class="search-shortcuts" aria-label="快捷入口">
+      <button type="button" data-search-preset=">">&gt; 快捷命令</button>
+      <button type="button" data-search-preset="数据语义">#数据语义</button>
+      <button type="button" data-search-preset="权限与授权">#权限与授权</button>
+      <button type="button" data-search-preset="交付复用">#交付复用</button>
+      <button type="button" data-search-preset="Claude Code">Claude Code</button>
+    </div>
+    <div id="search-results"></div>
+  </dialog>
+  <dialog id="quote-poster-dialog" class="poster-dialog" aria-label="导出玄黑哑金金句海报">
+    <div class="poster-head">
+      <div>
+        <span class="eyebrow">ZHEN QUOTE POSTER</span>
+        <strong class="poster-head-title">玄黑哑金金句海报</strong>
+      </div>
+      <button id="close-poster" type="button" aria-label="关闭海报弹窗">关闭 ×</button>
+    </div>
+    <div class="poster-body">
+      <div class="poster-preview-wrap">
+        <canvas id="quote-poster-canvas" width="1080" height="1440"></canvas>
+      </div>
+      <div class="poster-controls">
+        <label class="poster-field">
+          <span>金句正文（支持先划选文中段落再点击生成，或直接编辑）</span>
+          <textarea id="poster-quote-input" rows="4" maxlength="220"></textarea>
+        </label>
+        <div class="poster-theme-row" role="group" aria-label="海报版式切换">
+          <button type="button" class="tool-btn is-active" data-poster-theme="dark">玄黑哑金</button>
+          <button type="button" class="tool-btn" data-poster-theme="light">宣纸古籍</button>
+        </div>
+        <div class="poster-actions">
+          <button type="button" class="primary" id="poster-download">下载高清 PNG <span>↓</span></button>
+          <button type="button" class="tool-btn" id="poster-copy">复制图片</button>
+        </div>
+        <div class="poster-status" id="poster-status" aria-live="polite">1080 × 1440 高清竖版海报 · 纯本地零延迟生成</div>
+      </div>
+    </div>
+  </dialog>
+  <script src="/site.js?v=589c6a95" defer></script>
+  <script src="/living-art.js?v=b70c1dac" defer></script>
+</body>
+</html>

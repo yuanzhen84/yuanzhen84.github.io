@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>知识星图 2.0 · 朕有话说</title>
+  <meta name="description" content="在星云力导向与时间演化星轨之间，探索朕有话说 69 篇公开文章与 AI 研究情报的关联网络。">
+  <link rel="canonical" href="https://yuanzhen84.github.io/knowledge-map/">
+  <meta property="og:site_name" content="朕有话说">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="知识星图 2.0 · 朕有话说">
+  <meta property="og:description" content="在星云力导向与时间演化星轨之间，探索朕有话说 69 篇公开文章与 AI 研究情报的关联网络。">
+  <meta property="og:url" content="https://yuanzhen84.github.io/knowledge-map/">
+  <meta property="og:image" content="https://yuanzhen84.github.io/og-cover.jpg?v=9ee4f73c">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="知识星图 2.0 · 朕有话说">
+  <meta name="twitter:description" content="在星云力导向与时间演化星轨之间，探索朕有话说 69 篇公开文章与 AI 研究情报的关联网络。">
+  <meta name="twitter:image" content="https://yuanzhen84.github.io/og-cover.jpg?v=9ee4f73c">
+  <link rel="alternate" type="application/rss+xml" title="朕有话说 · RSS" href="/rss.xml">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png">
+  <link rel="stylesheet" href="/style.css?v=aef62193">
+  <link rel="stylesheet" href="/knowledge-map/graph.css?v=bfcffdc3">
+</head>
+<body class="story-version version-flight">
+  <script>try{if(localStorage.getItem('zhen-reading')==='light')document.body.classList.add('light');var fs=localStorage.getItem('zhen-font-size');if(fs)document.body.dataset.fontSize=fs;}catch{}</script>
+  <div class="progress"></div>
+  <header>
+  <a class="brand" href="/">
+    <span class="brand-seal-wrap">
+      <picture>
+        <source srcset="/brand-emblem.webp?v=58c306db" type="image/webp">
+        <img class="seal-art" src="/brand-emblem.png?v=58c306db" alt="盘龙环绕朕字徽章" width="52" height="52" decoding="async">
+      </picture>
+    </span>
+    <span>朕有话说<small>ZHEN · AI OBSERVATORY</small></span>
+  </a>
+  <nav aria-label="主导航"><a href="/" class="">观测站</a><a href="/knowledge-map/" class="active">知识星图</a><a href="/ai/" class="">情报</a><a href="/#articles" class="">观点</a></nav>
+  <button class="header-companions" type="button" data-issue-count="66" aria-label="狸花妈妈与三花小猫，点击查看观测站签语" title="狸花妈妈与三花小猫">
+    <span class="living-art-box header-cats-box">
+      <picture class="living-art-fallback">
+        <source srcset="/cats-family.webp?v=94b9d587" type="image/webp">
+        <img src="/cats-family.png?v=94b9d587" alt="依偎在一起的狸花妈妈和三花小猫" width="88" height="58" decoding="async">
+      </picture>
+      <canvas class="living-art-canvas" data-living-art="cats" data-src="/cats-family.webp?v=94b9d587" aria-hidden="true"></canvas>
+    </span>
+    <span class="cat-whisper" aria-live="polite">已持续收录 66 期 AI 情报 · 喵</span>
+  </button>
+  <div class="header-tools">
+    <button class="theme-toggle header-theme" type="button" aria-label="切换为浅色阅读" title="切换为浅色阅读">☼</button>
+    <button class="search" type="button" aria-label="搜索内容">⌕ 搜索 <kbd>⌘ K</kbd></button>
+  </div>
+</header>
+  <main><section class="atlas-heading">
+  <div>
+    <div class="eyebrow">THE KNOWLEDGE ATLAS 2.0 / 知识星图</div>
+    <h1>让发现，<span>在星穹中相连。</span></h1>
+    <p>在星云引力与时间星轨之间自由切换，沿着主题、概念与原文引用探索知识脉络。</p>
+  </div>
+  <div class="atlas-stats">
+    <strong>05 <small>个主题</small> <span>/</span> 69 <small>篇内容</small></strong>
+    <span>最近收录 · 2026-12-28</span>
+    <button class="theme-toggle" type="button">☼ 浅色阅读</button>
+  </div>
+</section>
+
+<section class="atlas" id="atlas-root" aria-label="知识星图探索器">
+  <div class="atlas-toolbar">
+    <div class="topic-buttons" role="group" aria-label="主题筛选">
+      <button type="button" data-topic="all" aria-pressed="true">全部主题</button>
+      <button type="button" data-topic="unified-entry" aria-pressed="false">统一入口与交互</button>
+      <button type="button" data-topic="open-toolchain" aria-pressed="false">开放工具链与研发工程</button>
+      <button type="button" data-topic="domain-ai" aria-pressed="false">领域智能与执行治理</button>
+      <button type="button" data-topic="data-ontology" aria-pressed="false">数据底座与企业本体</button>
+      <button type="button" data-topic="strategy-delivery" aria-pressed="false">商业战略与可接手交付</button>
+    </div>
+    <label class="atlas-search">
+      <span>⌕</span>
+      <input id="atlas-query" type="search" placeholder="搜索标题、摘要或概念…" aria-label="搜索星图内容">
+    </label>
+  </div>
+
+  <div class="atlas-concept-row" id="atlas-concepts" role="group" aria-label="工程概念聚光灯"></div>
+
+  <div class="atlas-subtoolbar">
+    <label>内容类型
+      <select id="atlas-kind">
+        <option value="all">全部内容</option>
+        <option value="article">个人长文</option>
+        <option value="daily">每日情报</option>
+        <option value="weekly">每周研究</option>
+        <option value="monthly">月度学报</option>
+      </select>
+    </label>
+    <div class="view-buttons" role="group" aria-label="视图模式">
+      <button type="button" data-view="constellation" aria-pressed="true">✦ 星云</button>
+      <button type="button" data-view="timeline" aria-pressed="false">◷ 时间星轨</button>
+      <button type="button" data-view="list" aria-pressed="false">☰ 列表</button>
+    </div>
+  </div>
+
+  <div class="atlas-workspace">
+    <div class="atlas-explore">
+      <div class="map-stage" id="map-stage">
+        <div class="map-caption">
+          <span id="map-mode-label">CONSTELLATION / 星云力导向视图</span>
+          <span id="map-count" aria-live="polite">正在点亮星图…</span>
+        </div>
+        <canvas id="star-canvas" aria-label="知识星图画布，拖动空白平移，滚轮缩放，点击星体查看详情"></canvas>
+        <div id="atlas-hover-card" class="atlas-hover-card" hidden aria-hidden="true"></div>
+        <canvas id="atlas-minimap" class="atlas-minimap" width="148" height="96" aria-hidden="true"></canvas>
+        <div class="map-controls" role="group" aria-label="星图控制">
+          <button type="button" id="zoom-out" aria-label="缩小星图">−</button>
+          <output id="zoom-level">100%</output>
+          <button type="button" id="zoom-in" aria-label="放大星图">＋</button>
+          <button type="button" id="zoom-fit">全览</button>
+          <button type="button" id="toggle-physics" aria-pressed="true" title="切换星体物理微动">物理: 开</button>
+          <button type="button" id="toggle-fullscreen" aria-pressed="false" title="切换全屏沉浸模式">全屏</button>
+        </div>
+        <p class="map-hint">悬停查看预览 · 拖拽星体触发物理联动 · 滚轮缩放 · 拖动空白平移</p>
+      </div>
+      <div id="atlas-list" class="atlas-list" hidden></div>
+      <div id="atlas-empty" class="atlas-empty" hidden>
+        <h3>暂时没有匹配内容。</h3>
+        <p>试试其他关键词、取消概念聚光灯，或清除筛选继续探索。</p>
+        <button type="button" id="clear-filters">清除全部筛选</button>
+      </div>
+      <div class="atlas-legend">
+        <span><i class="legend-topic"></i>主题恒星</span>
+        <span><i class="legend-article"></i>长文</span>
+        <span><i class="legend-daily"></i>日报</span>
+        <span><i class="legend-weekly"></i>周报</span>
+        <span><i class="legend-monthly"></i>月刊</span>
+        <span class="legend-rule">实线 · 归属主题</span>
+        <span class="legend-rule dashed">虚线 → 正文引用</span>
+        <span class="legend-rule dotted">光脉 · 相关讨论</span>
+      </div>
+    </div>
+    <aside class="atlas-detail" id="atlas-detail" aria-label="所选内容预览" aria-live="polite"></aside>
+  </div>
+</section>
+
+<section class="atlas-note">
+  <div>
+    <span class="eyebrow">FOLLOW THE CONNECTIONS</span>
+    <h2>每条连线，都有来处。</h2>
+  </div>
+  <p>实线依据已发布内容的主题与正文摘录；虚线来自文章中的实际引用；蓝色光脉由共同讨论的工程概念及文本相似度规则生成，每篇最多推荐三条，非原文引用或观点认同。选中任意星体即可查看依据与原文链接。</p>
+  <a href="/topics/">浏览主题与概念目录 ↗</a>
+</section>
+
+<noscript>
+  <p>启用 JavaScript 可探索知识星图；你也可以直接<a href="/topics/">浏览主题目录</a>或<a href="/ai/">阅读情报归档</a>。</p>
+</noscript>
+</main>
+  <footer class="family-footer">
+  <div class="footer-copy">
+    <span>© 2026 朕有话说 · 观前沿，积所学，言所思。</span>
+    <div class="footer-links">
+      <a href="/ai/">AI 情报归档 ↗</a>
+      <a href="/topics/">主题与概念 ↗</a>
+      <a href="/knowledge-map/">知识星图 2.0 ↗</a>
+      <a href="/rss.xml">RSS 订阅 ↗</a>
+    </div>
+  </div>
+  <div class="living-art-box footer-scene-box">
+    <picture class="living-art-fallback">
+      <source srcset="/mother-cats-footer.webp?v=991c6886" type="image/webp">
+      <img class="footer-family-scene" src="/mother-cats-footer.png?v=991c6886" alt="妈妈坐在长凳上，轻抚狸花妈妈，三花小猫依偎在身旁" width="320" height="214" loading="lazy" decoding="async">
+    </picture>
+    <canvas class="living-art-canvas footer-family-canvas" data-living-art="footer" data-lazy="true" data-src="/mother-cats-footer.webp?v=991c6886" aria-hidden="true"></canvas>
+  </div>
+</footer>
+  <div id="hover-preview" role="tooltip" aria-hidden="true"></div>
+  <dialog id="search-dialog" aria-label="全站命令与全文搜索">
+    <div class="search-head">
+      <span id="search-meta" class="search-meta">全文搜索文章、主题或期刊 · 输入 &gt; 执行快捷命令</span>
+      <button id="close-search" type="button" aria-label="关闭搜索">关闭 ×</button>
+    </div>
+    <input id="search-input" type="search" aria-label="搜索关键词或命令" placeholder="输入关键词全文检索，或输入 > 查看快捷命令…">
+    <div class="search-shortcuts" aria-label="快捷入口">
+      <button type="button" data-search-preset=">">&gt; 快捷命令</button>
+      <button type="button" data-search-preset="数据语义">#数据语义</button>
+      <button type="button" data-search-preset="权限与授权">#权限与授权</button>
+      <button type="button" data-search-preset="交付复用">#交付复用</button>
+      <button type="button" data-search-preset="Claude Code">Claude Code</button>
+    </div>
+    <div id="search-results"></div>
+  </dialog>
+  <dialog id="quote-poster-dialog" class="poster-dialog" aria-label="导出玄黑哑金金句海报">
+    <div class="poster-head">
+      <div>
+        <span class="eyebrow">ZHEN QUOTE POSTER</span>
+        <strong class="poster-head-title">玄黑哑金金句海报</strong>
+      </div>
+      <button id="close-poster" type="button" aria-label="关闭海报弹窗">关闭 ×</button>
+    </div>
+    <div class="poster-body">
+      <div class="poster-preview-wrap">
+        <canvas id="quote-poster-canvas" width="1080" height="1440"></canvas>
+      </div>
+      <div class="poster-controls">
+        <label class="poster-field">
+          <span>金句正文（支持先划选文中段落再点击生成，或直接编辑）</span>
+          <textarea id="poster-quote-input" rows="4" maxlength="220"></textarea>
+        </label>
+        <div class="poster-theme-row" role="group" aria-label="海报版式切换">
+          <button type="button" class="tool-btn is-active" data-poster-theme="dark">玄黑哑金</button>
+          <button type="button" class="tool-btn" data-poster-theme="light">宣纸古籍</button>
+        </div>
+        <div class="poster-actions">
+          <button type="button" class="primary" id="poster-download">下载高清 PNG <span>↓</span></button>
+          <button type="button" class="tool-btn" id="poster-copy">复制图片</button>
+        </div>
+        <div class="poster-status" id="poster-status" aria-live="polite">1080 × 1440 高清竖版海报 · 纯本地零延迟生成</div>
+      </div>
+    </div>
+  </dialog>
+  <script src="/site.js?v=589c6a95" defer></script>
+  <script src="/living-art.js?v=b70c1dac" defer></script><script src="/knowledge-map/graph.js?v=80ed5172" defer></script>
+</body>
+</html>

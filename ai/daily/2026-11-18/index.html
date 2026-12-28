@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>2026-11-18｜日报｜怎样用 Copilot Evals 比较执行过程？ · 朕有话说</title>
+  <meta name="description" content="今日核心判断：AI Coding 正从“模型驱动的代码生成”进入“模型、Harness、评测、安全、审计共同驱动的软件工程体系”。">
+  <link rel="canonical" href="https://yuanzhen84.github.io/ai/daily/2026-11-18/">
+  <meta property="og:site_name" content="朕有话说">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="2026-11-18｜日报｜怎样用 Copilot Evals 比较执行过程？ · 朕有话说">
+  <meta property="og:description" content="今日核心判断：AI Coding 正从“模型驱动的代码生成”进入“模型、Harness、评测、安全、审计共同驱动的软件工程体系”。">
+  <meta property="og:url" content="https://yuanzhen84.github.io/ai/daily/2026-11-18/">
+  <meta property="og:image" content="https://yuanzhen84.github.io/og-cover.jpg?v=9ee4f73c">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2026-11-18｜日报｜怎样用 Copilot Evals 比较执行过程？ · 朕有话说">
+  <meta name="twitter:description" content="今日核心判断：AI Coding 正从“模型驱动的代码生成”进入“模型、Harness、评测、安全、审计共同驱动的软件工程体系”。">
+  <meta name="twitter:image" content="https://yuanzhen84.github.io/og-cover.jpg?v=9ee4f73c">
+  <link rel="alternate" type="application/rss+xml" title="朕有话说 · RSS" href="/rss.xml">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png">
+  <link rel="stylesheet" href="/style.css?v=aef62193">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"2026-11-18｜日报｜怎样用 Copilot Evals 比较执行过程？","description":"今日核心判断：AI Coding 正从“模型驱动的代码生成”进入“模型、Harness、评测、安全、审计共同驱动的软件工程体系”。","datePublished":"2026-11-18","inLanguage":"zh-CN","mainEntityOfPage":"https://yuanzhen84.github.io/ai/daily/2026-11-18/","author":{"@type":"Person","name":"朕有话说"},"publisher":{"@type":"Organization","name":"朕有话说"}}</script>
+</head>
+<body class="story-version version-flight">
+  <script>try{if(localStorage.getItem('zhen-reading')==='light')document.body.classList.add('light');var fs=localStorage.getItem('zhen-font-size');if(fs)document.body.dataset.fontSize=fs;}catch{}</script>
+  <div class="progress"></div>
+  <header>
+  <a class="brand" href="/">
+    <span class="brand-seal-wrap">
+      <picture>
+        <source srcset="/brand-emblem.webp?v=58c306db" type="image/webp">
+        <img class="seal-art" src="/brand-emblem.png?v=58c306db" alt="盘龙环绕朕字徽章" width="52" height="52" decoding="async">
+      </picture>
+    </span>
+    <span>朕有话说<small>ZHEN · AI OBSERVATORY</small></span>
+  </a>
+  <nav aria-label="主导航"><a href="/" class="">观测站</a><a href="/knowledge-map/" class="">知识星图</a><a href="/ai/" class="active">情报</a><a href="/#articles" class="">观点</a></nav>
+  <button class="header-companions" type="button" data-issue-count="66" aria-label="狸花妈妈与三花小猫，点击查看观测站签语" title="狸花妈妈与三花小猫">
+    <span class="living-art-box header-cats-box">
+      <picture class="living-art-fallback">
+        <source srcset="/cats-family.webp?v=94b9d587" type="image/webp">
+        <img src="/cats-family.png?v=94b9d587" alt="依偎在一起的狸花妈妈和三花小猫" width="88" height="58" decoding="async">
+      </picture>
+      <canvas class="living-art-canvas" data-living-art="cats" data-src="/cats-family.webp?v=94b9d587" aria-hidden="true"></canvas>
+    </span>
+    <span class="cat-whisper" aria-live="polite">已持续收录 66 期 AI 情报 · 喵</span>
+  </button>
+  <div class="header-tools">
+    <button class="theme-toggle header-theme" type="button" aria-label="切换为浅色阅读" title="切换为浅色阅读">☼</button>
+    <button class="search" type="button" aria-label="搜索内容">⌕ 搜索 <kbd>⌘ K</kbd></button>
+  </div>
+</header>
+  <main><section class="reading-head">
+  <div class="breadcrumb"><a href="/">观测站</a> / <a href="/ai/">AI 情报</a></div>
+  <div class="eyebrow">ZHEN / READING</div>
+  <h1>2026-11-18｜日报｜怎样用 Copilot Evals 比较执行过程？</h1>
+  
+  <div class="card-pills" style="margin-top:14px"><a class="concept-chip" href="/knowledge-map/?concept=%E6%9D%83%E9%99%90%E4%B8%8E%E6%8E%88%E6%9D%83">#权限与授权</a><a class="concept-chip" href="/knowledge-map/?concept=%E5%AE%89%E5%85%A8%E9%9A%94%E7%A6%BB">#安全隔离</a><a class="concept-chip" href="/knowledge-map/?concept=%E5%9B%9E%E5%BD%92%E4%B8%8E%E8%AF%84%E6%B5%8B">#回归与评测</a><a class="concept-chip" href="/knowledge-map/?concept=%E4%B8%8A%E4%B8%8B%E6%96%87%E6%B2%BB%E7%90%86">#上下文治理</a><a class="concept-chip" href="/knowledge-map/?concept=%E5%B7%A5%E5%85%B7%E5%8D%8F%E8%AE%AE">#工具协议</a><a class="concept-chip" href="/knowledge-map/?concept=%E4%BA%A4%E4%BB%98%E5%A4%8D%E7%94%A8">#交付复用</a></div>
+  <div class="reading-meta">
+    <span>2026-11-18 · 每日简报</span>
+    
+    <div class="reading-tools">
+      <button class="tool-btn quote-card-btn" type="button" data-quote-card data-quote-title="2026-11-18｜日报｜怎样用 Copilot Evals 比较执行过程？" data-quote-text="今日核心判断：AI Coding 正从“模型驱动的代码生成”进入“模型、Harness、评测、安全、审计共同驱动的软件工程体系”。" data-quote-meta="2026-11-18 · 每日简报" data-quote-date="2026-11-18" data-quote-url="/ai/daily/2026-11-18/" data-quote-tags="权限与授权|安全隔离|回归与评测">✦ 金句卡</button>
+      <button id="toggle-font" class="tool-btn" type="button">字号: 中</button>
+      <button id="toggle-zen" class="tool-btn" type="button" aria-pressed="false">聚焦阅读</button>
+      <button class="theme-toggle" type="button">☼ 浅色阅读</button>
+    </div>
+  </div>
+</section>
+<div class="reading-layout">
+  <aside class="toc">
+    <div class="eyebrow">目录 / CONTENTS</div>
+    <a href="#section-1">本期判断</a><a href="#section-2">证据与分析</a><a href="#section-3">对产品和研发的启示</a><a href="#section-4">后续跟踪</a>
+    <div id="toc-remaining" class="toc-remaining"></div>
+  </aside>
+  <article>
+    <details class="mobile-toc"><summary>目录 / CONTENTS（4 节）</summary><nav aria-label="文章目录"><a href="#section-1">本期判断</a><a href="#section-2">证据与分析</a><a href="#section-3">对产品和研发的启示</a><a href="#section-4">后续跟踪</a></nav></details>
+    <div class="reader-note">来源于已归档的 AI 资讯任务。文中研判与实践建议为 AI 辅助分析，请结合原始来源阅读。</div>
+    <div class="prose"><h2 id="section-1">本期判断</h2>
+<p>北京时间 07:14 · 观察窗口：11月17日07:14—11月18日07:14（Asia/Shanghai）</p>
+<p><strong>今日核心判断：AI Coding 正从“模型驱动的代码生成”进入“模型、Harness、评测、安全、审计共同驱动的软件工程体系”。</strong></p>
+<p>过去一天最值得关注的是 GitHub 与微软在 Ignite 期间集中推出的新能力：Copilot Evals、跨 Harness 基准对比、两类专业编码模型、代码安全检查以及企业级 Agent 审计。同时，Google 将具备任务执行能力的 Gemini Tasks 扩展到更广泛的用户群体。</p>
+<p><strong>8 条重点动态</strong></p>
+<p><strong>1 项深度研究</strong></p>
+<p><strong>3 条研发实践建议</strong></p>
+<p>8条均有11月17日的官方公告或更新记录。原始页面未披露精确发布时分，因此能够确认发布日期，但不能逐条严格证明位于滚动24小时窗口内。</p>
+<h2 id="section-2">证据与分析</h2>
+<h3>一、今日精选八条</h3>
+<p><strong>01｜GitHub Copilot Evals 进入公开预览</strong> (重点研究)</p>
+<p>官方首发 · 11月17日，时分未披露 · GitHub</p>
+<p><strong>事实：</strong> GitHub 推出 Copilot Evals，可为 Skills、自定义 Agent 和 MCP 工具建立可重复执行的测试，检查执行结果和过程，比较修改前后的回归情况。支持 VS Code、Copilot CLI 和 Copilot App，底层使用 Vally 本地评测引擎。</p>
+<p><strong>技术价值：</strong> Agent 的行为质量开始具备标准化回归测试工具。</p>
+<p><strong>研发关联：</strong> 可以为 DAAgent 的业务 Skill、MCP 工具及 AI Coding 工作流建立验收用例。</p>
+<p><strong>分析判断：</strong> Agent Evals 有望成为类似单元测试、集成测试的基础工程能力。</p>
+<p>可信度：高（官方功能公告）；评测准确性仍需实测。</p>
+<p><a href="https://github.blog/changelog/2026-11-17-github-copilot-evals-is-now-in-public-preview/" rel="noopener noreferrer">GitHub Copilot Evals 公告</a></p>
+<hr />
+<p><strong>02｜GitHub 首次提供跨 Harness 对照基准视图</strong></p>
+<p>官方首发 · 11月17日，时分未披露 · GitHub</p>
+<p><strong>事实：</strong> GitHub Copilot Benchmarks 新增 Harnesses 视图，在相同模型、相同推理强度下比较 Copilot CLI、Claude Code 和 Codex CLI，并展示任务解决率、平均成本及统计区间。同时加入 Terminal-Bench-Science 0.1。</p>
+<p><strong>技术价值：</strong> 开始将模型能力与 Agent Harness 的工程贡献分别衡量。</p>
+<p><strong>研发关联：</strong> 对比 Codex、Claude Code、Copilot 时，不能只看模型排行榜，还需要固定模型、任务和环境。</p>
+<p><strong>分析判断：</strong> 这标志着 Harness 正逐步成为可独立评测和优化的竞争层。</p>
+<p>可信度：高（官方公告）；基准由产品提供方发布，不能替代独立测试。</p>
+<p><a href="https://github.blog/changelog/2026-11-17-github-copilot-benchmarks-site-adds-harness-comparisons/" rel="noopener noreferrer">Harness 对照基准公告</a></p>
+<hr />
+<p><strong>03｜微软发布 MAI Code 2 与 MAI Code 2 Flash</strong></p>
+<p>官方发布 · 11月17日，时分未披露 · Microsoft / GitHub</p>
+<p><strong>事实：</strong> 两款编码模型进入 GitHub Copilot。MAI Code 2 面向复杂调试、跨文件实现和仓库级推理；Flash 面向代码解释、定向修改和日常快速迭代。两者按使用量计费，覆盖多个 Copilot 客户端，实际可用性取决于订阅与管理员策略。</p>
+<p><strong>技术价值：</strong> 同一产品提供不同成本、不同能力定位的专业模型。</p>
+<p><strong>研发关联：</strong> 可探索简单任务使用轻量模型，复杂任务使用更强模型的分层策略。</p>
+<p><strong>分析判断：</strong> 专业编码模型的竞争将更强调每个成功任务的综合成本，而非单纯 Token 单价。</p>
+<p>可信度：高（发布事实）；性能定位属于厂商自述。</p>
+<p><a href="https://github.blog/changelog/2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot/" rel="noopener noreferrer">MAI Code 2 官方公告</a></p>
+<hr />
+<p><strong>04｜GPT-6.2 Astra / Sol 上线 GitHub Copilot</strong></p>
+<p>官方产品更新 · 11月17日，时分未披露 · GitHub</p>
+<p><strong>事实：</strong> GitHub 宣布 GPT-6.2 Astra 和 Sol 可用于 Copilot 编码与代码审查。官方称新模型在早期测试中发现更多真实代码问题、部分任务使用更少 Token；Copilot Pro+、Max、Business、Enterprise 用户逐步获得访问权限。</p>
+<p><strong>技术价值：</strong> 新模型更明确地面向 Agentic Coding 和代码审查，而非通用对话。</p>
+<p><strong>研发关联：</strong> 值得与现有 Codex、Claude Code 使用的模型进行相同仓库、相同任务的横向评测。</p>
+<p><strong>分析判断：</strong> 代码审查的真实问题发现率将成为模型竞争的重要指标。</p>
+<p>可信度：高（上线事实）；效果数据为厂商早期测试，未独立验证。</p>
+<p><a href="https://github.blog/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available/" rel="noopener noreferrer">GPT-6.2 Copilot 上线公告</a></p>
+<hr />
+<p><strong>05｜Copilot 代码审查引入自适应深度与跨仓库上下文</strong></p>
+<p>官方首发 · 11月17日，时分未披露 · GitHub</p>
+<p><strong>事实：</strong> Copilot Code Review 新增 Adaptive 模式，可按 PR 的复杂度和风险选择 Lite、Balanced 或 Max；同时新增公开仓库的跨仓库上下文、敏感凭证识别和仓库级审查结果统计。部分功能处于公开预览阶段。</p>
+<p><strong>技术价值：</strong> 代码审查从统一策略转向风险自适应，并能利用跨仓库依赖信息。</p>
+<p><strong>研发关联：</strong> 对多模块、多仓库的运营商产品，跨仓库 API 兼容性和风险分层审查值得验证。</p>
+<p><strong>分析判断：</strong> AI Code Review 将逐渐从 PR 评论工具演进为持续质量治理环节。</p>
+<p>可信度：高（功能公告）；风险识别质量尚需独立评测。</p>
+<p><a href="https://github.blog/changelog/2026-11-17-copilot-code-review-adaptive-effort-secret-detection-and-more/" rel="noopener noreferrer">Copilot Code Review 更新</a></p>
+<hr />
+<p><strong>06｜GitHub 支持开发者和 Agent 按需执行密钥扫描</strong></p>
+<p>官方首发 · 11月17日，时分未披露 · GitHub</p>
+<p><strong>事实：</strong> Copilot Security Review 可结合 GitHub Secret Scanning，在代码合并前检查已修改内容。官方支持500多类密钥模式，并使用专门模型识别无固定格式的疑似凭证。功能默认关闭、需显式启用，扫描消耗 AI Credits，且不扫描仓库历史。</p>
+<p><strong>技术价值：</strong> 将确定性安全检测与模型分析组合进 Agent 工作流。</p>
+<p><strong>研发关联：</strong> 适合在 AI 生成代码提交前增加凭证泄露检查，但不能替代现有密钥扫描和安全审计。</p>
+<p><strong>分析判断：</strong> 安全能力正逐步嵌入 Agent 执行过程，而非只在交付末端集中检查。</p>
+<p>可信度：高（官方功能公告）；误报和漏报未独立验证。</p>
+<p><a href="https://github.blog/changelog/2026-11-17-secret-scanning-on-demand-for-developers-and-agents/" rel="noopener noreferrer">Secret Scanning 按需扫描公告</a></p>
+<hr />
+<p><strong>07｜GitHub Copilot Agent 活动接入 Microsoft Agent 365</strong></p>
+<p>官方首发 · 11月17日，时分未披露 · GitHub / Microsoft</p>
+<p><strong>事实：</strong> GitHub Enterprise Cloud 的 Enterprise Managed Users 客户可以将 Copilot Agent 活动流接入 Microsoft Agent 365，统一查看不同 IDE、CLI 和云 Agent 的会话、提示词、响应及工具调用，并结合 Purview、Defender 分析风险。</p>
+<p><strong>技术价值：</strong> Agent 运行轨迹与企业身份、安全和审计体系开始融合。</p>
+<p><strong>研发关联：</strong> 对部门级 Agent 推广，执行可追溯性和权限治理比单纯统计工具使用次数更重要。</p>
+<p><strong>分析判断：</strong> 企业 AI 治理将逐渐从管理模型账号，扩展到管理 Agent 身份、行为和操作证据。</p>
+<p>可信度：高（官方公告）；适用范围受企业账号条件限制。</p>
+<p><a href="https://github.blog/changelog/2026-11-17-monitor-github-copilot-activity-through-microsoft-agent-365/" rel="noopener noreferrer">Agent 365 审计集成公告</a></p>
+<hr />
+<p><strong>08｜Google Gemini Tasks 扩大开放：从对话转向真实任务执行</strong></p>
+<p>官方发布 · 11月17日，时分未披露 · Google</p>
+<p><strong>事实：</strong> Google 宣布将 Gemini Tasks 向美国、日本、韩国、加拿大、澳大利亚和印度的更多用户免费推出，使用 Gemini 4 Hydrogen 执行个人任务。Google 称任务运行在专属硬件隔离虚拟机中，敏感操作需要用户确认；部分高级功能首先在美国开放。</p>
+<p><strong>技术价值：</strong> 体现 Agent 任务执行、隔离环境、人类审批和应用交互的产品化组合。</p>
+<p><strong>研发关联：</strong> DataChat、DAAgent 未来支持客户自定义 UC 时，可借鉴“任务执行环境 + 操作确认 + 权限隔离”的架构思想。</p>
+<p><strong>分析判断：</strong> Agent 产品的价值正在从生成答案转向完成任务，但真实网站兼容性和长期可靠性仍是挑战。</p>
+<p>可信度：高（官方发布）；安全性与任务效果为厂商说明，尚未独立验证。</p>
+<p><a href="https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/" rel="noopener noreferrer">Google Gemini Tasks 公告</a></p>
+<h3>二、今日重点深研：Copilot Evals 与 Harness 可重复评测</h3>
+<p>今天最值得投入研究的不是某个单独模型，而是 <strong>如何让 Agent 能力变化变得可测量、可比较、可回归</strong>。</p>
+<p><strong>真实任务集</strong></p>
+<p>需求 · 缺陷 · 代码修改 · MCP 调用 · 业务 Skill</p>
+<p><strong>Agent / Harness 执行</strong></p>
+<p>固定模型 · 固定权限 · 固定任务条件</p>
+<p><strong>结果质量</strong></p>
+<p>测试与验收</p>
+<p><strong>执行过程</strong></p>
+<p>工具与权限</p>
+<p><strong>工程成本</strong></p>
+<p>耗时与费用</p>
+<p><strong>回归对比与工程改进</strong></p>
+<p>Skills 更新 · 模型替换 · Harness 升级 · 权限调整</p>
+<p>建议的部门级 Agent 评测体系，非 GitHub 产品内部架构。</p>
+<h4>可执行上手路径</h4>
+<p>以 GitHub 官方 Copilot Evals 为起点：</p>
+<ol>
+<li><strong>安装工具。</strong> 在 VS Code 中安装 GitHub Copilot Evals 扩展；使用 Copilot CLI 时，按 <a href="https://github.blog/changelog/2026-11-17-github-copilot-evals-is-now-in-public-preview/" rel="noopener noreferrer">官方安装说明</a> 安装对应插件。</li>
+<li><strong>选择一个真实测试项目。</strong> 准备不包含客户敏感数据的仓库，建立10个有明确验收结果的任务，包括代码修复、测试生成、文档查询和 MCP 工具调用。</li>
+<li><strong>创建评测。</strong> 使用 <code>/eval</code> 或自然语言为一个 Skill、自定义 Agent 或 MCP 工具创建评测，明确正确结果和过程约束。</li>
+<li><strong>执行并分析。</strong> 在授权后运行评测，检查通过项、失败项及执行轨迹；记录模型、版本、工具配置和权限。</li>
+<li><strong>开展回归。</strong> 修改 Skill 或切换模型后，重新运行同一批任务，比较变化。对于 Codex、Claude Code 等其他 Harness，使用等价任务与统一验收指标进行外部对照，不假定 Copilot Evals 可以直接运行所有工具。</li>
+</ol>
+<div class="table-scroll" tabindex="0" role="region" aria-label="资讯表格"><table>
+<thead>
+<tr>
+<th>指标</th>
+<th>建议测量方式</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>任务成功率</td>
+<td>完成全部验收条件的任务占比</td>
+</tr>
+<tr>
+<td>测试通过率</td>
+<td>自动测试及人工复核结果</td>
+</tr>
+<tr>
+<td>过程合规率</td>
+<td>是否遵守工具、数据和权限约束</td>
+</tr>
+<tr>
+<td>人工干预</td>
+<td>每项任务需要人工纠正的次数</td>
+</tr>
+<tr>
+<td>P95完成时间</td>
+<td>端到端任务耗时</td>
+</tr>
+<tr>
+<td>单任务成本</td>
+<td>模型、工具和重试总成本</td>
+</tr>
+<tr>
+<td>回归稳定性</td>
+<td>同一任务多次执行的成功率波动</td>
+</tr>
+</tbody></table></div>
+<p><strong>关键风险：</strong> 评测集过小、任务泄漏、模型版本变化和随机性都可能导致结论失真。建议每项任务重复运行，并保留失败样本。公开预览工具也不应直接接入生产系统。</p>
+<h2 id="section-3">对产品和研发的启示</h2>
+<h3>三、对研发团队的三项实践建议</h3>
+<p><strong>1. 建立部门级 AI Coding Evals 基线</strong></p>
+<p>周期：2周</p>
+<p>选取至少20个真实开发任务，分别评测 Codex、Claude Code 和现有 Copilot 工作流，固定模型和任务条件，区分模型与 Harness 贡献。</p>
+<p><strong>验收：</strong> 可复现的任务集、成功率、人工干预、质量和成本对照报告。</p>
+<hr />
+<p><strong>2. 将安全审查嵌入 Agent 代码交付链路</strong></p>
+<p>周期：3周</p>
+<p>在试点仓库加入凭证扫描、敏感目录访问控制、PR 审查和安全问题复核，比较 AI 检测与现有规则工具的互补价值。</p>
+<p><strong>验收：</strong> 高风险问题100%人工复核，记录误报、漏报、扫描成本，未经授权操作为零。</p>
+<hr />
+<p><strong>3. 为 DAAgent 建立业务 Skill 回归评测</strong></p>
+<p>周期：4周</p>
+<p>选择离网分析或网络体验诊断场景，定义业务对象、指标和工具调用规则，为每个 Skill 配置正常、异常及越权测试用例。</p>
+<p><strong>验收：</strong> 业务结果准确率、任务完成率、Skill 版本回归通过率和错误操作次数均可量化。</p>
+<h2 id="section-4">后续跟踪</h2>
+<h3>四、过去7天值得持续跟踪的进展</h3>
+<p>本期保留两条有实质更新的主线。</p>
+<p><strong>AI Coding 的 Harness 标准化：</strong> 11月16日 GitHub 宣布 Copilot Harness 迁移方向，11月17日进一步推出跨 Harness 对照基准和 Copilot Evals。这说明行业正从强调 Agent 功能数量，转向重视执行环境差异和可重复验证。</p>
+<p><strong>AI Coding 的安全与治理：</strong> 11月16日 GitHub 扩大 AI Scan 批量能力，11月17日进一步将 Secret Scanning 引入 Agent 安全审查，并提供 Agent 365 审计集成。安全治理正从单点扫描向开发、执行、审查和审计全链路扩展。</p>
+<h3>五、来源覆盖与核验说明</h3>
+<p>本期实际检索并核对了 GitHub Changelog、GitHub Copilot 官方更新、Google 官方博客、OpenAI 官方公告，以及 Reuters 等媒体报道。GitHub 11月17日集中发布了多项产品更新，因此本期 AI Coding 和 Agent 工程资讯占比较高，并非按既定权重机械凑数。</p>
+<p>另外核实到 OpenAI 11月17日发布的 <a href="https://openai.com/index/strengthening-nato-allied-cyber-defences-ai/" rel="noopener noreferrer">AI 网络防御合作公告</a>，涉及关键基础设施的授权安全研究，但为避免挤占本期工程技术主线，未单独列入八条。其效果数据属于相关机构及厂商披露，尚需独立验证。</p>
+<p>X、YouTube、今日头条、Hugging Face、arXiv、METR、TM Forum、GSMA、O-RAN 等渠道未完成逐项全面监测。本期没有足够可核验的新证据，单独收录运营商数据智能、Ontology 或国内模型厂商的重大更新。所有已收录的11月17日公告均缺少公开的精确发布时间，故严格24小时归属仍存在不确定性。</p>
+<p><strong>今日最重要的研发管理启示：</strong> 未来部门 AI 能力建设的关键，不只是让开发者使用更强的模型，而是建立一套能够持续评测、回归、安全审查和审计 Agent 工作成果的工程体系。这将决定 AI Coding 和业务 Agent 能否从个人试用走向可复制的组织生产力。</p>
+</div>
+    <div class="ai-share-bar">
+    <span>研究工具 · 快速引用或带入 AI 深入讨论</span>
+    <div class="ai-share-actions">
+      <button id="copy-citation" class="tool-btn" type="button">复制 Markdown 引用</button>
+      <button id="copy-ai-context" class="tool-btn" type="button">✦ 复制给 AI 追问</button>
+    </div>
+  </div>
+    <nav class="issue-nav" aria-label="相邻期次"><a class="nav-prev" href="/ai/daily/2026-11-17/"><small>← 上一期 · 2026-11-17</small><span>2026-11-17｜日报｜企业迁移 Copilot Harness 时要保留哪些治理能力？</span></a><a class="nav-next" href="/ai/daily/2026-11-19/"><small>下一期 · 2026-11-19 →</small><span>2026-11-19｜日报｜团队如何分发和维护 Agent 插件？</span></a></nav>
+    
+    <section class="related-box">
+        <h3>相关阅读与延伸讨论</h3>
+        <div class="related-list"><a class="related-item" href="/ai/daily/2026-11-17/">
+          <small>相关讨论 · 权限与授权 / 安全隔离 · 2026-11-17</small>
+          <strong>2026-11-17｜日报｜企业迁移 Copilot Harness 时要保留哪些治理能力？ ↗</strong>
+        </a><a class="related-item" href="/ai/daily/2026-11-21/">
+          <small>相关讨论 · 权限与授权 / 安全隔离 · 2026-11-21</small>
+          <strong>2026-11-21｜日报｜跨 Agent 执行如何共用安全边界？ ↗</strong>
+        </a><a class="related-item" href="/ai/daily/2026-11-14/">
+          <small>相关讨论 · 权限与授权 / 安全隔离 · 2026-11-14</small>
+          <strong>2026-11-14｜日报｜多会话研发工作台如何划定项目信任边界？ ↗</strong>
+        </a></div>
+      </section>
+    <div class="issue-end">
+      <a href="/ai/">浏览全部情报 ↗</a>
+      <a href="/knowledge-map/">在知识星图中探索 ↗</a>
+      <a href="/#articles">阅读观点文章 ↗</a>
+    </div>
+  </article>
+</div></main>
+  <footer class="family-footer">
+  <div class="footer-copy">
+    <span>© 2026 朕有话说 · 观前沿，积所学，言所思。</span>
+    <div class="footer-links">
+      <a href="/ai/">AI 情报归档 ↗</a>
+      <a href="/topics/">主题与概念 ↗</a>
+      <a href="/knowledge-map/">知识星图 2.0 ↗</a>
+      <a href="/rss.xml">RSS 订阅 ↗</a>
+    </div>
+  </div>
+  <div class="living-art-box footer-scene-box">
+    <picture class="living-art-fallback">
+      <source srcset="/mother-cats-footer.webp?v=991c6886" type="image/webp">
+      <img class="footer-family-scene" src="/mother-cats-footer.png?v=991c6886" alt="妈妈坐在长凳上，轻抚狸花妈妈，三花小猫依偎在身旁" width="320" height="214" loading="lazy" decoding="async">
+    </picture>
+    <canvas class="living-art-canvas footer-family-canvas" data-living-art="footer" data-lazy="true" data-src="/mother-cats-footer.webp?v=991c6886" aria-hidden="true"></canvas>
+  </div>
+</footer>
+  <div id="hover-preview" role="tooltip" aria-hidden="true"></div>
+  <dialog id="search-dialog" aria-label="全站命令与全文搜索">
+    <div class="search-head">
+      <span id="search-meta" class="search-meta">全文搜索文章、主题或期刊 · 输入 &gt; 执行快捷命令</span>
+      <button id="close-search" type="button" aria-label="关闭搜索">关闭 ×</button>
+    </div>
+    <input id="search-input" type="search" aria-label="搜索关键词或命令" placeholder="输入关键词全文检索，或输入 > 查看快捷命令…">
+    <div class="search-shortcuts" aria-label="快捷入口">
+      <button type="button" data-search-preset=">">&gt; 快捷命令</button>
+      <button type="button" data-search-preset="数据语义">#数据语义</button>
+      <button type="button" data-search-preset="权限与授权">#权限与授权</button>
+      <button type="button" data-search-preset="交付复用">#交付复用</button>
+      <button type="button" data-search-preset="Claude Code">Claude Code</button>
+    </div>
+    <div id="search-results"></div>
+  </dialog>
+  <dialog id="quote-poster-dialog" class="poster-dialog" aria-label="导出玄黑哑金金句海报">
+    <div class="poster-head">
+      <div>
+        <span class="eyebrow">ZHEN QUOTE POSTER</span>
+        <strong class="poster-head-title">玄黑哑金金句海报</strong>
+      </div>
+      <button id="close-poster" type="button" aria-label="关闭海报弹窗">关闭 ×</button>
+    </div>
+    <div class="poster-body">
+      <div class="poster-preview-wrap">
+        <canvas id="quote-poster-canvas" width="1080" height="1440"></canvas>
+      </div>
+      <div class="poster-controls">
+        <label class="poster-field">
+          <span>金句正文（支持先划选文中段落再点击生成，或直接编辑）</span>
+          <textarea id="poster-quote-input" rows="4" maxlength="220"></textarea>
+        </label>
+        <div class="poster-theme-row" role="group" aria-label="海报版式切换">
+          <button type="button" class="tool-btn is-active" data-poster-theme="dark">玄黑哑金</button>
+          <button type="button" class="tool-btn" data-poster-theme="light">宣纸古籍</button>
+        </div>
+        <div class="poster-actions">
+          <button type="button" class="primary" id="poster-download">下载高清 PNG <span>↓</span></button>
+          <button type="button" class="tool-btn" id="poster-copy">复制图片</button>
+        </div>
+        <div class="poster-status" id="poster-status" aria-live="polite">1080 × 1440 高清竖版海报 · 纯本地零延迟生成</div>
+      </div>
+    </div>
+  </dialog>
+  <script src="/site.js?v=589c6a95" defer></script>
+  <script src="/living-art.js?v=b70c1dac" defer></script>
+</body>
+</html>

@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>2026-11-19｜日报｜团队如何分发和维护 Agent 插件？ · 朕有话说</title>
+  <meta name="description" content="今日核心判断：AI Coding 的竞争正在从个人工具能力，进一步转向团队级能力配置、标准化 MCP 连接和模型成本优化。">
+  <link rel="canonical" href="https://yuanzhen84.github.io/ai/daily/2026-11-19/">
+  <meta property="og:site_name" content="朕有话说">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="2026-11-19｜日报｜团队如何分发和维护 Agent 插件？ · 朕有话说">
+  <meta property="og:description" content="今日核心判断：AI Coding 的竞争正在从个人工具能力，进一步转向团队级能力配置、标准化 MCP 连接和模型成本优化。">
+  <meta property="og:url" content="https://yuanzhen84.github.io/ai/daily/2026-11-19/">
+  <meta property="og:image" content="https://yuanzhen84.github.io/og-cover.jpg?v=9ee4f73c">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2026-11-19｜日报｜团队如何分发和维护 Agent 插件？ · 朕有话说">
+  <meta name="twitter:description" content="今日核心判断：AI Coding 的竞争正在从个人工具能力，进一步转向团队级能力配置、标准化 MCP 连接和模型成本优化。">
+  <meta name="twitter:image" content="https://yuanzhen84.github.io/og-cover.jpg?v=9ee4f73c">
+  <link rel="alternate" type="application/rss+xml" title="朕有话说 · RSS" href="/rss.xml">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png">
+  <link rel="stylesheet" href="/style.css?v=aef62193">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"2026-11-19｜日报｜团队如何分发和维护 Agent 插件？","description":"今日核心判断：AI Coding 的竞争正在从个人工具能力，进一步转向团队级能力配置、标准化 MCP 连接和模型成本优化。","datePublished":"2026-11-19","inLanguage":"zh-CN","mainEntityOfPage":"https://yuanzhen84.github.io/ai/daily/2026-11-19/","author":{"@type":"Person","name":"朕有话说"},"publisher":{"@type":"Organization","name":"朕有话说"}}</script>
+</head>
+<body class="story-version version-flight">
+  <script>try{if(localStorage.getItem('zhen-reading')==='light')document.body.classList.add('light');var fs=localStorage.getItem('zhen-font-size');if(fs)document.body.dataset.fontSize=fs;}catch{}</script>
+  <div class="progress"></div>
+  <header>
+  <a class="brand" href="/">
+    <span class="brand-seal-wrap">
+      <picture>
+        <source srcset="/brand-emblem.webp?v=58c306db" type="image/webp">
+        <img class="seal-art" src="/brand-emblem.png?v=58c306db" alt="盘龙环绕朕字徽章" width="52" height="52" decoding="async">
+      </picture>
+    </span>
+    <span>朕有话说<small>ZHEN · AI OBSERVATORY</small></span>
+  </a>
+  <nav aria-label="主导航"><a href="/" class="">观测站</a><a href="/knowledge-map/" class="">知识星图</a><a href="/ai/" class="active">情报</a><a href="/#articles" class="">观点</a></nav>
+  <button class="header-companions" type="button" data-issue-count="66" aria-label="狸花妈妈与三花小猫，点击查看观测站签语" title="狸花妈妈与三花小猫">
+    <span class="living-art-box header-cats-box">
+      <picture class="living-art-fallback">
+        <source srcset="/cats-family.webp?v=94b9d587" type="image/webp">
+        <img src="/cats-family.png?v=94b9d587" alt="依偎在一起的狸花妈妈和三花小猫" width="88" height="58" decoding="async">
+      </picture>
+      <canvas class="living-art-canvas" data-living-art="cats" data-src="/cats-family.webp?v=94b9d587" aria-hidden="true"></canvas>
+    </span>
+    <span class="cat-whisper" aria-live="polite">已持续收录 66 期 AI 情报 · 喵</span>
+  </button>
+  <div class="header-tools">
+    <button class="theme-toggle header-theme" type="button" aria-label="切换为浅色阅读" title="切换为浅色阅读">☼</button>
+    <button class="search" type="button" aria-label="搜索内容">⌕ 搜索 <kbd>⌘ K</kbd></button>
+  </div>
+</header>
+  <main><section class="reading-head">
+  <div class="breadcrumb"><a href="/">观测站</a> / <a href="/ai/">AI 情报</a></div>
+  <div class="eyebrow">ZHEN / READING</div>
+  <h1>2026-11-19｜日报｜团队如何分发和维护 Agent 插件？</h1>
+  
+  <div class="card-pills" style="margin-top:14px"><a class="concept-chip" href="/knowledge-map/?concept=%E6%9D%83%E9%99%90%E4%B8%8E%E6%8E%88%E6%9D%83">#权限与授权</a><a class="concept-chip" href="/knowledge-map/?concept=%E5%AE%89%E5%85%A8%E9%9A%94%E7%A6%BB">#安全隔离</a><a class="concept-chip" href="/knowledge-map/?concept=%E5%9B%9E%E5%BD%92%E4%B8%8E%E8%AF%84%E6%B5%8B">#回归与评测</a><a class="concept-chip" href="/knowledge-map/?concept=%E5%B7%A5%E5%85%B7%E5%8D%8F%E8%AE%AE">#工具协议</a><a class="concept-chip" href="/knowledge-map/?concept=%E4%BA%A4%E4%BB%98%E5%A4%8D%E7%94%A8">#交付复用</a><a class="concept-chip" href="/knowledge-map/?concept=%E6%95%B0%E6%8D%AE%E8%AF%AD%E4%B9%89">#数据语义</a></div>
+  <div class="reading-meta">
+    <span>2026-11-19 · 每日简报</span>
+    
+    <div class="reading-tools">
+      <button class="tool-btn quote-card-btn" type="button" data-quote-card data-quote-title="2026-11-19｜日报｜团队如何分发和维护 Agent 插件？" data-quote-text="今日核心判断：AI Coding 的竞争正在从个人工具能力，进一步转向团队级能力配置、标准化 MCP 连接和模型成本优化。" data-quote-meta="2026-11-19 · 每日简报" data-quote-date="2026-11-19" data-quote-url="/ai/daily/2026-11-19/" data-quote-tags="权限与授权|安全隔离|回归与评测">✦ 金句卡</button>
+      <button id="toggle-font" class="tool-btn" type="button">字号: 中</button>
+      <button id="toggle-zen" class="tool-btn" type="button" aria-pressed="false">聚焦阅读</button>
+      <button class="theme-toggle" type="button">☼ 浅色阅读</button>
+    </div>
+  </div>
+</section>
+<div class="reading-layout">
+  <aside class="toc">
+    <div class="eyebrow">目录 / CONTENTS</div>
+    <a href="#section-1">本期判断</a><a href="#section-2">证据与分析</a><a href="#section-3">对产品和研发的启示</a><a href="#section-4">后续跟踪</a>
+    <div id="toc-remaining" class="toc-remaining"></div>
+  </aside>
+  <article>
+    <details class="mobile-toc"><summary>目录 / CONTENTS（4 节）</summary><nav aria-label="文章目录"><a href="#section-1">本期判断</a><a href="#section-2">证据与分析</a><a href="#section-3">对产品和研发的启示</a><a href="#section-4">后续跟踪</a></nav></details>
+    <div class="reader-note">来源于已归档的 AI 资讯任务。文中研判与实践建议为 AI 辅助分析，请结合原始来源阅读。</div>
+    <div class="prose"><h2 id="section-1">本期判断</h2>
+<p>北京时间 07:18 · 观察窗口：11月18日07:18—11月19日07:18（Asia/Shanghai）</p>
+<p><strong>今日核心判断：AI Coding 的竞争正在从个人工具能力，进一步转向团队级能力配置、标准化 MCP 连接和模型成本优化。</strong></p>
+<p>本期通过官方来源确认了11月18日的四项更新，其中最值得关注的是 GitHub Copilot 的团队级插件管理和八种新增 MCP 连接器。它们意味着企业可以把 Agent 工具能力逐步沉淀为团队共享资产，而不是依赖每位开发者单独配置。</p>
+<p><strong>4 项官方更新</strong></p>
+<p><strong>1 项重点深研</strong></p>
+<p><strong>3 项研发实践建议</strong></p>
+<p>四项公告均标注11月18日，但未公开精确时分，不能全部严格确认落在滚动24小时内。本期按“日期符合、时分待核实”收录，不将其视为精确时间已验证的新闻。</p>
+<h2 id="section-2">证据与分析</h2>
+<h3>一、今日重点动态</h3>
+<p><strong>01｜GitHub Copilot 支持团队级 Agent Plugins 配置</strong> (重点研究)</p>
+<p>官方首发 · 2026-11-18，时分未披露 · GitHub Changelog</p>
+<p><strong>事实：</strong> GitHub 宣布 Team Customizations 正式可用。团队维护者和组织管理员可以为团队选择经过批准的 Agent Plugins，作为成员的默认配置，覆盖 VS Code、Copilot App 和 Copilot CLI。企业及组织级策略仍具有更高优先级，子团队不会自动继承父团队配置。</p>
+<p><strong>技术亮点：</strong> Agent 的工具和操作能力开始形成团队级配置与分发机制，而不再完全依赖个人环境。</p>
+<p><strong>应用价值：</strong> 可以为研发团队沉淀统一的编码规范、代码审查、测试生成和内部知识检索插件，减少环境差异。</p>
+<p><strong>分析判断：</strong> 企业 AI Coding 的关键资产将包括经过评测的插件、Skills、工具权限和团队工作流，而不仅是模型账号。</p>
+<p>可信度：高，官方功能公告；实际组织收益尚需评测。</p>
+<p><a href="https://github.blog/changelog/2026-11-18-customize-github-copilot-for-your-team/" rel="noopener noreferrer">GitHub：Customize Copilot for your team</a></p>
+<hr />
+<p><strong>02｜GitHub Copilot 新增八种经过 GitHub 验证的 MCP 连接器</strong></p>
+<p>官方更新 · 2026-11-18，时分未披露 · GitHub Changelog</p>
+<p><strong>事实：</strong> GitHub 在公开预览中新增 Box、Buildkite、Calendly、ClickUp、Mixpanel、Supabase、Webflow 和 Wix 八种连接器。用户可在 Copilot App、CLI、VS Code 和 GitHub 网页端配置。企业用户可能需要管理员启用预览功能、调整 MCP 白名单，并获得第三方服务授权。</p>
+<p><strong>技术亮点：</strong> MCP 连接从开发者自行安装和维护，向平台验证、统一接入与跨客户端复用演进。</p>
+<p><strong>应用价值：</strong> Buildkite 可用于分析构建失败，Supabase 可用于检查数据库结构，Mixpanel 可支持产品分析；这些能力为 Agent 串联研发流程提供了具体入口。</p>
+<p><strong>分析判断：</strong> MCP 的真正价值不只是连接数量增加，而是连接器的权限、身份、版本和审计机制能否标准化。</p>
+<p>可信度：高，官方公告；具体连接能力受账户、授权及服务端限制。</p>
+<p><a href="https://github.blog/changelog/2026-11-18-connect-supabase-box-calendly-and-more-to-copilot/" rel="noopener noreferrer">GitHub：八种新增 MCP 连接器</a></p>
+<hr />
+<p><strong>03｜Gemini 4 Neon 上线 GitHub Copilot</strong></p>
+<p>官方产品发布 · 2026-11-18，时分未披露 · GitHub Changelog</p>
+<p><strong>事实：</strong> GitHub 宣布 Gemini 4 Neon 已在 Copilot 中正式可用，面向 Agentic Coding、多步骤工具调用和知识工作。支持 VS Code、Visual Studio、Copilot CLI、GitHub Copilot App、JetBrains 等多个入口，按提供商定价计费，并逐步开放给符合条件的订阅用户。</p>
+<p><strong>技术亮点：</strong> Google 将 Neon 定位为在质量、响应速度和任务成本之间取得平衡的模型。</p>
+<p><strong>应用价值：</strong> 适合纳入 AI Coding 模型选型测试，与现有复杂任务模型比较成功率、误修改、执行时长及综合成本。</p>
+<p><strong>分析判断：</strong> AI Coding 模型竞争将更重视“每个成功任务的成本”，而非单纯 Token 价格。</p>
+<p>可信度：高（上线事实）；与 Gemini 4 Carbon 的性能比较为 Google 厂商自述，未取得独立验证。</p>
+<p><a href="https://github.blog/changelog/2026-11-18-gemini-4-neon-in-github-copilot/" rel="noopener noreferrer">GitHub：Gemini 4 Neon 上线公告</a></p>
+<hr />
+<p><strong>04｜GitHub Team 自动开展代码与凭证安全风险评估</strong></p>
+<p>官方更新 · 2026-11-18，时分未披露 · GitHub Changelog</p>
+<p><strong>事实：</strong> GitHub Team 组织现在会自动运行免费的安全风险评估，管理员和安全管理人员可以查看暴露凭证、代码漏洞及组织风险，并据此安排修复优先级。</p>
+<p><strong>技术亮点：</strong> 安全风险识别由按需检查进一步转向组织级自动评估。</p>
+<p><strong>应用价值：</strong> 对多仓库研发部门，可以将安全风险盘点纳入常规治理，与 AI 生成代码审查、密钥扫描和现有静态分析工具配合使用。</p>
+<p><strong>分析判断：</strong> AI Coding 规模化之后，研发效率和安全治理必须同步建设。自动评估并不意味着自动修复，也不代表所有漏洞均可检出。</p>
+<p>可信度：高，官方功能公告；扫描覆盖与准确率未独立验证。</p>
+<p><a href="https://github.blog/changelog/2026-11-18-security-risk-assessments-run-automatically-on-github-team/" rel="noopener noreferrer">GitHub：自动安全风险评估</a></p>
+<h3>二、重点深研：团队级 Agent Plugins 与 MCP 能力体系</h3>
+<p>今天最值得研究的不是单个插件，而是 <strong>如何将团队共用的 Agent 能力从个人配置转变为可管理、可复用、可评测的工程资产</strong>。</p>
+<p><strong>研发团队共享能力</strong></p>
+<p>编码规范 · 质量检查 · 测试生成 · 领域知识</p>
+<p><strong>Team Plugins / Skills</strong></p>
+<p>统一配置 · 版本管理 · 团队分发</p>
+<p><strong>MCP 工具连接</strong></p>
+<p>构建 · 数据 · 文档 · 项目</p>
+<p><strong>治理与评测</strong></p>
+<p>权限 · 审计 · Evals · 回归</p>
+<p><strong>标准化研发工作流</strong></p>
+<p>需求分析 → 代码修改 → 测试 → 审查 → 交付</p>
+<p>基于官方功能设计的建议架构，并非 GitHub 内部实现图。</p>
+<h4>建议的上手验证路径</h4>
+<ol>
+<li><strong>建立试点团队（第1天）。</strong> 使用具有相应权限的 GitHub Copilot Business 或 Enterprise 测试组织，在团队的 Customize Copilot 页面确认插件管理能力。</li>
+<li><strong>选择两个低风险插件（第2天）。</strong> 优先使用只读文档检索和代码规范检查，不直接连接生产数据库或生产流水线。</li>
+<li><strong>配置团队默认插件（第3天）。</strong> 检查团队成员在 VS Code、Copilot CLI 和 Copilot App 中是否获得一致配置，同时验证组织级策略优先级。</li>
+<li><strong>接入一个 MCP 服务（第4天）。</strong> 可在测试环境使用 Buildkite 或 Supabase；在 Copilot CLI 中通过 <code>/mcp</code> 进入 Connectors 配置。验证只读权限、授权撤销及错误处理。</li>
+<li><strong>执行真实任务回归（第5—7天）。</strong> 对比个人配置和团队统一配置，检查任务成功率、配置耗时、工具调用错误及权限问题。</li>
+</ol>
+<p>官方资料：<a href="https://github.blog/changelog/2026-11-18-customize-github-copilot-for-your-team/" rel="noopener noreferrer">团队插件配置</a>、<a href="https://github.blog/changelog/2026-11-18-connect-supabase-box-calendly-and-more-to-copilot/" rel="noopener noreferrer">MCP 连接器配置</a>。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="资讯表格"><table>
+<thead>
+<tr>
+<th>评测维度</th>
+<th>建议指标</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>配置效率</td>
+<td>新成员完成环境准备的时间</td>
+</tr>
+<tr>
+<td>一致性</td>
+<td>团队标准插件配置覆盖率</td>
+</tr>
+<tr>
+<td>任务质量</td>
+<td>端到端任务成功率、测试通过率</td>
+</tr>
+<tr>
+<td>工具可靠性</td>
+<td>MCP 调用失败率、重试次数</td>
+</tr>
+<tr>
+<td>安全</td>
+<td>越权操作次数、敏感数据访问异常</td>
+</tr>
+<tr>
+<td>成本</td>
+<td>每成功任务的模型及工具费用</td>
+</tr>
+</tbody></table></div>
+<p><strong>风险重点：</strong> 插件默认启用不等于权限自动获批；企业 MCP 白名单、第三方授权和插件版本更新仍需独立管理。</p>
+<h2 id="section-3">对产品和研发的启示</h2>
+<h3>三、对研发团队的三条实践建议</h3>
+<p><strong>1. 建立团队级 AI Coding 能力包</strong></p>
+<p>周期：2周</p>
+<p>选择一个产品团队，将编码规范、测试生成和代码审查沉淀为统一插件或 Skills，并开展对照验证。</p>
+<p><strong>验收：</strong> 试点成员配置覆盖率100%；记录新成员配置时间、任务成功率和人工干预次数。</p>
+<hr />
+<p><strong>2. 建立 MCP 工具准入与权限基线</strong></p>
+<p>周期：3周</p>
+<p>统一工具注册、身份认证、只读与写入权限、敏感数据边界和执行日志要求。</p>
+<p><strong>验收：</strong> 所有试点工具具有明确责任人和权限清单；高风险调用100%经过授权；越权执行为零。</p>
+<hr />
+<p><strong>3. 为 DataChat / DAAgent 设计业务 Skill 资产体系</strong></p>
+<p>周期：4周</p>
+<p>以离网分析或网络体验诊断为样例，将 Smart Datacube 数据访问、Ontology 业务语义和分析流程分别封装为可复用能力。</p>
+<p><strong>验收：</strong> 业务任务成功率、Skill 复用率、客户 UC 配置时间、权限异常次数可量化。</p>
+<h2 id="section-4">后续跟踪</h2>
+<h3>四、过去7天的持续追踪</h3>
+<p><strong>1. Agent 工程从 Harness 统一走向团队能力标准化。</strong> 11月16—17日 GitHub 重点发布 Harness 迁移和 Evals，11月18日增加团队级插件管理。技术关注点从单个 Agent 的能力扩展到团队一致性、可重复评测与能力复用。</p>
+<p><strong>2. AI Coding 模型分层继续深化。</strong> 11月17日微软 MAI Code 2 / Flash 和 GPT-6.2 系列进入 Copilot，11月18日又新增 Gemini 4 Neon。不同模型在速度、成本和复杂任务能力上的差异，需要通过相同任务集验证，而非仅凭厂商基准判断。</p>
+<p><strong>3. 安全治理从扫描能力扩展到组织级风险评估。</strong> 11月16—17日 GitHub 推进 AI Scan、密钥扫描和 Agent 审计，11月18日进一步推出 GitHub Team 自动风险评估。多仓库研发组织应建立持续的风险发现和处置机制。</p>
+<h3>五、来源覆盖与核验说明</h3>
+<p>本期实际检索并阅读了 GitHub Changelog 2026年11月月度索引及四篇11月18日官方公告，并查询了 OpenAI、Anthropic、Google 相关发布信息及部分行业资讯索引。四条收录内容均有可访问的官方原始链接，且未重复11月17日已经介绍的功能。</p>
+<p>本次没有充分核实到可单独收录的国内模型、开源论文、运营商 AI 或 Ontology 新发布。X、YouTube、今日头条、Hugging Face、arXiv、METR、TM Forum、GSMA 等渠道未完成全面逐项监测。</p>
+<p>由于 GitHub 官方页面仅提供日期，缺少精确时分，<strong>本期四项更新的严格24小时归属仍待确认</strong>；也未取得独立基准数据来证明新模型和插件带来的实际效率收益。</p>
+<p><strong>今日最重要的研发管理启示：</strong> AI Coding 的组织级竞争力，正从“开发者各自使用什么 AI 工具”，转向“团队能否共享经过验证的 Agent 能力，并在统一权限、质量与成本体系下持续交付”。</p>
+</div>
+    <div class="ai-share-bar">
+    <span>研究工具 · 快速引用或带入 AI 深入讨论</span>
+    <div class="ai-share-actions">
+      <button id="copy-citation" class="tool-btn" type="button">复制 Markdown 引用</button>
+      <button id="copy-ai-context" class="tool-btn" type="button">✦ 复制给 AI 追问</button>
+    </div>
+  </div>
+    <nav class="issue-nav" aria-label="相邻期次"><a class="nav-prev" href="/ai/daily/2026-11-18/"><small>← 上一期 · 2026-11-18</small><span>2026-11-18｜日报｜怎样用 Copilot Evals 比较执行过程？</span></a><a class="nav-next" href="/ai/daily/2026-11-20/"><small>下一期 · 2026-11-20 →</small><span>2026-11-20｜日报｜MCP 工具调用失败时应怎样处理？</span></a></nav>
+    <section class="related-box">
+        <h3>被后续内容引用与回应（双向反链 · 1）</h3>
+        <div class="related-list"><a class="related-item" href="/ai/weekly/research-2026-11-17_23-V1.0/">
+          <small>每周研究 · 2026-11-23</small>
+          <strong>2026-11-17 至 2026-11-23｜周报｜第二个 Agent 场景还要重做哪些交付工作？ ↗</strong>
+        </a></div>
+      </section>
+    <section class="related-box">
+        <h3>相关阅读与延伸讨论</h3>
+        <div class="related-list"><a class="related-item" href="/ai/daily/2026-11-20/">
+          <small>相关讨论 · 权限与授权 / 安全隔离 · 2026-11-20</small>
+          <strong>2026-11-20｜日报｜MCP 工具调用失败时应怎样处理？ ↗</strong>
+        </a><a class="related-item" href="/ai/daily/2026-11-13/">
+          <small>相关讨论 · 权限与授权 / 回归与评测 · 2026-11-13</small>
+          <strong>2026-11-13｜日报｜动态界面如何承接 Agent 的执行结果？ ↗</strong>
+        </a><a class="related-item" href="/ai/daily/2026-11-10/">
+          <small>相关讨论 · 安全隔离 / 回归与评测 · 2026-11-10</small>
+          <strong>2026-11-10｜日报｜独立 Agent 能为架构评审补充什么？ ↗</strong>
+        </a></div>
+      </section>
+    <div class="issue-end">
+      <a href="/ai/">浏览全部情报 ↗</a>
+      <a href="/knowledge-map/">在知识星图中探索 ↗</a>
+      <a href="/#articles">阅读观点文章 ↗</a>
+    </div>
+  </article>
+</div></main>
+  <footer class="family-footer">
+  <div class="footer-copy">
+    <span>© 2026 朕有话说 · 观前沿，积所学，言所思。</span>
+    <div class="footer-links">
+      <a href="/ai/">AI 情报归档 ↗</a>
+      <a href="/topics/">主题与概念 ↗</a>
+      <a href="/knowledge-map/">知识星图 2.0 ↗</a>
+      <a href="/rss.xml">RSS 订阅 ↗</a>
+    </div>
+  </div>
+  <div class="living-art-box footer-scene-box">
+    <picture class="living-art-fallback">
+      <source srcset="/mother-cats-footer.webp?v=991c6886" type="image/webp">
+      <img class="footer-family-scene" src="/mother-cats-footer.png?v=991c6886" alt="妈妈坐在长凳上，轻抚狸花妈妈，三花小猫依偎在身旁" width="320" height="214" loading="lazy" decoding="async">
+    </picture>
+    <canvas class="living-art-canvas footer-family-canvas" data-living-art="footer" data-lazy="true" data-src="/mother-cats-footer.webp?v=991c6886" aria-hidden="true"></canvas>
+  </div>
+</footer>
+  <div id="hover-preview" role="tooltip" aria-hidden="true"></div>
+  <dialog id="search-dialog" aria-label="全站命令与全文搜索">
+    <div class="search-head">
+      <span id="search-meta" class="search-meta">全文搜索文章、主题或期刊 · 输入 &gt; 执行快捷命令</span>
+      <button id="close-search" type="button" aria-label="关闭搜索">关闭 ×</button>
+    </div>
+    <input id="search-input" type="search" aria-label="搜索关键词或命令" placeholder="输入关键词全文检索，或输入 > 查看快捷命令…">
+    <div class="search-shortcuts" aria-label="快捷入口">
+      <button type="button" data-search-preset=">">&gt; 快捷命令</button>
+      <button type="button" data-search-preset="数据语义">#数据语义</button>
+      <button type="button" data-search-preset="权限与授权">#权限与授权</button>
+      <button type="button" data-search-preset="交付复用">#交付复用</button>
+      <button type="button" data-search-preset="Claude Code">Claude Code</button>
+    </div>
+    <div id="search-results"></div>
+  </dialog>
+  <dialog id="quote-poster-dialog" class="poster-dialog" aria-label="导出玄黑哑金金句海报">
+    <div class="poster-head">
+      <div>
+        <span class="eyebrow">ZHEN QUOTE POSTER</span>
+        <strong class="poster-head-title">玄黑哑金金句海报</strong>
+      </div>
+      <button id="close-poster" type="button" aria-label="关闭海报弹窗">关闭 ×</button>
+    </div>
+    <div class="poster-body">
+      <div class="poster-preview-wrap">
+        <canvas id="quote-poster-canvas" width="1080" height="1440"></canvas>
+      </div>
+      <div class="poster-controls">
+        <label class="poster-field">
+          <span>金句正文（支持先划选文中段落再点击生成，或直接编辑）</span>
+          <textarea id="poster-quote-input" rows="4" maxlength="220"></textarea>
+        </label>
+        <div class="poster-theme-row" role="group" aria-label="海报版式切换">
+          <button type="button" class="tool-btn is-active" data-poster-theme="dark">玄黑哑金</button>
+          <button type="button" class="tool-btn" data-poster-theme="light">宣纸古籍</button>
+        </div>
+        <div class="poster-actions">
+          <button type="button" class="primary" id="poster-download">下载高清 PNG <span>↓</span></button>
+          <button type="button" class="tool-btn" id="poster-copy">复制图片</button>
+        </div>
+        <div class="poster-status" id="poster-status" aria-live="polite">1080 × 1440 高清竖版海报 · 纯本地零延迟生成</div>
+      </div>
+    </div>
+  </dialog>
+  <script src="/site.js?v=589c6a95" defer></script>
+  <script src="/living-art.js?v=b70c1dac" defer></script>
+</body>
+</html>

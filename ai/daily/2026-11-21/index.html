@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>2026-11-21｜日报｜跨 Agent 执行如何共用安全边界？ · 朕有话说</title>
+  <meta name="description" content="今日核心判断：AI Coding 的新进展集中在多 Agent 工作台、远程执行与任务上下文管理。与此同时，跨工具统一沙箱值得深入研究，但必须区分已经核实的版本更新与尚未确认发布时间的开源项目。">
+  <link rel="canonical" href="https://yuanzhen84.github.io/ai/daily/2026-11-21/">
+  <meta property="og:site_name" content="朕有话说">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="2026-11-21｜日报｜跨 Agent 执行如何共用安全边界？ · 朕有话说">
+  <meta property="og:description" content="今日核心判断：AI Coding 的新进展集中在多 Agent 工作台、远程执行与任务上下文管理。与此同时，跨工具统一沙箱值得深入研究，但必须区分已经核实的版本更新与尚未确认发布时间的开源项目。">
+  <meta property="og:url" content="https://yuanzhen84.github.io/ai/daily/2026-11-21/">
+  <meta property="og:image" content="https://yuanzhen84.github.io/og-cover.jpg?v=9ee4f73c">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2026-11-21｜日报｜跨 Agent 执行如何共用安全边界？ · 朕有话说">
+  <meta name="twitter:description" content="今日核心判断：AI Coding 的新进展集中在多 Agent 工作台、远程执行与任务上下文管理。与此同时，跨工具统一沙箱值得深入研究，但必须区分已经核实的版本更新与尚未确认发布时间的开源项目。">
+  <meta name="twitter:image" content="https://yuanzhen84.github.io/og-cover.jpg?v=9ee4f73c">
+  <link rel="alternate" type="application/rss+xml" title="朕有话说 · RSS" href="/rss.xml">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png">
+  <link rel="stylesheet" href="/style.css?v=aef62193">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"2026-11-21｜日报｜跨 Agent 执行如何共用安全边界？","description":"今日核心判断：AI Coding 的新进展集中在多 Agent 工作台、远程执行与任务上下文管理。与此同时，跨工具统一沙箱值得深入研究，但必须区分已经核实的版本更新与尚未确认发布时间的开源项目。","datePublished":"2026-11-21","inLanguage":"zh-CN","mainEntityOfPage":"https://yuanzhen84.github.io/ai/daily/2026-11-21/","author":{"@type":"Person","name":"朕有话说"},"publisher":{"@type":"Organization","name":"朕有话说"}}</script>
+</head>
+<body class="story-version version-flight">
+  <script>try{if(localStorage.getItem('zhen-reading')==='light')document.body.classList.add('light');var fs=localStorage.getItem('zhen-font-size');if(fs)document.body.dataset.fontSize=fs;}catch{}</script>
+  <div class="progress"></div>
+  <header>
+  <a class="brand" href="/">
+    <span class="brand-seal-wrap">
+      <picture>
+        <source srcset="/brand-emblem.webp?v=58c306db" type="image/webp">
+        <img class="seal-art" src="/brand-emblem.png?v=58c306db" alt="盘龙环绕朕字徽章" width="52" height="52" decoding="async">
+      </picture>
+    </span>
+    <span>朕有话说<small>ZHEN · AI OBSERVATORY</small></span>
+  </a>
+  <nav aria-label="主导航"><a href="/" class="">观测站</a><a href="/knowledge-map/" class="">知识星图</a><a href="/ai/" class="active">情报</a><a href="/#articles" class="">观点</a></nav>
+  <button class="header-companions" type="button" data-issue-count="66" aria-label="狸花妈妈与三花小猫，点击查看观测站签语" title="狸花妈妈与三花小猫">
+    <span class="living-art-box header-cats-box">
+      <picture class="living-art-fallback">
+        <source srcset="/cats-family.webp?v=94b9d587" type="image/webp">
+        <img src="/cats-family.png?v=94b9d587" alt="依偎在一起的狸花妈妈和三花小猫" width="88" height="58" decoding="async">
+      </picture>
+      <canvas class="living-art-canvas" data-living-art="cats" data-src="/cats-family.webp?v=94b9d587" aria-hidden="true"></canvas>
+    </span>
+    <span class="cat-whisper" aria-live="polite">已持续收录 66 期 AI 情报 · 喵</span>
+  </button>
+  <div class="header-tools">
+    <button class="theme-toggle header-theme" type="button" aria-label="切换为浅色阅读" title="切换为浅色阅读">☼</button>
+    <button class="search" type="button" aria-label="搜索内容">⌕ 搜索 <kbd>⌘ K</kbd></button>
+  </div>
+</header>
+  <main><section class="reading-head">
+  <div class="breadcrumb"><a href="/">观测站</a> / <a href="/ai/">AI 情报</a></div>
+  <div class="eyebrow">ZHEN / READING</div>
+  <h1>2026-11-21｜日报｜跨 Agent 执行如何共用安全边界？</h1>
+  
+  <div class="card-pills" style="margin-top:14px"><a class="concept-chip" href="/knowledge-map/?concept=%E6%9D%83%E9%99%90%E4%B8%8E%E6%8E%88%E6%9D%83">#权限与授权</a><a class="concept-chip" href="/knowledge-map/?concept=%E5%AE%89%E5%85%A8%E9%9A%94%E7%A6%BB">#安全隔离</a><a class="concept-chip" href="/knowledge-map/?concept=%E5%9B%9E%E5%BD%92%E4%B8%8E%E8%AF%84%E6%B5%8B">#回归与评测</a><a class="concept-chip" href="/knowledge-map/?concept=%E4%B8%8A%E4%B8%8B%E6%96%87%E6%B2%BB%E7%90%86">#上下文治理</a><a class="concept-chip" href="/knowledge-map/?concept=%E5%B7%A5%E5%85%B7%E5%8D%8F%E8%AE%AE">#工具协议</a><a class="concept-chip" href="/knowledge-map/?concept=%E4%BA%A4%E4%BB%98%E5%A4%8D%E7%94%A8">#交付复用</a></div>
+  <div class="reading-meta">
+    <span>2026-11-21 · 每日简报</span>
+    
+    <div class="reading-tools">
+      <button class="tool-btn quote-card-btn" type="button" data-quote-card data-quote-title="2026-11-21｜日报｜跨 Agent 执行如何共用安全边界？" data-quote-text="今日核心判断：AI Coding 的新进展集中在多 Agent 工作台、远程执行与任务上下文管理。与此同时，跨工具统一沙箱值得深入研究，但必须区分已经核实的版本更新与尚未确认发布时间的开源项目。" data-quote-meta="2026-11-21 · 每日简报" data-quote-date="2026-11-21" data-quote-url="/ai/daily/2026-11-21/" data-quote-tags="权限与授权|安全隔离|回归与评测">✦ 金句卡</button>
+      <button id="toggle-font" class="tool-btn" type="button">字号: 中</button>
+      <button id="toggle-zen" class="tool-btn" type="button" aria-pressed="false">聚焦阅读</button>
+      <button class="theme-toggle" type="button">☼ 浅色阅读</button>
+    </div>
+  </div>
+</section>
+<div class="reading-layout">
+  <aside class="toc">
+    <div class="eyebrow">目录 / CONTENTS</div>
+    <a href="#section-1">本期判断</a><a href="#section-2">证据与分析</a><a href="#section-3">对产品和研发的启示</a><a href="#section-4">后续跟踪</a>
+    <div id="toc-remaining" class="toc-remaining"></div>
+  </aside>
+  <article>
+    <details class="mobile-toc"><summary>目录 / CONTENTS（4 节）</summary><nav aria-label="文章目录"><a href="#section-1">本期判断</a><a href="#section-2">证据与分析</a><a href="#section-3">对产品和研发的启示</a><a href="#section-4">后续跟踪</a></nav></details>
+    <div class="reader-note">来源于已归档的 AI 资讯任务。文中研判与实践建议为 AI 辅助分析，请结合原始来源阅读。</div>
+    <div class="prose"><h2 id="section-1">本期判断</h2>
+<p>北京时间 07:11 · 严格观察窗口：2026年11月20日07:11—11月21日07:11（Asia/Shanghai）</p>
+<p><strong>今日核心判断：AI Coding 的新进展集中在多 Agent 工作台、远程执行与任务上下文管理。与此同时，跨工具统一沙箱值得深入研究，但必须区分已经核实的版本更新与尚未确认发布时间的开源项目。</strong></p>
+<p>本期检索确认了 Codex CLI 0.171.0 的官方发布内容，并发现 Claude Code、Eclipse Enclave 等相关进展。按照严格24小时规则，只有能够确认落入窗口的事件计入正式新闻；其余列为延伸研究，不凑数。</p>
+<p><strong>1 条窗口内重点发布</strong></p>
+<p><strong>1 个值得深研项目</strong></p>
+<p><strong>3 条研发实践建议</strong></p>
+<p>严格按可核验发布时间筛选。未将缺少精确时分的11月20日公告自动视为窗口内新闻。</p>
+<h2 id="section-2">证据与分析</h2>
+<h3>一、今日核实的重点动态</h3>
+<p><strong>Codex CLI 0.171.0：多任务工作台默认启用</strong> (重点关注)</p>
+<p>官方首发 · GitHub Release · 2026年11月20日00:44 UTC（北京时间08:44）</p>
+<p><strong>事实摘要：</strong> OpenAI 发布 Codex CLI 0.171.0，主要更新包括：</p>
+<ul>
+<li>将 GPT-6.2 Sol 和 Astra 加入模型目录，Sol 成为默认目录选择。</li>
+<li>默认启用终端工作台，支持文档搜索预览、图片预览和子 Agent 执行记录查看。</li>
+<li>新增 <code>codex exec --remote &lt;ADDR&gt;</code>，可以连接已有 App Server 启动或恢复非交互式任务。</li>
+<li>增强远程控制、会话恢复、权限配置保留及企业 MCP 登录兼容性。</li>
+</ul>
+<p><strong>技术亮点：</strong> Codex 正从单一终端对话界面，演进为能够管理多种任务上下文、观察子 Agent 执行过程并连接远程执行环境的工作台。</p>
+<p><strong>应用价值：</strong> 对研发团队而言，可以减少主任务与代码审查、问题定位、资料查询之间的上下文切换。远程非交互执行能力则值得用于受控的自动化任务验证。</p>
+<p><strong>与工作关联：</strong> 适合探索 Codex 在多仓库开发、复杂缺陷定位、测试生成以及研发任务协作中的使用方式。</p>
+<p><strong>分析判断：</strong> 这次更新更重要的是 Harness 交互和执行能力增强，而不是单纯更换默认模型。多 Agent 可观测性正在成为研发工具的重要竞争维度。</p>
+<p>可信度：高。官方版本及功能已核实；具体提效效果尚无本期独立实测。</p>
+<p><a href="https://github.com/openai/codex/releases/tag/rust-v0.171.0" rel="noopener noreferrer">Codex CLI 0.171.0 官方 Release</a></p>
+<h3>二、窗口外技术进展与延伸研究</h3>
+<p>以下内容不计入今日新增新闻。</p>
+<p><strong>Claude Code 2.1.329：强化 Hook 信任提示与任务管理</strong></p>
+<p>官方 Release：2026年11月19日22:14 UTC，即北京时间11月20日06:14 · 早于本期窗口</p>
+<p>Anthropic 在该版本中增加了 Hook 配置来源提示、托管 Hook 加载失败警告、<code>/tasks</code> 中的定时任务与会话信息，并改进远程 MCP 连接错误信息。</p>
+<p><strong>延伸判断：</strong> Claude Code 与 Codex 正分别加强执行环境的可见性与可控性。值得关注的是 Agent 能否让用户清楚知道“调用了什么工具、执行了什么任务、受什么权限约束”。</p>
+<p><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.329" rel="noopener noreferrer">Claude Code 2.1.329 Release</a></p>
+<hr />
+<p><strong>Eclipse Enclave：跨 AI Coding 工具的统一隔离执行环境</strong></p>
+<p>开源延伸研究 · GitHub 官方仓库已核实 · 首次发布时间未严格确认</p>
+<p>Eclipse Enclave 提供针对 Codex、Claude Code、OpenCode 等编码 Agent 的容器化运行环境，支持项目目录隔离、网络出口白名单、会话恢复和访问日志。官方文档明确说明可使用 Docker 或 Podman，支持 macOS、Linux，以及通过 WSL2 使用的 Windows。</p>
+<p><strong>延伸判断：</strong> 统一沙箱有机会降低企业同时治理多个 Agent 工具的复杂度，但容器隔离不等于完整安全保证，仍需检查宿主机挂载、凭证、网络代理和供应链风险。</p>
+<p><a href="https://github.com/eclipse-enclave/enclave" rel="noopener noreferrer">Eclipse Enclave 官方仓库</a></p>
+<h3>三、今日深度研究：Eclipse Enclave 跨 Agent 安全执行底座</h3>
+<p>本期选择 Eclipse Enclave 作为重点研究项目，原因是它与 Codex、Claude Code、OpenCode 的统一工程治理直接相关，且已经提供公开仓库和可操作的使用文档。</p>
+<p><strong>开发者 / 研发任务</strong></p>
+<p>需求 · 缺陷修复 · 代码审查 · 测试</p>
+<p><strong>Eclipse Enclave</strong></p>
+<p>会话隔离 · 目录挂载 · 网络白名单 · 日志</p>
+<p>Codex</p>
+<p>Claude Code</p>
+<p>OpenCode</p>
+<p><strong>受控代码与工具环境</strong></p>
+<p>测试仓库 · 允许的网络域名 · 审计记录</p>
+<p>基于官方仓库说明绘制的概念示意，不代表已完成安全认证。</p>
+<h4>可执行上手路径</h4>
+<ol>
+<li><p><strong>准备环境（第1天）。</strong> 在测试用 Mac 上准备 Docker Desktop 或 Podman、Git 2.26+，使用不含生产密钥的独立 Git 仓库。先核查容器运行权限和网络策略。</p>
+</li>
+<li><p><strong>安装 Enclave（第2天）。</strong> 根据 <a href="https://github.com/eclipse-enclave/enclave" rel="noopener noreferrer">官方 README 和安装文档</a> 选择对应 macOS 架构的独立二进制文件，验证 <code>enclave info</code>。</p>
+</li>
+<li><p><strong>启动 Codex 测试会话（第3天）。</strong> 在测试仓库运行：</p>
+<pre><code class="language-bash">cd my-project
+enclave --tool codex
+</code></pre>
+</li>
+<li><p><strong>验证会话恢复（第4天）。</strong> 使用 <code>enclave continue</code>，检查任务历史、配置和授权状态是否按文档预期恢复。</p>
+</li>
+<li><p><strong>测试网络与目录隔离（第5—6天）。</strong> 使用 <code>enclave network log</code> 检查网络访问；尝试访问未授权测试目录和未加入白名单的测试域名，确认隔离策略生效。</p>
+</li>
+<li><p><strong>开展工具对照（第7天）。</strong> 使用相同测试任务对比原生 Codex、Enclave 内 Codex，以及其他受支持工具，记录成功率、耗时和权限异常。</p>
+</li>
+</ol>
+<div class="table-scroll" tabindex="0" role="region" aria-label="资讯表格"><table>
+<thead>
+<tr>
+<th>评测维度</th>
+<th>建议指标</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>安全隔离</td>
+<td>未授权目录访问成功次数为零</td>
+</tr>
+<tr>
+<td>网络控制</td>
+<td>白名单外请求拦截率</td>
+</tr>
+<tr>
+<td>任务可靠性</td>
+<td>端到端任务成功率</td>
+</tr>
+<tr>
+<td>运行成本</td>
+<td>容器启动时间、资源占用</td>
+</tr>
+<tr>
+<td>工程效率</td>
+<td>P50/P95任务完成时间</td>
+</tr>
+<tr>
+<td>会话恢复</td>
+<td>恢复后任务状态一致性</td>
+</tr>
+<tr>
+<td>运维复杂度</td>
+<td>配置步骤、升级与故障处理时间</td>
+</tr>
+</tbody></table></div>
+<p><strong>主要风险：</strong> Enclave 文档说明 Agent 可以在容器内自主执行操作。容器内的高权限行为、允许挂载的目录、第三方扩展及认证信息仍需要独立审查。不要直接连接运营商生产环境或真实客户数据。</p>
+<h2 id="section-3">对产品和研发的启示</h2>
+<h3>四、对研发团队的三条实践建议</h3>
+<p><strong>1. 验证 Codex 0.171.0 的多任务工作台能力</strong></p>
+<p>周期：2周</p>
+<p>选择10名开发人员、20个真实任务，对比原有单会话流程与新工作台。</p>
+<p><strong>验收：</strong> 端到端完成时间、上下文切换次数、测试通过率、人工干预次数形成可复现对照。</p>
+<hr />
+<p><strong>2. 开展跨 Agent 统一沙箱试点</strong></p>
+<p>周期：3周</p>
+<p>在隔离测试环境验证 Eclipse Enclave 对 Codex、Claude Code 和 OpenCode 的兼容性。</p>
+<p><strong>验收：</strong> 所有预设越权测试通过、未经授权访问为零，并形成容器资源开销和运维复杂度报告。</p>
+<hr />
+<p><strong>3. 为 DAAgent 建立任务执行可观测性基线</strong></p>
+<p>周期：4周</p>
+<p>选择离网分析或网络体验诊断 UC，将 Agent 任务、MCP 调用、Ontology 查询、人工审批和最终结果关联。</p>
+<p><strong>验收：</strong> 高风险操作审计覆盖率100%，任务失败可定位到具体执行环节，越权执行为零。</p>
+<h2 id="section-4">后续跟踪</h2>
+<h3>五、过去7天持续跟踪</h3>
+<p><strong>AI Coding Harness 的任务可观测性持续增强。</strong> 本周 GitHub 推出跨 Harness 基准对比，Codex 0.171.0 则进一步提供子 Agent 执行记录查看和远程任务控制。两者共同说明，研发 Agent 的评测与运行过程可见性正在成为重要能力。</p>
+<p><strong>企业 Agent 的安全治理正在从单工具配置扩展到执行环境。</strong> Claude Code 近期强化 Hook 信任提示，而 Eclipse Enclave 提供跨工具隔离方案。这些进展值得持续观察，但尚不能据此认定统一沙箱已成为成熟的行业标准。</p>
+<h3>六、来源覆盖与核验说明</h3>
+<p>本期实际检索了 OpenAI、Anthropic、Google 相关官方发布信息，Codex 和 Claude Code 的 GitHub Release，GitHub Changelog 月度索引、Eclipse Enclave 官方仓库，以及 AI Coding 版本聚合信息和部分运营商 AI、论文检索线索。</p>
+<p>其中，Codex CLI 0.171.0 已核实官方版本记录与发布时间；Claude Code 2.1.329 虽然也核实了准确时间，但比本期窗口开始早约57分钟，因此没有列为今日新闻。GitHub 11月20日的其他更新缺少可核实的精确时分，且主要属于通用平台治理，没有为凑数收录。</p>
+<p>X、YouTube、今日头条、Hugging Face、arXiv、METR、Epoch AI、TM Forum、GSMA 等渠道没有完成全面逐项监测。本期也未取得足够证据确认国内大模型、运营商数据智能或 Ontology 领域有符合窗口要求的重大首发。</p>
+<p><strong>本期最终研判：</strong> AI Coding 工具的竞争已经不只是模型生成代码的能力，而是逐步扩展为多任务执行、远程会话、上下文组织、安全隔离和可观测性的系统工程竞争。对软件研发部门而言，下一阶段值得积累的是跨工具可复用的 Agent 工程治理能力，而不是围绕某一款工具建立难以迁移的孤立流程。</p>
+<p>本简报仅生成内容，未执行网站发布。</p>
+</div>
+    <div class="ai-share-bar">
+    <span>研究工具 · 快速引用或带入 AI 深入讨论</span>
+    <div class="ai-share-actions">
+      <button id="copy-citation" class="tool-btn" type="button">复制 Markdown 引用</button>
+      <button id="copy-ai-context" class="tool-btn" type="button">✦ 复制给 AI 追问</button>
+    </div>
+  </div>
+    <nav class="issue-nav" aria-label="相邻期次"><a class="nav-prev" href="/ai/daily/2026-11-20/"><small>← 上一期 · 2026-11-20</small><span>2026-11-20｜日报｜MCP 工具调用失败时应怎样处理？</span></a><a class="nav-next" href="/ai/daily/2026-11-22/"><small>下一期 · 2026-11-22 →</small><span>2026-11-22｜日报｜语音模型更新后，已有应用要改多少接入代码？</span></a></nav>
+    <section class="related-box">
+        <h3>被后续内容引用与回应（双向反链 · 1）</h3>
+        <div class="related-list"><a class="related-item" href="/ai/weekly/research-2026-11-17_23-V1.0/">
+          <small>每周研究 · 2026-11-23</small>
+          <strong>2026-11-17 至 2026-11-23｜周报｜第二个 Agent 场景还要重做哪些交付工作？ ↗</strong>
+        </a></div>
+      </section>
+    <section class="related-box">
+        <h3>相关阅读与延伸讨论</h3>
+        <div class="related-list"><a class="related-item" href="/ai/daily/2026-11-17/">
+          <small>相关讨论 · 权限与授权 / 安全隔离 · 2026-11-17</small>
+          <strong>2026-11-17｜日报｜企业迁移 Copilot Harness 时要保留哪些治理能力？ ↗</strong>
+        </a><a class="related-item" href="/ai/daily/2026-11-15/">
+          <small>相关讨论 · 权限与授权 / 安全隔离 · 2026-11-15</small>
+          <strong>2026-11-15｜日报｜编码工具升级后怎样识别安全回归？ ↗</strong>
+        </a><a class="related-item" href="/ai/daily/2026-11-18/">
+          <small>相关讨论 · 权限与授权 / 安全隔离 · 2026-11-18</small>
+          <strong>2026-11-18｜日报｜怎样用 Copilot Evals 比较执行过程？ ↗</strong>
+        </a></div>
+      </section>
+    <div class="issue-end">
+      <a href="/ai/">浏览全部情报 ↗</a>
+      <a href="/knowledge-map/">在知识星图中探索 ↗</a>
+      <a href="/#articles">阅读观点文章 ↗</a>
+    </div>
+  </article>
+</div></main>
+  <footer class="family-footer">
+  <div class="footer-copy">
+    <span>© 2026 朕有话说 · 观前沿，积所学，言所思。</span>
+    <div class="footer-links">
+      <a href="/ai/">AI 情报归档 ↗</a>
+      <a href="/topics/">主题与概念 ↗</a>
+      <a href="/knowledge-map/">知识星图 2.0 ↗</a>
+      <a href="/rss.xml">RSS 订阅 ↗</a>
+    </div>
+  </div>
+  <div class="living-art-box footer-scene-box">
+    <picture class="living-art-fallback">
+      <source srcset="/mother-cats-footer.webp?v=991c6886" type="image/webp">
+      <img class="footer-family-scene" src="/mother-cats-footer.png?v=991c6886" alt="妈妈坐在长凳上，轻抚狸花妈妈，三花小猫依偎在身旁" width="320" height="214" loading="lazy" decoding="async">
+    </picture>
+    <canvas class="living-art-canvas footer-family-canvas" data-living-art="footer" data-lazy="true" data-src="/mother-cats-footer.webp?v=991c6886" aria-hidden="true"></canvas>
+  </div>
+</footer>
+  <div id="hover-preview" role="tooltip" aria-hidden="true"></div>
+  <dialog id="search-dialog" aria-label="全站命令与全文搜索">
+    <div class="search-head">
+      <span id="search-meta" class="search-meta">全文搜索文章、主题或期刊 · 输入 &gt; 执行快捷命令</span>
+      <button id="close-search" type="button" aria-label="关闭搜索">关闭 ×</button>
+    </div>
+    <input id="search-input" type="search" aria-label="搜索关键词或命令" placeholder="输入关键词全文检索，或输入 > 查看快捷命令…">
+    <div class="search-shortcuts" aria-label="快捷入口">
+      <button type="button" data-search-preset=">">&gt; 快捷命令</button>
+      <button type="button" data-search-preset="数据语义">#数据语义</button>
+      <button type="button" data-search-preset="权限与授权">#权限与授权</button>
+      <button type="button" data-search-preset="交付复用">#交付复用</button>
+      <button type="button" data-search-preset="Claude Code">Claude Code</button>
+    </div>
+    <div id="search-results"></div>
+  </dialog>
+  <dialog id="quote-poster-dialog" class="poster-dialog" aria-label="导出玄黑哑金金句海报">
+    <div class="poster-head">
+      <div>
+        <span class="eyebrow">ZHEN QUOTE POSTER</span>
+        <strong class="poster-head-title">玄黑哑金金句海报</strong>
+      </div>
+      <button id="close-poster" type="button" aria-label="关闭海报弹窗">关闭 ×</button>
+    </div>
+    <div class="poster-body">
+      <div class="poster-preview-wrap">
+        <canvas id="quote-poster-canvas" width="1080" height="1440"></canvas>
+      </div>
+      <div class="poster-controls">
+        <label class="poster-field">
+          <span>金句正文（支持先划选文中段落再点击生成，或直接编辑）</span>
+          <textarea id="poster-quote-input" rows="4" maxlength="220"></textarea>
+        </label>
+        <div class="poster-theme-row" role="group" aria-label="海报版式切换">
+          <button type="button" class="tool-btn is-active" data-poster-theme="dark">玄黑哑金</button>
+          <button type="button" class="tool-btn" data-poster-theme="light">宣纸古籍</button>
+        </div>
+        <div class="poster-actions">
+          <button type="button" class="primary" id="poster-download">下载高清 PNG <span>↓</span></button>
+          <button type="button" class="tool-btn" id="poster-copy">复制图片</button>
+        </div>
+        <div class="poster-status" id="poster-status" aria-live="polite">1080 × 1440 高清竖版海报 · 纯本地零延迟生成</div>
+      </div>
+    </div>
+  </dialog>
+  <script src="/site.js?v=589c6a95" defer></script>
+  <script src="/living-art.js?v=b70c1dac" defer></script>
+</body>
+</html>

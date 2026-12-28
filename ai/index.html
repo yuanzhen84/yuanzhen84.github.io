@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AI 情报归档 · 朕有话说</title>
+  <meta name="description" content="收录 55 期每日简报、8 期每周研究与 3 期月度学报，支持按类型、月份、工程概念与关键词筛选。">
+  <link rel="canonical" href="https://yuanzhen84.github.io/ai/">
+  <meta property="og:site_name" content="朕有话说">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AI 情报归档 · 朕有话说">
+  <meta property="og:description" content="收录 55 期每日简报、8 期每周研究与 3 期月度学报，支持按类型、月份、工程概念与关键词筛选。">
+  <meta property="og:url" content="https://yuanzhen84.github.io/ai/">
+  <meta property="og:image" content="https://yuanzhen84.github.io/og-cover.jpg?v=9ee4f73c">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI 情报归档 · 朕有话说">
+  <meta name="twitter:description" content="收录 55 期每日简报、8 期每周研究与 3 期月度学报，支持按类型、月份、工程概念与关键词筛选。">
+  <meta name="twitter:image" content="https://yuanzhen84.github.io/og-cover.jpg?v=9ee4f73c">
+  <link rel="alternate" type="application/rss+xml" title="朕有话说 · RSS" href="/rss.xml">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png">
+  <link rel="stylesheet" href="/style.css?v=aef62193">
+  <link rel="preload" as="image" href="/family-flight.webp?v=8fa0a8db" type="image/webp" fetchpriority="high">
+</head>
+<body class="story-version version-flight">
+  <script>try{if(localStorage.getItem('zhen-reading')==='light')document.body.classList.add('light');var fs=localStorage.getItem('zhen-font-size');if(fs)document.body.dataset.fontSize=fs;}catch{}</script>
+  <div class="progress"></div>
+  <header>
+  <a class="brand" href="/">
+    <span class="brand-seal-wrap">
+      <picture>
+        <source srcset="/brand-emblem.webp?v=58c306db" type="image/webp">
+        <img class="seal-art" src="/brand-emblem.png?v=58c306db" alt="盘龙环绕朕字徽章" width="52" height="52" decoding="async">
+      </picture>
+    </span>
+    <span>朕有话说<small>ZHEN · AI OBSERVATORY</small></span>
+  </a>
+  <nav aria-label="主导航"><a href="/" class="">观测站</a><a href="/knowledge-map/" class="">知识星图</a><a href="/ai/" class="active">情报</a><a href="/#articles" class="">观点</a></nav>
+  <button class="header-companions" type="button" data-issue-count="66" aria-label="狸花妈妈与三花小猫，点击查看观测站签语" title="狸花妈妈与三花小猫">
+    <span class="living-art-box header-cats-box">
+      <picture class="living-art-fallback">
+        <source srcset="/cats-family.webp?v=94b9d587" type="image/webp">
+        <img src="/cats-family.png?v=94b9d587" alt="依偎在一起的狸花妈妈和三花小猫" width="88" height="58" decoding="async">
+      </picture>
+      <canvas class="living-art-canvas" data-living-art="cats" data-src="/cats-family.webp?v=94b9d587" aria-hidden="true"></canvas>
+    </span>
+    <span class="cat-whisper" aria-live="polite">已持续收录 66 期 AI 情报 · 喵</span>
+  </button>
+  <div class="header-tools">
+    <button class="theme-toggle header-theme" type="button" aria-label="切换为浅色阅读" title="切换为浅色阅读">☼</button>
+    <button class="search" type="button" aria-label="搜索内容">⌕ 搜索 <kbd>⌘ K</kbd></button>
+  </div>
+</header>
+  <main><section class="topic-head">
+  <div>
+    <div class="eyebrow">THE SIGNAL ARCHIVE</div>
+    <h1>读懂变化，<br>积累值得研究的线索。</h1>
+    <p class="desc">每日 AI 前沿情报、每周专题研究与月度 AI 学报，按期归档，支持多维筛选。</p>
+  </div>
+</section>
+<section class="section">
+  <div class="archive-controls">
+    <div class="tabs" aria-label="期刊类型">
+      <button type="button" data-kind-filter="all" class="active" aria-pressed="true">全部 (66)</button>
+      <button type="button" data-kind-filter="daily" aria-pressed="false">每日简报 (55)</button>
+      <button type="button" data-kind-filter="weekly" aria-pressed="false">每周研究 (8)</button>
+      <button type="button" data-kind-filter="monthly" aria-pressed="false">月度学报 (3)</button>
+    </div>
+    <div class="archive-filters">
+      <label class="sr-only" for="archive-month">按月份筛选</label>
+      <select id="archive-month" aria-label="按月份筛选">
+        <option value="all">全部月份</option>
+        <option value="2026-12">2026-12</option><option value="2026-11">2026-11</option>
+      </select>
+      <label class="sr-only" for="archive-search">筛选归档关键词</label>
+      <input id="archive-search" type="search" placeholder="筛选标题、摘要或概念…" aria-label="筛选归档关键词">
+    </div>
+  </div>
+  <div class="archive-concept-bar" role="group" aria-label="按工程概念筛选"><button type="button" class="concept-chip active" data-concept-filter="all" aria-pressed="true">全部概念</button><button type="button" class="concept-chip" data-concept-filter="交付复用" aria-pressed="false">#交付复用 (61)</button><button type="button" class="concept-chip" data-concept-filter="权限与授权" aria-pressed="false">#权限与授权 (53)</button><button type="button" class="concept-chip" data-concept-filter="回归与评测" aria-pressed="false">#回归与评测 (42)</button><button type="button" class="concept-chip" data-concept-filter="上下文治理" aria-pressed="false">#上下文治理 (41)</button><button type="button" class="concept-chip" data-concept-filter="工具协议" aria-pressed="false">#工具协议 (37)</button><button type="button" class="concept-chip" data-concept-filter="数据语义" aria-pressed="false">#数据语义 (33)</button><button type="button" class="concept-chip" data-concept-filter="安全隔离" aria-pressed="false">#安全隔离 (25)</button></div>
+  <div class="archive-status">
+    <span id="archive-status-text" aria-live="polite">共 66 期归档</span>
+    <a class="text-link" href="/rss.xml">RSS 订阅 ↗</a>
+  </div>
+  <div class="archive-grid"><a class="card spotlight-card " data-kind="daily" data-month="2026-12" data-concepts="权限与授权|上下文治理|交付复用" data-search="2026-12-28｜日报｜收件箱只查两次数据库，为什么还要看最后一条消息？ 打开助手的收件箱，用户要先判断哪件事还需要自己接手。把几十个会话的摘要合并读取，能减少往返数据库的次数。要知道这个改动是否真的有用，还得看列表有没有漏掉刚发生的变化，以及单个超长会话是否拖慢整页。 2026-12-28 每日简报 权限与授权 上下文治理 交付复用" href="/ai/daily/2026-12-28/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-12-28</span></div>
+    <h3>2026-12-28｜日报｜收件箱只查两次数据库，为什么还要看最后一条消息？</h3>
+    <p>打开助手的收件箱，用户要先判断哪件事还需要自己接手。把几十个会话的摘要合并读取，能减少往返数据库的次数。要知道这个改动是否真的有用，还得看列表有没有漏掉刚发生的变化，以及单个超长会话是否拖慢整页。</p>
+    
+    <div class="card-bottom"><span>2026-12-28 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-12" data-concepts="上下文治理|工具协议|交付复用" data-search="2026-12-27｜日报｜屏幕上只多了一个换行，交给下游的文件还一样吗？ 同一条查询有两位读者。坐在终端前的人希望下一行提示符清清楚楚，接收输出的程序却可能要求结果逐字节保持原样。把两者的要求分开，可以避免一次排版调整悄悄改变交接文件。 2026-12-27 每日简报 上下文治理 工具协议 交付复用" href="/ai/daily/2026-12-27/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-12-27</span></div>
+    <h3>2026-12-27｜日报｜屏幕上只多了一个换行，交给下游的文件还一样吗？</h3>
+    <p>同一条查询有两位读者。坐在终端前的人希望下一行提示符清清楚楚，接收输出的程序却可能要求结果逐字节保持原样。把两者的要求分开，可以避免一次排版调整悄悄改变交接文件。</p>
+    
+    <div class="card-bottom"><span>2026-12-27 · #上下文治理</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="weekly" data-month="2026-12" data-concepts="权限与授权|上下文治理|交付复用|数据语义" data-search="2026-12-21 至 2026-12-27｜周报｜撤掉一条错误关系，怎样保住另一份有效授权？ - 技术突破：把“修改关系”做成一次可以预演的业务操作。请使用者指出一个应该改变的对象，再指出一个必须保持原样的邻近对象。系统据此展示修改前后的具体差异，最后从实际消费方回读。 2026-12-21_2026-12-27 每周研究 权限与授权 上下文治理 交付复用 数据语义" href="/ai/weekly/2026-12-21_2026-12-27/">
+    <div class="card-pills"><span class="pill">每周研究 / 2026-12-21_2026-12-27</span></div>
+    <h3>2026-12-21 至 2026-12-27｜周报｜撤掉一条错误关系，怎样保住另一份有效授权？</h3>
+    <p>- 技术突破：把“修改关系”做成一次可以预演的业务操作。请使用者指出一个应该改变的对象，再指出一个必须保持原样的邻近对象。系统据此展示修改前后的具体差异，最后从实际消费方回读。</p>
+    
+    <div class="card-bottom"><span>2026-12-27 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-12" data-concepts="安全隔离|交付复用" data-search="2026-12-26｜日报｜同一次网关升级，为什么一部手机登不进，另一部稍后才掉线？ 登录成功只能证明第一段流程走通了。手机要在用户不重新输入凭据的情况下继续工作，还要能读懂下一次续期的返回结果。网关多加一个字段，可能使两类手机在完全不同的时刻暴露同一类兼容问题。 2026-12-26 每日简报 安全隔离 交付复用" href="/ai/daily/2026-12-26/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-12-26</span></div>
+    <h3>2026-12-26｜日报｜同一次网关升级，为什么一部手机登不进，另一部稍后才掉线？</h3>
+    <p>登录成功只能证明第一段流程走通了。手机要在用户不重新输入凭据的情况下继续工作，还要能读懂下一次续期的返回结果。网关多加一个字段，可能使两类手机在完全不同的时刻暴露同一类兼容问题。</p>
+    
+    <div class="card-bottom"><span>2026-12-26 · #安全隔离</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-12" data-concepts="回归与评测|上下文治理|交付复用" data-search="2026-12-25｜日报｜助手说要清理临时文件，它看得见将被删掉的内容吗？ 把“清理本次试算产生的文件”交给助手，最容易产生分歧的词是“本次”。人想到的是一次作业，工具看见的可能是一个目录。要判断助手能否自动执行，先看它能否把即将受影响的文件逐一对应到这次作业。 2026-12-25 每日简报 回归与评测 上下文治理 交付复用" href="/ai/daily/2026-12-25/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-12-25</span></div>
+    <h3>2026-12-25｜日报｜助手说要清理临时文件，它看得见将被删掉的内容吗？</h3>
+    <p>把“清理本次试算产生的文件”交给助手，最容易产生分歧的词是“本次”。人想到的是一次作业，工具看见的可能是一个目录。要判断助手能否自动执行，先看它能否把即将受影响的文件逐一对应到这次作业。</p>
+    
+    <div class="card-bottom"><span>2026-12-25 · #回归与评测</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-12" data-concepts="权限与授权|上下文治理|数据语义" data-search="2026-12-24｜日报｜只想撤掉一张表的标签，为什么可能删掉整个术语？ 给一张订单表撤掉“净收入”标签，和让全公司停用“净收入”这个术语，是两件影响范围完全不同的事。两个数据目录打通后，界面上看似温和的“归档”可能在另一端触发不可撤销的删除。让助手替人维护目录之前，先让它说清楚要改变哪个对象、哪些地方仍然引用它，以及改完到哪里核对。 2026-12-24 每日简报 权限与授权 上下文治理 数据语义" href="/ai/daily/2026-12-24/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-12-24</span></div>
+    <h3>2026-12-24｜日报｜只想撤掉一张表的标签，为什么可能删掉整个术语？</h3>
+    <p>给一张订单表撤掉“净收入”标签，和让全公司停用“净收入”这个术语，是两件影响范围完全不同的事。两个数据目录打通后，界面上看似温和的“归档”可能在另一端触发不可撤销的删除。让助手替人维护目录之前，先让它说清楚要改变哪个对象、哪些地方仍然引用它，以及改完到哪里核对。</p>
+    
+    <div class="card-bottom"><span>2026-12-24 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-12" data-concepts="权限与授权|上下文治理" data-search="2026-12-23｜日报｜助手升级后，昨天的对话为什么变成了空白？ 昨天的对话还在存储里，今天的助手却可能读到一张白纸。LangGraph 修复的一处兼容问题说明，升级时要分别核对两件事，旧消息能否按原来的方式还原，以及还原之后下一条消息该往哪里写。 2026-12-23 每日简报 权限与授权 上下文治理" href="/ai/daily/2026-12-23/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-12-23</span></div>
+    <h3>2026-12-23｜日报｜助手升级后，昨天的对话为什么变成了空白？</h3>
+    <p>昨天的对话还在存储里，今天的助手却可能读到一张白纸。LangGraph 修复的一处兼容问题说明，升级时要分别核对两件事，旧消息能否按原来的方式还原，以及还原之后下一条消息该往哪里写。</p>
+    
+    <div class="card-bottom"><span>2026-12-23 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-12" data-concepts="权限与授权|回归与评测|工具协议|数据语义" data-search="2026-12-22｜日报｜贷款合同改了，哪一季的杠杆率要重算？ 贷款人问“离违约线还有多远”，最容易漏掉的一步，是确认每个季度究竟受哪一版合同约束。把修订条款放进检索结果，只解决了材料能否找到的问题。分析师还得能沿着一个数字，查回当季适用的定义、财报取值和计算过程。 2026-12-22 每日简报 权限与授权 回归与评测 工具协议 数据语义" href="/ai/daily/2026-12-22/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-12-22</span></div>
+    <h3>2026-12-22｜日报｜贷款合同改了，哪一季的杠杆率要重算？</h3>
+    <p>贷款人问“离违约线还有多远”，最容易漏掉的一步，是确认每个季度究竟受哪一版合同约束。把修订条款放进检索结果，只解决了材料能否找到的问题。分析师还得能沿着一个数字，查回当季适用的定义、财报取值和计算过程。</p>
+    
+    <div class="card-bottom"><span>2026-12-22 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-12" data-concepts="权限与授权|回归与评测|上下文治理|交付复用" data-search="2026-12-21｜日报｜客户改了一句话，原来的隐私检查还算数吗？ 客服把一段已经检查过的对话交给模型，随后客户编辑了原消息，补上了联系方式。此时会话编号、消息条数甚至消息编号都可能保持原样。决定能否继续处理的关键，变成了上一次检查究竟覆盖了哪一版内容。 2026-12-21 每日简报 权限与授权 回归与评测 上下文治理 交付复用" href="/ai/daily/2026-12-21/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-12-21</span></div>
+    <h3>2026-12-21｜日报｜客户改了一句话，原来的隐私检查还算数吗？</h3>
+    <p>客服把一段已经检查过的对话交给模型，随后客户编辑了原消息，补上了联系方式。此时会话编号、消息条数甚至消息编号都可能保持原样。决定能否继续处理的关键，变成了上一次检查究竟覆盖了哪一版内容。</p>
+    
+    <div class="card-bottom"><span>2026-12-21 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-12" data-concepts="上下文治理|交付复用|数据语义" data-search="2026-12-20｜日报｜模型提前拟好下一段，什么时候必须作废？ 提前生成下一段文字可以减少等待，也会产生最终用不上的计算。判断这项优化是否适合本地推理，要看用户等待期间有多少工作可以提前做，以及一旦猜错，能否把没有采用的结果彻底丢弃。 2026-12-20 每日简报 上下文治理 交付复用 数据语义" href="/ai/daily/2026-12-20/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-12-20</span></div>
+    <h3>2026-12-20｜日报｜模型提前拟好下一段，什么时候必须作废？</h3>
+    <p>提前生成下一段文字可以减少等待，也会产生最终用不上的计算。判断这项优化是否适合本地推理，要看用户等待期间有多少工作可以提前做，以及一旦猜错，能否把没有采用的结果彻底丢弃。</p>
+    
+    <div class="card-bottom"><span>2026-12-20 · #上下文治理</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="weekly" data-month="2026-12" data-concepts="权限与授权|回归与评测|工具协议|交付复用|数据语义" data-search="2026-12-14 至 2026-12-20｜周报｜两张报表都是八成，为什么回访名单对不上？ - 技术突破：优先让助手从旧查询、报表和说明书中找出会改变客户去留的条件，并生成能区分这些条件的样本。先解决名单的可解释性，再扩大自动生成查询的范围。 2026-12-14_2026-12-20 每周研究 权限与授权 回归与评测 工具协议 交付复用 数据语义" href="/ai/weekly/2026-12-14_2026-12-20/">
+    <div class="card-pills"><span class="pill">每周研究 / 2026-12-14_2026-12-20</span></div>
+    <h3>2026-12-14 至 2026-12-20｜周报｜两张报表都是八成，为什么回访名单对不上？</h3>
+    <p>- 技术突破：优先让助手从旧查询、报表和说明书中找出会改变客户去留的条件，并生成能区分这些条件的样本。先解决名单的可解释性，再扩大自动生成查询的范围。</p>
+    
+    <div class="card-bottom"><span>2026-12-20 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-12" data-concepts="回归与评测|交付复用" data-search="2026-12-19｜日报｜图算法移出数据库，为什么业务查询仍可能变慢？ 图算法搬到独立机器上，在线数据库可以省下保存计算用图和运行算法的内存。业务查询能快多少，还得看取数和写回是否挤在同一个高峰。对限时交付的任务，原本显眼的内存不足还可能变成较难察觉的排队超时。 2026-12-19 每日简报 回归与评测 交付复用" href="/ai/daily/2026-12-19/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-12-19</span></div>
+    <h3>2026-12-19｜日报｜图算法移出数据库，为什么业务查询仍可能变慢？</h3>
+    <p>图算法搬到独立机器上，在线数据库可以省下保存计算用图和运行算法的内存。业务查询能快多少，还得看取数和写回是否挤在同一个高峰。对限时交付的任务，原本显眼的内存不足还可能变成较难察觉的排队超时。</p>
+    
+    <div class="card-bottom"><span>2026-12-19 · #回归与评测</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-12" data-concepts="回归与评测|交付复用" data-search="2026-12-18｜日报｜客服录音转写，为什么限定输出文字反而错得更多？ 一段阿拉伯语录音，模型却用泰米尔文字回答。把可输出的字母限定为阿拉伯字母，看似能直接消除这类错误，实验中却有上千段录音只剩下不含字母的输出。对依靠转写结果生成工单的团队而言，最值得追问的是，换一套指令或规则以后，原先一眼就能发现的错误去了哪里？ 2026-12-18 每日简报 回归与评测 交付复用" href="/ai/daily/2026-12-18/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-12-18</span></div>
+    <h3>2026-12-18｜日报｜客服录音转写，为什么限定输出文字反而错得更多？</h3>
+    <p>一段阿拉伯语录音，模型却用泰米尔文字回答。把可输出的字母限定为阿拉伯字母，看似能直接消除这类错误，实验中却有上千段录音只剩下不含字母的输出。对依靠转写结果生成工单的团队而言，最值得追问的是，换一套指令或规则以后，原先一眼就能发现的错误去了哪里？</p>
+    
+    <div class="card-bottom"><span>2026-12-18 · #回归与评测</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-12" data-concepts="权限与授权|安全隔离|回归与评测|上下文治理|交付复用|数据语义" data-search="2026-12-17｜日报｜无人机传回读数以后，谁能把它变成一张有效工单？ 一张异常热区图能帮助人决定去哪里看，却不足以决定由谁维修。要让模型把现场信号交给运营部门，至少要把观测位置、设备身份、时间和责任范围对齐。检验一套方案能否复制到下一个园区，可以先看哪些关系必须重新确认。 2026-12-17 每日简报 权限与授权 安全隔离 回归与评测 上下文治理 交付复用 数据语义" href="/ai/daily/2026-12-17/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-12-17</span></div>
+    <h3>2026-12-17｜日报｜无人机传回读数以后，谁能把它变成一张有效工单？</h3>
+    <p>一张异常热区图能帮助人决定去哪里看，却不足以决定由谁维修。要让模型把现场信号交给运营部门，至少要把观测位置、设备身份、时间和责任范围对齐。检验一套方案能否复制到下一个园区，可以先看哪些关系必须重新确认。</p>
+    
+    <div class="card-bottom"><span>2026-12-17 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-12" data-concepts="权限与授权|回归与评测|上下文治理|工具协议|交付复用|数据语义" data-search="2026-12-16｜日报｜助手学到的业务经验，何时值得升为企业定义？ 同一个问题交给两个助手，可能分别得到两条经过各自团队反复修正的好答案。把它们收进公共目录之后，冲突才刚刚显现。共享本体的价值取决于能否解释每条经验的适用范围，并且允许低频但有依据的例外继续存在。 2026-12-16 每日简报 权限与授权 回归与评测 上下文治理 工具协议 交付复用 数据语义" href="/ai/daily/2026-12-16/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-12-16</span></div>
+    <h3>2026-12-16｜日报｜助手学到的业务经验，何时值得升为企业定义？</h3>
+    <p>同一个问题交给两个助手，可能分别得到两条经过各自团队反复修正的好答案。把它们收进公共目录之后，冲突才刚刚显现。共享本体的价值取决于能否解释每条经验的适用范围，并且允许低频但有依据的例外继续存在。</p>
+    
+    <div class="card-bottom"><span>2026-12-16 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-12" data-concepts="权限与授权|交付复用" data-search="2026-12-15｜日报｜没有底表也能创建业务对象，谁来保管第一条事实？ 客户刚提出一笔账单异议时，往往还没有正式工单。过去为让这条信息进入分析系统，团队可能先建一张空表，再写入首条记录。允许业务动作直接产生对象，可以缩短这条路，也把重复创建、正式编号和撤销责任提前到了产品设计阶段。 2026-12-15 每日简报 权限与授权 交付复用" href="/ai/daily/2026-12-15/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-12-15</span></div>
+    <h3>2026-12-15｜日报｜没有底表也能创建业务对象，谁来保管第一条事实？</h3>
+    <p>客户刚提出一笔账单异议时，往往还没有正式工单。过去为让这条信息进入分析系统，团队可能先建一张空表，再写入首条记录。允许业务动作直接产生对象，可以缩短这条路，也把重复创建、正式编号和撤销责任提前到了产品设计阶段。</p>
+    
+    <div class="card-bottom"><span>2026-12-15 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-12" data-concepts="权限与授权|上下文治理|交付复用" data-search="2026-12-14｜日报｜两位助手同时改一份知识，谁该保留最后一句话？ 两个助手都从同一份客户说明出发，一个更正联系方式，另一个补上解约条件。若后提交的人用整篇新文本覆盖旧文件，两次修改都能得到成功提示，最后却只剩一次。协作编辑最先需要的能力，是在提交时认出助手依赖的原件已经变了。 2026-12-14 每日简报 权限与授权 上下文治理 交付复用" href="/ai/daily/2026-12-14/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-12-14</span></div>
+    <h3>2026-12-14｜日报｜两位助手同时改一份知识，谁该保留最后一句话？</h3>
+    <p>两个助手都从同一份客户说明出发，一个更正联系方式，另一个补上解约条件。若后提交的人用整篇新文本覆盖旧文件，两次修改都能得到成功提示，最后却只剩一次。协作编辑最先需要的能力，是在提交时认出助手依赖的原件已经变了。</p>
+    
+    <div class="card-bottom"><span>2026-12-14 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-12" data-concepts="权限与授权|安全隔离|交付复用|数据语义" data-search="2026-12-13｜日报｜湖仓直接服务客户后，哪些副本仍值得保留？ 同一张客流表被分析师和客户应用共同使用，最有价值的变化是少维护几条同步链。高峰时能否稳定返回、历史数字能否复原，仍需要分别证明。把所有副本同时撤掉，会让原来由不同系统吸收的风险集中到一处。 2026-12-13 每日简报 权限与授权 安全隔离 交付复用 数据语义" href="/ai/daily/2026-12-13/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-12-13</span></div>
+    <h3>2026-12-13｜日报｜湖仓直接服务客户后，哪些副本仍值得保留？</h3>
+    <p>同一张客流表被分析师和客户应用共同使用，最有价值的变化是少维护几条同步链。高峰时能否稳定返回、历史数字能否复原，仍需要分别证明。把所有副本同时撤掉，会让原来由不同系统吸收的风险集中到一处。</p>
+    
+    <div class="card-bottom"><span>2026-12-13 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="weekly" data-month="2026-12" data-concepts="权限与授权|安全隔离|回归与评测|上下文治理|工具协议|交付复用|数据语义" data-search="2026-12-07 至 2026-12-13｜周报｜给助手一张企业关系图之后，谁来改正它的理解？ 把一个业务词拆成可选择的定义、可核对的证据和可撤回的变更。关系图最该展示的是几条路径会把同一客户送往哪些不同的处理结果。 2026-12-07_2026-12-13 每周研究 权限与授权 安全隔离 回归与评测 上下文治理 工具协议 交付复用 数据语义" href="/ai/weekly/2026-12-07_2026-12-13/">
+    <div class="card-pills"><span class="pill">每周研究 / 2026-12-07_2026-12-13</span></div>
+    <h3>2026-12-07 至 2026-12-13｜周报｜给助手一张企业关系图之后，谁来改正它的理解？</h3>
+    <p>把一个业务词拆成可选择的定义、可核对的证据和可撤回的变更。关系图最该展示的是几条路径会把同一客户送往哪些不同的处理结果。</p>
+    
+    <div class="card-bottom"><span>2026-12-13 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-12" data-concepts="权限与授权|交付复用" data-search="2026-12-12｜日报｜只重跑失败步骤，怎样知道已完成的结果还能用？ 一个五步任务跑完四步，因为最后一步失败而全部重做，显然浪费。可若第三步生成了昨天的受众名单，今天继续发送就可能越过客户的新选择。恢复时真正值得保留的是仍然成立的工作，完成标记只给出了查找它们的起点。 2026-12-12 每日简报 权限与授权 交付复用" href="/ai/daily/2026-12-12/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-12-12</span></div>
+    <h3>2026-12-12｜日报｜只重跑失败步骤，怎样知道已完成的结果还能用？</h3>
+    <p>一个五步任务跑完四步，因为最后一步失败而全部重做，显然浪费。可若第三步生成了昨天的受众名单，今天继续发送就可能越过客户的新选择。恢复时真正值得保留的是仍然成立的工作，完成标记只给出了查找它们的起点。</p>
+    
+    <div class="card-bottom"><span>2026-12-12 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-12" data-concepts="回归与评测|交付复用" data-search="2026-12-11｜日报｜能查回昨天的表，为什么还算不回昨天的账？ 一张收入表回到周一，客户归属表却还停在周五，得到的数字可能在两个时点都没有出现过。历史查询把恢复数据的成本降下来，能否复现业务结果，取决于是否把参与计算的所有输入、规则和截止条件一并留下。 2026-12-11 每日简报 回归与评测 交付复用" href="/ai/daily/2026-12-11/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-12-11</span></div>
+    <h3>2026-12-11｜日报｜能查回昨天的表，为什么还算不回昨天的账？</h3>
+    <p>一张收入表回到周一，客户归属表却还停在周五，得到的数字可能在两个时点都没有出现过。历史查询把恢复数据的成本降下来，能否复现业务结果，取决于是否把参与计算的所有输入、规则和截止条件一并留下。</p>
+    
+    <div class="card-bottom"><span>2026-12-11 · #回归与评测</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-12" data-concepts="权限与授权|上下文治理|交付复用|数据语义" data-search="2026-12-10｜日报｜一张图能解释谁看得见数据，也能证明谁执行过吗？ 当经理能看到客户总数却打不开名单，最需要的答案是限制发生在哪里。权限图可以帮助定位原因，解释一次具体操作还要查当时采用了哪个身份、哪一版策略和哪个入口。把两者混在一起，会让今天的授权状态替过去的操作作证。 2026-12-10 每日简报 权限与授权 上下文治理 交付复用 数据语义" href="/ai/daily/2026-12-10/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-12-10</span></div>
+    <h3>2026-12-10｜日报｜一张图能解释谁看得见数据，也能证明谁执行过吗？</h3>
+    <p>当经理能看到客户总数却打不开名单，最需要的答案是限制发生在哪里。权限图可以帮助定位原因，解释一次具体操作还要查当时采用了哪个身份、哪一版策略和哪个入口。把两者混在一起，会让今天的授权状态替过去的操作作证。</p>
+    
+    <div class="card-bottom"><span>2026-12-10 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-12" data-concepts="权限与授权|回归与评测|上下文治理|工具协议|交付复用|数据语义" data-search="2026-12-09｜日报｜销售、财务和客服说的活跃客户，是同一批人吗？ 同一个客户昨天还在联系客服，本月没有付费，最近却有销售跟进。三个部门都可以正确地给他贴上不同标签。企业关系图的价值，在于帮人找出哪一种关系支持本次提问，也能指出哪两种解释会带来不同动作。 2026-12-09 每日简报 权限与授权 回归与评测 上下文治理 工具协议 交付复用 数据语义" href="/ai/daily/2026-12-09/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-12-09</span></div>
+    <h3>2026-12-09｜日报｜销售、财务和客服说的活跃客户，是同一批人吗？</h3>
+    <p>同一个客户昨天还在联系客服，本月没有付费，最近却有销售跟进。三个部门都可以正确地给他贴上不同标签。企业关系图的价值，在于帮人找出哪一种关系支持本次提问，也能指出哪两种解释会带来不同动作。</p>
+    
+    <div class="card-bottom"><span>2026-12-09 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-12" data-concepts="回归与评测|上下文治理|交付复用|数据语义" data-search="2026-12-08｜日报｜每个答案都附SQL，为什么业务专家还得复核？ 把五天的排队压缩成一次自助查询，价值取决于问题怎样结束。用户只拿到一个数字，后面仍要请专家还原人群和时间范围，等待只是换了地方。一份可以让用户自己找出误解的答案，至少应解释纳入了谁、排除了谁，以及问题改一个词会变多少。 2026-12-08 每日简报 回归与评测 上下文治理 交付复用 数据语义" href="/ai/daily/2026-12-08/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-12-08</span></div>
+    <h3>2026-12-08｜日报｜每个答案都附SQL，为什么业务专家还得复核？</h3>
+    <p>把五天的排队压缩成一次自助查询，价值取决于问题怎样结束。用户只拿到一个数字，后面仍要请专家还原人群和时间范围，等待只是换了地方。一份可以让用户自己找出误解的答案，至少应解释纳入了谁、排除了谁，以及问题改一个词会变多少。</p>
+    
+    <div class="card-bottom"><span>2026-12-08 · #回归与评测</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-12" data-concepts="上下文治理|工具协议|交付复用|数据语义" data-search="2026-12-07｜日报｜模型服务中断时，什么时候可以换一家继续？ 切换模型最容易证明的是恢复了响应，最难证明的是没有重复做事。对一个能查询、发通知和改订单的助手，故障发生在首次输出之前、输出一半之后，还是外部工具返回途中，会导向三种不同的处理办法。 2026-12-07 每日简报 上下文治理 工具协议 交付复用 数据语义" href="/ai/daily/2026-12-07/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-12-07</span></div>
+    <h3>2026-12-07｜日报｜模型服务中断时，什么时候可以换一家继续？</h3>
+    <p>切换模型最容易证明的是恢复了响应，最难证明的是没有重复做事。对一个能查询、发通知和改订单的助手，故障发生在首次输出之前、输出一半之后，还是外部工具返回途中，会导向三种不同的处理办法。</p>
+    
+    <div class="card-bottom"><span>2026-12-07 · #上下文治理</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-12" data-concepts="权限与授权|回归与评测|上下文治理|交付复用|数据语义" data-search="2026-12-06｜日报｜没有完整数据字典，历史SQL能教会模型多少？ 月底一张表叫“客户”，另一张也叫“客户”，两张表在过去三年被连过上千次。 2026-12-06 每日简报 权限与授权 回归与评测 上下文治理 交付复用 数据语义" href="/ai/daily/2026-12-06/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-12-06</span></div>
+    <h3>2026-12-06｜日报｜没有完整数据字典，历史SQL能教会模型多少？</h3>
+    <p>月底一张表叫“客户”，另一张也叫“客户”，两张表在过去三年被连过上千次。</p>
+    
+    <div class="card-bottom"><span>2026-12-06 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="weekly" data-month="2026-12" data-concepts="权限与授权|回归与评测|工具协议|交付复用|数据语义" data-search="2026-11-30 至 2026-12-06｜周报｜同一位客户，为什么营销清单和收入报表不能共用一条连接？ 从历史查询里发现关系，再用转户、追溯生效等少数分歧样本确认适用范围。最有用的产物是一条能被业务人员否决的连接建议。 2026-11-30_2026-12-06 每周研究 权限与授权 回归与评测 工具协议 交付复用 数据语义" href="/ai/weekly/2026-11-30_2026-12-06/">
+    <div class="card-pills"><span class="pill">每周研究 / 2026-11-30_2026-12-06</span></div>
+    <h3>2026-11-30 至 2026-12-06｜周报｜同一位客户，为什么营销清单和收入报表不能共用一条连接？</h3>
+    <p>从历史查询里发现关系，再用转户、追溯生效等少数分歧样本确认适用范围。最有用的产物是一条能被业务人员否决的连接建议。</p>
+    
+    <div class="card-bottom"><span>2026-12-06 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-12" data-concepts="安全隔离|工具协议" data-search="2026-12-05｜日报｜共享数据服务遇到突发流量，谁该先排队？ 共享服务最难的时刻，是一个租户突然变重，其他租户的正常请求也跟着失败。给每个租户设同一条每秒请求上限，容易同时放过重活、挡住轻活。更有效的判断信号来自两个地方，处理请求的实例是否已经吃紧，以及谁占用了当前稀缺资源。 2026-12-05 每日简报 安全隔离 工具协议" href="/ai/daily/2026-12-05/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-12-05</span></div>
+    <h3>2026-12-05｜日报｜共享数据服务遇到突发流量，谁该先排队？</h3>
+    <p>共享服务最难的时刻，是一个租户突然变重，其他租户的正常请求也跟着失败。给每个租户设同一条每秒请求上限，容易同时放过重活、挡住轻活。更有效的判断信号来自两个地方，处理请求的实例是否已经吃紧，以及谁占用了当前稀缺资源。</p>
+    
+    <div class="card-bottom"><span>2026-12-05 · #安全隔离</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-12" data-concepts="回归与评测|数据语义" data-search="2026-12-04｜日报｜同样三条账户事件，换个顺序还该触发复核吗？ 两个账户都换过设备、修改过联系信息并办理过业务，关系图上看起来几乎一样。对客户服务团队而言，几分钟内连续变化与半年内逐步完成的操作，处置优先级却可能相差很大。图分析若只保留“发生过”，会丢掉最有解释力的差别。 2026-12-04 每日简报 回归与评测 数据语义" href="/ai/daily/2026-12-04/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-12-04</span></div>
+    <h3>2026-12-04｜日报｜同样三条账户事件，换个顺序还该触发复核吗？</h3>
+    <p>两个账户都换过设备、修改过联系信息并办理过业务，关系图上看起来几乎一样。对客户服务团队而言，几分钟内连续变化与半年内逐步完成的操作，处置优先级却可能相差很大。图分析若只保留“发生过”，会丢掉最有解释力的差别。</p>
+    
+    <div class="card-bottom"><span>2026-12-04 · #回归与评测</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-12" data-concepts="权限与授权|安全隔离|回归与评测|交付复用" data-search="2026-12-03｜日报｜合同进了知识图，为什么还得回到原文找例外？ 业务问的是“今天能不能给这家分公司用集团折扣”，抽取器给出的却是“集团与供应商签了合同”。两句话之间隔着适用主体、例外条款和生效时间。文档转图最值得投入的环节，是让一线能够指出哪一段话支持了本次判断，并有地方纠正它。 2026-12-03 每日简报 权限与授权 安全隔离 回归与评测 交付复用" href="/ai/daily/2026-12-03/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-12-03</span></div>
+    <h3>2026-12-03｜日报｜合同进了知识图，为什么还得回到原文找例外？</h3>
+    <p>业务问的是“今天能不能给这家分公司用集团折扣”，抽取器给出的却是“集团与供应商签了合同”。两句话之间隔着适用主体、例外条款和生效时间。文档转图最值得投入的环节，是让一线能够指出哪一段话支持了本次判断，并有地方纠正它。</p>
+    
+    <div class="card-bottom"><span>2026-12-03 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-12" data-concepts="权限与授权|工具协议|交付复用|数据语义" data-search="2026-12-02｜日报｜企业说要把三成预算投向AI和5G，平台能拿到多少？ 把企业数字化支出的31%当成智能数据平台的市场空间，会把网络、终端、算力和软件服务混在一起。这个数字真正有用的地方，是提醒产品团队去找同时跨越连接与数据使用的工作，问清哪位预算负责人愿意为什么结果付费。 2026-12-02 每日简报 权限与授权 工具协议 交付复用 数据语义" href="/ai/daily/2026-12-02/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-12-02</span></div>
+    <h3>2026-12-02｜日报｜企业说要把三成预算投向AI和5G，平台能拿到多少？</h3>
+    <p>把企业数字化支出的31%当成智能数据平台的市场空间，会把网络、终端、算力和软件服务混在一起。这个数字真正有用的地方，是提醒产品团队去找同时跨越连接与数据使用的工作，问清哪位预算负责人愿意为什么结果付费。</p>
+    
+    <div class="card-bottom"><span>2026-12-02 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-12" data-concepts="权限与授权|上下文治理|工具协议|交付复用|数据语义" data-search="2026-12-01｜日报｜用户已撤回的偏好，为什么会被助手重新写回？ 一名客户昨天下午同意接收短信，晚上又改回只看站内信。今天凌晨，昨日的任务从断点恢复。此时最危险的结果恰恰是每一步都显示成功，客户却又收到了短信。做长期记忆之前，先要明确谁能写、哪次同意仍有效，以及重试能否改变后来作出的选择。 2026-12-01 每日简报 权限与授权 上下文治理 工具协议 交付复用 数据语义" href="/ai/daily/2026-12-01/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-12-01</span></div>
+    <h3>2026-12-01｜日报｜用户已撤回的偏好，为什么会被助手重新写回？</h3>
+    <p>一名客户昨天下午同意接收短信，晚上又改回只看站内信。今天凌晨，昨日的任务从断点恢复。此时最危险的结果恰恰是每一步都显示成功，客户却又收到了短信。做长期记忆之前，先要明确谁能写、哪次同意仍有效，以及重试能否改变后来作出的选择。</p>
+    
+    <div class="card-bottom"><span>2026-12-01 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-11" data-concepts="权限与授权|数据语义" data-search="2026-11-30｜日报｜批量发布如何把人工批准绑定到确定的版本集合？ 自动化发布不能只记录“有人点过批准”，还要记录当时批准的是哪些成品。将批准与确定版本集合绑定，可以减少逐项确认的负担，同时保留人的授权边界。这个判断适用于研发工具链；它不是对所有批量操作都安全的保证。 2026-11-30 每日简报 权限与授权 数据语义" href="/ai/daily/2026-11-30/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-11-30</span></div>
+    <h3>2026-11-30｜日报｜批量发布如何把人工批准绑定到确定的版本集合？</h3>
+    <p>自动化发布不能只记录“有人点过批准”，还要记录当时批准的是哪些成品。将批准与确定版本集合绑定，可以减少逐项确认的负担，同时保留人的授权边界。这个判断适用于研发工具链；它不是对所有批量操作都安全的保证。</p>
+    
+    <div class="card-bottom"><span>2026-11-30 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="monthly" data-month="2026-11" data-concepts="权限与授权|安全隔离|回归与评测|上下文治理|工具协议|交付复用|数据语义" data-search="2026-11｜月报｜从技能复用到可接手能力，11月证据改变了什么？ 10月月报将模型选择、技能复用和执行授权放回真实工作流；11月截至23日的阶段稿进一步追问客户能独立接手什么。完整月的公开证据使问题更具体：复用不仅是分发配置，还要能解释运行方式、授权边界、维护版本与成本归属。 2026-11 月度学报 权限与授权 安全隔离 回归与评测 上下文治理 工具协议 交付复用 数据语义" href="/ai/monthly/2026-11/">
+    <div class="card-pills"><span class="pill">月度 AI 学报 / 2026-11</span></div>
+    <h3>2026-11｜月报｜从技能复用到可接手能力，11月证据改变了什么？</h3>
+    <p>10月月报将模型选择、技能复用和执行授权放回真实工作流；11月截至23日的阶段稿进一步追问客户能独立接手什么。完整月的公开证据使问题更具体：复用不仅是分发配置，还要能解释运行方式、授权边界、维护版本与成本归属。</p>
+    
+    <div class="card-bottom"><span>2026-11-30 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-11" data-concepts="权限与授权|安全隔离|工具协议|交付复用" data-search="2026-11-29｜日报｜MCP连接成功为何不等于业务操作已获授权？ 工具连接、协议鉴权和业务授权应分别说明。一个客户端可以发现工具，不意味着当前用户可以执行其中每项业务动作；一次令牌校验成功，也不能替代业务对象层面的权限判断。 2026-11-29 每日简报 权限与授权 安全隔离 工具协议 交付复用" href="/ai/daily/2026-11-29/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-11-29</span></div>
+    <h3>2026-11-29｜日报｜MCP连接成功为何不等于业务操作已获授权？</h3>
+    <p>工具连接、协议鉴权和业务授权应分别说明。一个客户端可以发现工具，不意味着当前用户可以执行其中每项业务动作；一次令牌校验成功，也不能替代业务对象层面的权限判断。</p>
+    
+    <div class="card-bottom"><span>2026-11-29 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="weekly" data-month="2026-11" data-concepts="权限与授权|安全隔离|回归与评测|上下文治理|工具协议|交付复用|数据语义" data-search="2026-11-23 至 2026-11-29｜周报｜Agent接手任务以后，谁解释边界与承担成本？ 上期周报追问“第二个Agent场景还要重做哪些交付工作”。本周把这个问题推进到两项具体责任：允许系统做到哪里，完成任务的资源消耗由谁承担。我的判断仍是复用价值取决于接收团队能否接手，但“可接手”应包括能解释失败、权限边界和费用归属。 2026-11-23_2026-11-29 每周研究 权限与授权 安全隔离 回归与评测 上下文治理 工具协议 交付复用 数据语义" href="/ai/weekly/2026-11-23_2026-11-29/">
+    <div class="card-pills"><span class="pill">每周研究 / 2026-11-23_2026-11-29</span></div>
+    <h3>2026-11-23 至 2026-11-29｜周报｜Agent接手任务以后，谁解释边界与承担成本？</h3>
+    <p>上期周报追问“第二个Agent场景还要重做哪些交付工作”。本周把这个问题推进到两项具体责任：允许系统做到哪里，完成任务的资源消耗由谁承担。我的判断仍是复用价值取决于接收团队能否接手，但“可接手”应包括能解释失败、权限边界和费用归属。</p>
+    
+    <div class="card-bottom"><span>2026-11-29 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-11" data-concepts="权限与授权|安全隔离|回归与评测" data-search="2026-11-28｜日报｜沙箱越界评估为何不能等同于真实事故率？ 评估编码Agent安全性，应区分是否触及边界、是否使用边界外资源，以及是否产生未经授权的使用。把这些行为合并成一个“逃逸率”，会削弱结果对部署决策的解释力。 2026-11-28 每日简报 权限与授权 安全隔离 回归与评测" href="/ai/daily/2026-11-28/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-11-28</span></div>
+    <h3>2026-11-28｜日报｜沙箱越界评估为何不能等同于真实事故率？</h3>
+    <p>评估编码Agent安全性，应区分是否触及边界、是否使用边界外资源，以及是否产生未经授权的使用。把这些行为合并成一个“逃逸率”，会削弱结果对部署决策的解释力。</p>
+    
+    <div class="card-bottom"><span>2026-11-28 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-11" data-concepts="权限与授权|交付复用" data-search="2026-11-27｜日报｜AI代码审查的默认付款方为何需要显式治理？ AI研发工具的组织级落地，需要把调用权限、费用归属和审计责任一起设为明确配置。模型是否能完成审查，与组织是否愿意承担默认费用，是两类问题。本期据一项已核实的历史公告讨论这一边界，不将旧公告包装为当日新闻。 2026-11-27 每日简报 权限与授权 交付复用" href="/ai/daily/2026-11-27/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-11-27</span></div>
+    <h3>2026-11-27｜日报｜AI代码审查的默认付款方为何需要显式治理？</h3>
+    <p>AI研发工具的组织级落地，需要把调用权限、费用归属和审计责任一起设为明确配置。模型是否能完成审查，与组织是否愿意承担默认费用，是两类问题。本期据一项已核实的历史公告讨论这一边界，不将旧公告包装为当日新闻。</p>
+    
+    <div class="card-bottom"><span>2026-11-27 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-11" data-concepts="权限与授权|交付复用" data-search="2026-11-26｜日报｜运营商引入 Agent，怎样把执行权限写进交付条件？ 网络自治扩大了软件可以代为执行的动作，安全研究则提醒采购和交付团队同时追问谁授权、谁能叫停、事后能还原多少。 2026-11-26 每日简报 权限与授权 交付复用" href="/ai/daily/2026-11-26/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-11-26</span></div>
+    <h3>2026-11-26｜日报｜运营商引入 Agent，怎样把执行权限写进交付条件？</h3>
+    <p>网络自治扩大了软件可以代为执行的动作，安全研究则提醒采购和交付团队同时追问谁授权、谁能叫停、事后能还原多少。</p>
+    
+    <div class="card-bottom"><span>2026-11-26 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-11" data-concepts="权限与授权|交付复用" data-search="2026-11-25｜日报｜网络 Agent 协作时，谁负责解释和停止一次决策？ 从单点优化走向系统级自治，多 Agent 的价值取决于目标冲突能否被发现，以及运行人员能否撤回一次不合适的决策。 2026-11-25 每日简报 权限与授权 交付复用" href="/ai/daily/2026-11-25/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-11-25</span></div>
+    <h3>2026-11-25｜日报｜网络 Agent 协作时，谁负责解释和停止一次决策？</h3>
+    <p>从单点优化走向系统级自治，多 Agent 的价值取决于目标冲突能否被发现，以及运行人员能否撤回一次不合适的决策。</p>
+    
+    <div class="card-bottom"><span>2026-11-25 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-11" data-concepts="权限与授权|交付复用|数据语义" data-search="2026-11-24｜日报｜运营商最希望 AI 先改善哪一段网络作业？ 从运营商的作业优先级出发，保障与优化比泛化的全生命周期叙事更适合作为需求研究起点。调查可以指示访谈顺序，投入决策仍需客户作业证据。 2026-11-24 每日简报 权限与授权 交付复用 数据语义" href="/ai/daily/2026-11-24/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-11-24</span></div>
+    <h3>2026-11-24｜日报｜运营商最希望 AI 先改善哪一段网络作业？</h3>
+    <p>从运营商的作业优先级出发，保障与优化比泛化的全生命周期叙事更适合作为需求研究起点。调查可以指示访谈顺序，投入决策仍需客户作业证据。</p>
+    
+    <div class="card-bottom"><span>2026-11-24 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-11" data-concepts="上下文治理|工具协议|数据语义" data-search="2026-11-23｜日报｜数据告警如何成为智能分析入口？ 今天最值得留意的一项变化发生在数据分析的第一步。过去，业务人员看到异常，往往要打开另一款工具，重新交代“哪项指标、哪个时段、为什么值得查”。Databricks SQL 在 11 月 23 日的更新里把调查入口放进了告警历史。 research-2026-11-23-V1.0 每日简报 上下文治理 工具协议 数据语义" href="/ai/daily/research-2026-11-23-V1.0/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / research-2026-11-23-V1.0</span></div>
+    <h3>2026-11-23｜日报｜数据告警如何成为智能分析入口？</h3>
+    <p>今天最值得留意的一项变化发生在数据分析的第一步。过去，业务人员看到异常，往往要打开另一款工具，重新交代“哪项指标、哪个时段、为什么值得查”。Databricks SQL 在 11 月 23 日的更新里把调查入口放进了告警历史。</p>
+    
+    <div class="card-bottom"><span>2026-11-23 · #上下文治理</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="weekly" data-month="2026-11" data-concepts="权限与授权|回归与评测|工具协议|交付复用|数据语义" data-search="2026-11-17 至 2026-11-23｜周报｜第二个 Agent 场景还要重做哪些交付工作？ 这一周，几项看似分散的更新回答了同一个交付问题。有人把能力放进已有工作界面，有人把插件分发给整个团队，也有人开始逐步核查 Agent 的执行过程。把观察放到第二次交付，差异就清楚了。 research-2026-11-17_23-V1.0 每周研究 权限与授权 回归与评测 工具协议 交付复用 数据语义" href="/ai/weekly/research-2026-11-17_23-V1.0/">
+    <div class="card-pills"><span class="pill">每周研究 / research-2026-11-17_23-V1.0</span></div>
+    <h3>2026-11-17 至 2026-11-23｜周报｜第二个 Agent 场景还要重做哪些交付工作？</h3>
+    <p>这一周，几项看似分散的更新回答了同一个交付问题。有人把能力放进已有工作界面，有人把插件分发给整个团队，也有人开始逐步核查 Agent 的执行过程。把观察放到第二次交付，差异就清楚了。</p>
+    
+    <div class="card-bottom"><span>2026-11-23 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="monthly" data-month="2026-11" data-concepts="权限与授权|回归与评测|交付复用|数据语义" data-search="2026-11｜月报（截至 23 日）｜客户能独立接手哪些数据与智能能力？ 10 月《AI 学报》留下了三个问题：技能能否复用，执行授权怎样管理，一项任务的成本如何计算。11 月目前可见的材料，让这三个问题落到一个具体场景。设想甲团队交付了一个数据分析 Agent，乙团队希望在另一项业务中继续使用。 research-2026-11-asof-23-V1.0 月度学报 权限与授权 回归与评测 交付复用 数据语义" href="/ai/monthly/research-2026-11-asof-23-V1.0/">
+    <div class="card-pills"><span class="pill">月度 AI 学报 / research-2026-11-asof-23-V1.0</span><span class="pill pill-stage">阶段稿</span></div>
+    <h3>2026-11｜月报（截至 23 日）｜客户能独立接手哪些数据与智能能力？</h3>
+    <p>10 月《AI 学报》留下了三个问题：技能能否复用，执行授权怎样管理，一项任务的成本如何计算。11 月目前可见的材料，让这三个问题落到一个具体场景。设想甲团队交付了一个数据分析 Agent，乙团队希望在另一项业务中继续使用。</p>
+    
+    <div class="card-bottom"><span>2026-11-23 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-11" data-concepts="交付复用" data-search="2026-11-22｜日报｜语音模型更新后，已有应用要改多少接入代码？ 语音工具的复用价值，可以从第二个模型接入时还要改哪些应用代码来判断。一套运行时同时支持更多模型，只回答了兼容性的一部分。 2026-11-22 每日简报 交付复用" href="/ai/daily/2026-11-22/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-11-22</span></div>
+    <h3>2026-11-22｜日报｜语音模型更新后，已有应用要改多少接入代码？</h3>
+    <p>语音工具的复用价值，可以从第二个模型接入时还要改哪些应用代码来判断。一套运行时同时支持更多模型，只回答了兼容性的一部分。</p>
+    
+    <div class="card-bottom"><span>2026-11-22 · #交付复用</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-11" data-concepts="权限与授权|安全隔离|回归与评测|上下文治理|工具协议|交付复用" data-search="2026-11-21｜日报｜跨 Agent 执行如何共用安全边界？ 今日核心判断：AI Coding 的新进展集中在多 Agent 工作台、远程执行与任务上下文管理。与此同时，跨工具统一沙箱值得深入研究，但必须区分已经核实的版本更新与尚未确认发布时间的开源项目。 2026-11-21 每日简报 权限与授权 安全隔离 回归与评测 上下文治理 工具协议 交付复用" href="/ai/daily/2026-11-21/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-11-21</span></div>
+    <h3>2026-11-21｜日报｜跨 Agent 执行如何共用安全边界？</h3>
+    <p>今日核心判断：AI Coding 的新进展集中在多 Agent 工作台、远程执行与任务上下文管理。与此同时，跨工具统一沙箱值得深入研究，但必须区分已经核实的版本更新与尚未确认发布时间的开源项目。</p>
+    
+    <div class="card-bottom"><span>2026-11-21 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-11" data-concepts="权限与授权|安全隔离|回归与评测|上下文治理|工具协议|交付复用" data-search="2026-11-20｜日报｜MCP 工具调用失败时应怎样处理？ 本期核心判断：Agent 工程的竞争焦点正在进一步转向执行安全、工具调用控制和可审计性。 2026-11-20 每日简报 权限与授权 安全隔离 回归与评测 上下文治理 工具协议 交付复用" href="/ai/daily/2026-11-20/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-11-20</span></div>
+    <h3>2026-11-20｜日报｜MCP 工具调用失败时应怎样处理？</h3>
+    <p>本期核心判断：Agent 工程的竞争焦点正在进一步转向执行安全、工具调用控制和可审计性。</p>
+    
+    <div class="card-bottom"><span>2026-11-20 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-11" data-concepts="权限与授权|安全隔离|回归与评测|工具协议|交付复用|数据语义" data-search="2026-11-19｜日报｜团队如何分发和维护 Agent 插件？ 今日核心判断：AI Coding 的竞争正在从个人工具能力，进一步转向团队级能力配置、标准化 MCP 连接和模型成本优化。 2026-11-19 每日简报 权限与授权 安全隔离 回归与评测 工具协议 交付复用 数据语义" href="/ai/daily/2026-11-19/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-11-19</span></div>
+    <h3>2026-11-19｜日报｜团队如何分发和维护 Agent 插件？</h3>
+    <p>今日核心判断：AI Coding 的竞争正在从个人工具能力，进一步转向团队级能力配置、标准化 MCP 连接和模型成本优化。</p>
+    
+    <div class="card-bottom"><span>2026-11-19 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-11" data-concepts="权限与授权|安全隔离|回归与评测|上下文治理|工具协议|交付复用" data-search="2026-11-18｜日报｜怎样用 Copilot Evals 比较执行过程？ 今日核心判断：AI Coding 正从“模型驱动的代码生成”进入“模型、Harness、评测、安全、审计共同驱动的软件工程体系”。 2026-11-18 每日简报 权限与授权 安全隔离 回归与评测 上下文治理 工具协议 交付复用" href="/ai/daily/2026-11-18/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-11-18</span></div>
+    <h3>2026-11-18｜日报｜怎样用 Copilot Evals 比较执行过程？</h3>
+    <p>今日核心判断：AI Coding 正从“模型驱动的代码生成”进入“模型、Harness、评测、安全、审计共同驱动的软件工程体系”。</p>
+    
+    <div class="card-bottom"><span>2026-11-18 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-11" data-concepts="权限与授权|安全隔离|回归与评测|上下文治理|工具协议|交付复用" data-search="2026-11-17｜日报｜企业迁移 Copilot Harness 时要保留哪些治理能力？ 今日核心判断：AI Coding 的竞争正在从模型能力扩展到统一 Harness、Agent 会话管理、模型生命周期治理和规模化代码安全。 2026-11-17 每日简报 权限与授权 安全隔离 回归与评测 上下文治理 工具协议 交付复用" href="/ai/daily/2026-11-17/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-11-17</span></div>
+    <h3>2026-11-17｜日报｜企业迁移 Copilot Harness 时要保留哪些治理能力？</h3>
+    <p>今日核心判断：AI Coding 的竞争正在从模型能力扩展到统一 Harness、Agent 会话管理、模型生命周期治理和规模化代码安全。</p>
+    
+    <div class="card-bottom"><span>2026-11-17 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-11" data-concepts="权限与授权|安全隔离|回归与评测|上下文治理|工具协议|交付复用|数据语义" data-search="2026-11-16｜日报｜怎样让编码 Agent 的回归评测可重复？ 检索窗口：北京时间11月15日07:36—11月16日07:36。 2026-11-16 每日简报 权限与授权 安全隔离 回归与评测 上下文治理 工具协议 交付复用 数据语义" href="/ai/daily/2026-11-16/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-11-16</span></div>
+    <h3>2026-11-16｜日报｜怎样让编码 Agent 的回归评测可重复？</h3>
+    <p>检索窗口：北京时间11月15日07:36—11月16日07:36。</p>
+    
+    <div class="card-bottom"><span>2026-11-16 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="weekly" data-month="2026-11" data-concepts="权限与授权|回归与评测|工具协议|交付复用|数据语义" data-search="2026-11-10 至 2026-11-16｜周报｜Agent 工具升级后，怎样判断交付能力真的提高了？ 上期留下的是交接问题，本周进一步追问：同一项任务换了模型、路由策略或工具版本，团队凭什么说结果变好了？使用人数能说明工具进入了工作流，能否持续交付还需要任务条件、结果和人工复核三类记录。 2026-11-10_16 每周研究 权限与授权 回归与评测 工具协议 交付复用 数据语义" href="/ai/weekly/2026-11-10_16/">
+    <div class="card-pills"><span class="pill">每周研究 / 2026-11-10_16</span></div>
+    <h3>2026-11-10 至 2026-11-16｜周报｜Agent 工具升级后，怎样判断交付能力真的提高了？</h3>
+    <p>上期留下的是交接问题，本周进一步追问：同一项任务换了模型、路由策略或工具版本，团队凭什么说结果变好了？使用人数能说明工具进入了工作流，能否持续交付还需要任务条件、结果和人工复核三类记录。</p>
+    
+    <div class="card-bottom"><span>2026-11-16 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-11" data-concepts="权限与授权|安全隔离|回归与评测|上下文治理|工具协议|交付复用|数据语义" data-search="2026-11-15｜日报｜编码工具升级后怎样识别安全回归？ 检索窗口：北京时间11月14日07:14—11月15日07:14。 2026-11-15 每日简报 权限与授权 安全隔离 回归与评测 上下文治理 工具协议 交付复用 数据语义" href="/ai/daily/2026-11-15/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-11-15</span></div>
+    <h3>2026-11-15｜日报｜编码工具升级后怎样识别安全回归？</h3>
+    <p>检索窗口：北京时间11月14日07:14—11月15日07:14。</p>
+    
+    <div class="card-bottom"><span>2026-11-15 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-11" data-concepts="权限与授权|安全隔离|回归与评测|上下文治理|工具协议|交付复用" data-search="2026-11-14｜日报｜多会话研发工作台如何划定项目信任边界？ 今日核心判断：AI Agent 的工程化正在同时向两个方向推进——更强的任务执行能力，以及更严格的安全与授权边界。 2026-11-14 每日简报 权限与授权 安全隔离 回归与评测 上下文治理 工具协议 交付复用" href="/ai/daily/2026-11-14/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-11-14</span></div>
+    <h3>2026-11-14｜日报｜多会话研发工作台如何划定项目信任边界？</h3>
+    <p>今日核心判断：AI Agent 的工程化正在同时向两个方向推进——更强的任务执行能力，以及更严格的安全与授权边界。</p>
+    
+    <div class="card-bottom"><span>2026-11-14 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-11" data-concepts="权限与授权|回归与评测|工具协议|交付复用|数据语义" data-search="2026-11-13｜日报｜动态界面如何承接 Agent 的执行结果？ 今日核心判断：AI Agent 正在从“单一大模型完成所有工作”，转向“模型分层协作、可交互界面、企业级执行治理”的完整工程体系。 2026-11-13 每日简报 权限与授权 回归与评测 工具协议 交付复用 数据语义" href="/ai/daily/2026-11-13/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-11-13</span></div>
+    <h3>2026-11-13｜日报｜动态界面如何承接 Agent 的执行结果？</h3>
+    <p>今日核心判断：AI Agent 正在从“单一大模型完成所有工作”，转向“模型分层协作、可交互界面、企业级执行治理”的完整工程体系。</p>
+    
+    <div class="card-bottom"><span>2026-11-13 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-11" data-concepts="权限与授权|回归与评测|上下文治理|工具协议|交付复用" data-search="2026-11-12｜日报｜何时把业务决策交给模型路由？ 今日最值得关注的变化：Google 推出了专门用于 AI 决策的 Gemini Decisions API。 它不再要求大模型逐字生成判断结果，而是通过一次推理完成大量候选项评分。 2026-11-12 每日简报 权限与授权 回归与评测 上下文治理 工具协议 交付复用" href="/ai/daily/2026-11-12/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-11-12</span></div>
+    <h3>2026-11-12｜日报｜何时把业务决策交给模型路由？</h3>
+    <p>今日最值得关注的变化：Google 推出了专门用于 AI 决策的 Gemini Decisions API。 它不再要求大模型逐字生成判断结果，而是通过一次推理完成大量候选项评分。</p>
+    
+    <div class="card-bottom"><span>2026-11-12 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-11" data-concepts="权限与授权|回归与评测|上下文治理|交付复用" data-search="2026-11-11｜日报｜开发者使用率如何转化为研发效率证据？ 资讯窗口：2026年11月10日07:00—11月11日07:00（北京时间） 2026-11-11 每日简报 权限与授权 回归与评测 上下文治理 交付复用" href="/ai/daily/2026-11-11/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-11-11</span></div>
+    <h3>2026-11-11｜日报｜开发者使用率如何转化为研发效率证据？</h3>
+    <p>资讯窗口：2026年11月10日07:00—11月11日07:00（北京时间）</p>
+    
+    <div class="card-bottom"><span>2026-11-11 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-11" data-concepts="安全隔离|回归与评测|上下文治理|工具协议|交付复用|数据语义" data-search="2026-11-10｜日报｜独立 Agent 能为架构评审补充什么？ 检索窗口：2026年11月9日07:00—11月10日07:00（北京时间） 2026-11-10 每日简报 安全隔离 回归与评测 上下文治理 工具协议 交付复用 数据语义" href="/ai/daily/2026-11-10/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-11-10</span></div>
+    <h3>2026-11-10｜日报｜独立 Agent 能为架构评审补充什么？</h3>
+    <p>检索窗口：2026年11月9日07:00—11月10日07:00（北京时间）</p>
+    
+    <div class="card-bottom"><span>2026-11-10 · #安全隔离</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-11" data-concepts="权限与授权|安全隔离|回归与评测|上下文治理|工具协议|交付复用" data-search="2026-11-09｜日报｜从代码生成到完整交付，评测少了什么？ 资讯检索窗口：2026年11月8日07:35—11月9日07:35（北京时间） 2026-11-09 每日简报 权限与授权 安全隔离 回归与评测 上下文治理 工具协议 交付复用" href="/ai/daily/2026-11-09/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-11-09</span></div>
+    <h3>2026-11-09｜日报｜从代码生成到完整交付，评测少了什么？</h3>
+    <p>资讯检索窗口：2026年11月8日07:35—11月9日07:35（北京时间）</p>
+    
+    <div class="card-bottom"><span>2026-11-09 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="weekly" data-month="2026-11" data-concepts="权限与授权|安全隔离|回归与评测|上下文治理|交付复用|数据语义" data-search="2026-11-04 至 2026-11-09｜周报｜从生成代码到交付任务，工具链还缺哪些环节？ 一段代码能生成，一项跨天任务却可能在换人接手时中断。本周最值得并读的是三类材料：持续作业需要保存状态，并行开发需要隔离变更，而端到端评测要求交付物经得起验收。三者共同指向一个产品问题：用户能否看清任务停在哪里，并把剩余工作交给另一个人或 Agent。 2026-11-04_09 每周研究 权限与授权 安全隔离 回归与评测 上下文治理 交付复用 数据语义" href="/ai/weekly/2026-11-04_09/">
+    <div class="card-pills"><span class="pill">每周研究 / 2026-11-04_09</span></div>
+    <h3>2026-11-04 至 2026-11-09｜周报｜从生成代码到交付任务，工具链还缺哪些环节？</h3>
+    <p>一段代码能生成，一项跨天任务却可能在换人接手时中断。本周最值得并读的是三类材料：持续作业需要保存状态，并行开发需要隔离变更，而端到端评测要求交付物经得起验收。三者共同指向一个产品问题：用户能否看清任务停在哪里，并把剩余工作交给另一个人或 Agent。</p>
+    
+    <div class="card-bottom"><span>2026-11-09 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-11" data-concepts="权限与授权|安全隔离|回归与评测|上下文治理|工具协议|交付复用" data-search="2026-11-08｜日报｜编码 Agent 的权限与密钥应怎样隔离？ 本期最值得关注的信号是：AI Coding 的工程风险正在从模型生成代码的质量，延伸到 Agent 的权限配置、敏感信息保护和团队级治理。 2026-11-08 每日简报 权限与授权 安全隔离 回归与评测 上下文治理 工具协议 交付复用" href="/ai/daily/2026-11-08/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-11-08</span></div>
+    <h3>2026-11-08｜日报｜编码 Agent 的权限与密钥应怎样隔离？</h3>
+    <p>本期最值得关注的信号是：AI Coding 的工程风险正在从模型生成代码的质量，延伸到 Agent 的权限配置、敏感信息保护和团队级治理。</p>
+    
+    <div class="card-bottom"><span>2026-11-08 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-11" data-concepts="权限与授权|回归与评测|上下文治理|工具协议|交付复用|数据语义" data-search="2026-11-07｜日报｜过时的 TODO 怎样干扰编码 Agent？ 检索范围：2026年11月6日至7日，最近24小时动态优先。 2026-11-07 每日简报 权限与授权 回归与评测 上下文治理 工具协议 交付复用 数据语义" href="/ai/daily/2026-11-07/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-11-07</span></div>
+    <h3>2026-11-07｜日报｜过时的 TODO 怎样干扰编码 Agent？</h3>
+    <p>检索范围：2026年11月6日至7日，最近24小时动态优先。</p>
+    
+    <div class="card-bottom"><span>2026-11-07 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-11" data-concepts="权限与授权|安全隔离|回归与评测|上下文治理|工具协议|交付复用" data-search="2026-11-06｜日报｜持续运行的研发 Agent 如何承接长期任务？ 检索时间范围：2026年11月5日—11月6日（北京时间） 2026-11-06 每日简报 权限与授权 安全隔离 回归与评测 上下文治理 工具协议 交付复用" href="/ai/daily/2026-11-06/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-11-06</span></div>
+    <h3>2026-11-06｜日报｜持续运行的研发 Agent 如何承接长期任务？</h3>
+    <p>检索时间范围：2026年11月5日—11月6日（北京时间）</p>
+    
+    <div class="card-bottom"><span>2026-11-06 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-11" data-concepts="权限与授权|安全隔离|回归与评测|上下文治理|工具协议|交付复用" data-search="2026-11-05｜日报｜多 Agent 并行开发怎样隔离 Git 变更？ 今日核心判断：AI Coding 的竞争正在从模型能力，延伸到代码基础设施、Agent 协作、安全治理和研发工作流。 2026-11-05 每日简报 权限与授权 安全隔离 回归与评测 上下文治理 工具协议 交付复用" href="/ai/daily/2026-11-05/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-11-05</span></div>
+    <h3>2026-11-05｜日报｜多 Agent 并行开发怎样隔离 Git 变更？</h3>
+    <p>今日核心判断：AI Coding 的竞争正在从模型能力，延伸到代码基础设施、Agent 协作、安全治理和研发工作流。</p>
+    
+    <div class="card-bottom"><span>2026-11-05 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="daily" data-month="2026-11" data-concepts="权限与授权|安全隔离|回归与评测|上下文治理|工具协议|交付复用" data-search="2026-11-04｜日报｜推理策略能否从执行结果中学到经验？ Agent 正在成为企业 AI 的主要增长动力，AI Coding 进入工程化竞争阶段。8 条精选资讯、Strategist 深度研究与研发实践启示。 2026-11-04 每日简报 权限与授权 安全隔离 回归与评测 上下文治理 工具协议 交付复用" href="/ai/daily/2026-11-04/">
+    <div class="card-pills"><span class="pill">每日前沿情报 / 2026-11-04</span></div>
+    <h3>2026-11-04｜日报｜推理策略能否从执行结果中学到经验？</h3>
+    <p>Agent 正在成为企业 AI 的主要增长动力，AI Coding 进入工程化竞争阶段。8 条精选资讯、Strategist 深度研究与研发实践启示。</p>
+    
+    <div class="card-bottom"><span>2026-11-04 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a><a class="card spotlight-card " data-kind="monthly" data-month="2026-11" data-concepts="权限与授权|回归与评测|交付复用" data-search="2026-10｜月报｜模型、技能和执行授权如何进入研发工作流？ 模型、Agent 与 AI Coding 的月度观察：结合原月刊文字与官方来源，梳理技术变化、工程治理、研发试点和11月观察方向。 2026-10 月度学报 权限与授权 回归与评测 交付复用" href="/ai/monthly/2026-10/">
+    <div class="card-pills"><span class="pill">月度 AI 学报 / 2026-10</span></div>
+    <h3>2026-10｜月报｜模型、技能和执行授权如何进入研发工作流？</h3>
+    <p>模型、Agent 与 AI Coding 的月度观察：结合原月刊文字与官方来源，梳理技术变化、工程治理、研发试点和11月观察方向。</p>
+    
+    <div class="card-bottom"><span>2026-11-04 · #权限与授权</span><span>阅读 ↗</span></div>
+  </a></div>
+  <div class="archive-more-wrap">
+    <button id="archive-more" class="archive-more" type="button" hidden>展开更多</button>
+  </div>
+</section></main>
+  <footer class="family-footer">
+  <div class="footer-copy">
+    <span>© 2026 朕有话说 · 观前沿，积所学，言所思。</span>
+    <div class="footer-links">
+      <a href="/ai/">AI 情报归档 ↗</a>
+      <a href="/topics/">主题与概念 ↗</a>
+      <a href="/knowledge-map/">知识星图 2.0 ↗</a>
+      <a href="/rss.xml">RSS 订阅 ↗</a>
+    </div>
+  </div>
+  <div class="living-art-box footer-scene-box">
+    <picture class="living-art-fallback">
+      <source srcset="/mother-cats-footer.webp?v=991c6886" type="image/webp">
+      <img class="footer-family-scene" src="/mother-cats-footer.png?v=991c6886" alt="妈妈坐在长凳上，轻抚狸花妈妈，三花小猫依偎在身旁" width="320" height="214" loading="lazy" decoding="async">
+    </picture>
+    <canvas class="living-art-canvas footer-family-canvas" data-living-art="footer" data-lazy="true" data-src="/mother-cats-footer.webp?v=991c6886" aria-hidden="true"></canvas>
+  </div>
+</footer>
+  <div id="hover-preview" role="tooltip" aria-hidden="true"></div>
+  <dialog id="search-dialog" aria-label="全站命令与全文搜索">
+    <div class="search-head">
+      <span id="search-meta" class="search-meta">全文搜索文章、主题或期刊 · 输入 &gt; 执行快捷命令</span>
+      <button id="close-search" type="button" aria-label="关闭搜索">关闭 ×</button>
+    </div>
+    <input id="search-input" type="search" aria-label="搜索关键词或命令" placeholder="输入关键词全文检索，或输入 > 查看快捷命令…">
+    <div class="search-shortcuts" aria-label="快捷入口">
+      <button type="button" data-search-preset=">">&gt; 快捷命令</button>
+      <button type="button" data-search-preset="数据语义">#数据语义</button>
+      <button type="button" data-search-preset="权限与授权">#权限与授权</button>
+      <button type="button" data-search-preset="交付复用">#交付复用</button>
+      <button type="button" data-search-preset="Claude Code">Claude Code</button>
+    </div>
+    <div id="search-results"></div>
+  </dialog>
+  <dialog id="quote-poster-dialog" class="poster-dialog" aria-label="导出玄黑哑金金句海报">
+    <div class="poster-head">
+      <div>
+        <span class="eyebrow">ZHEN QUOTE POSTER</span>
+        <strong class="poster-head-title">玄黑哑金金句海报</strong>
+      </div>
+      <button id="close-poster" type="button" aria-label="关闭海报弹窗">关闭 ×</button>
+    </div>
+    <div class="poster-body">
+      <div class="poster-preview-wrap">
+        <canvas id="quote-poster-canvas" width="1080" height="1440"></canvas>
+      </div>
+      <div class="poster-controls">
+        <label class="poster-field">
+          <span>金句正文（支持先划选文中段落再点击生成，或直接编辑）</span>
+          <textarea id="poster-quote-input" rows="4" maxlength="220"></textarea>
+        </label>
+        <div class="poster-theme-row" role="group" aria-label="海报版式切换">
+          <button type="button" class="tool-btn is-active" data-poster-theme="dark">玄黑哑金</button>
+          <button type="button" class="tool-btn" data-poster-theme="light">宣纸古籍</button>
+        </div>
+        <div class="poster-actions">
+          <button type="button" class="primary" id="poster-download">下载高清 PNG <span>↓</span></button>
+          <button type="button" class="tool-btn" id="poster-copy">复制图片</button>
+        </div>
+        <div class="poster-status" id="poster-status" aria-live="polite">1080 × 1440 高清竖版海报 · 纯本地零延迟生成</div>
+      </div>
+    </div>
+  </dialog>
+  <script src="/site.js?v=589c6a95" defer></script>
+  <script src="/living-art.js?v=b70c1dac" defer></script><script src="/stage-fx.js?v=1a071f71" defer></script>
+</body>
+</html>

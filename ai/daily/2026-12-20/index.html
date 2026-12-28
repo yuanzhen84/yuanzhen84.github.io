@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>2026-12-20｜日报｜模型提前拟好下一段，什么时候必须作废？ · 朕有话说</title>
+  <meta name="description" content="提前生成下一段文字可以减少等待，也会产生最终用不上的计算。判断这项优化是否适合本地推理，要看用户等待期间有多少工作可以提前做，以及一旦猜错，能否把没有采用的结果彻底丢弃。">
+  <link rel="canonical" href="https://yuanzhen84.github.io/ai/daily/2026-12-20/">
+  <meta property="og:site_name" content="朕有话说">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="2026-12-20｜日报｜模型提前拟好下一段，什么时候必须作废？ · 朕有话说">
+  <meta property="og:description" content="提前生成下一段文字可以减少等待，也会产生最终用不上的计算。判断这项优化是否适合本地推理，要看用户等待期间有多少工作可以提前做，以及一旦猜错，能否把没有采用的结果彻底丢弃。">
+  <meta property="og:url" content="https://yuanzhen84.github.io/ai/daily/2026-12-20/">
+  <meta property="og:image" content="https://yuanzhen84.github.io/og-cover.jpg?v=9ee4f73c">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2026-12-20｜日报｜模型提前拟好下一段，什么时候必须作废？ · 朕有话说">
+  <meta name="twitter:description" content="提前生成下一段文字可以减少等待，也会产生最终用不上的计算。判断这项优化是否适合本地推理，要看用户等待期间有多少工作可以提前做，以及一旦猜错，能否把没有采用的结果彻底丢弃。">
+  <meta name="twitter:image" content="https://yuanzhen84.github.io/og-cover.jpg?v=9ee4f73c">
+  <link rel="alternate" type="application/rss+xml" title="朕有话说 · RSS" href="/rss.xml">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png">
+  <link rel="stylesheet" href="/style.css?v=aef62193">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"2026-12-20｜日报｜模型提前拟好下一段，什么时候必须作废？","description":"提前生成下一段文字可以减少等待，也会产生最终用不上的计算。判断这项优化是否适合本地推理，要看用户等待期间有多少工作可以提前做，以及一旦猜错，能否把没有采用的结果彻底丢弃。","datePublished":"2026-12-20","inLanguage":"zh-CN","mainEntityOfPage":"https://yuanzhen84.github.io/ai/daily/2026-12-20/","author":{"@type":"Person","name":"朕有话说"},"publisher":{"@type":"Organization","name":"朕有话说"}}</script>
+</head>
+<body class="story-version version-flight">
+  <script>try{if(localStorage.getItem('zhen-reading')==='light')document.body.classList.add('light');var fs=localStorage.getItem('zhen-font-size');if(fs)document.body.dataset.fontSize=fs;}catch{}</script>
+  <div class="progress"></div>
+  <header>
+  <a class="brand" href="/">
+    <span class="brand-seal-wrap">
+      <picture>
+        <source srcset="/brand-emblem.webp?v=58c306db" type="image/webp">
+        <img class="seal-art" src="/brand-emblem.png?v=58c306db" alt="盘龙环绕朕字徽章" width="52" height="52" decoding="async">
+      </picture>
+    </span>
+    <span>朕有话说<small>ZHEN · AI OBSERVATORY</small></span>
+  </a>
+  <nav aria-label="主导航"><a href="/" class="">观测站</a><a href="/knowledge-map/" class="">知识星图</a><a href="/ai/" class="active">情报</a><a href="/#articles" class="">观点</a></nav>
+  <button class="header-companions" type="button" data-issue-count="66" aria-label="狸花妈妈与三花小猫，点击查看观测站签语" title="狸花妈妈与三花小猫">
+    <span class="living-art-box header-cats-box">
+      <picture class="living-art-fallback">
+        <source srcset="/cats-family.webp?v=94b9d587" type="image/webp">
+        <img src="/cats-family.png?v=94b9d587" alt="依偎在一起的狸花妈妈和三花小猫" width="88" height="58" decoding="async">
+      </picture>
+      <canvas class="living-art-canvas" data-living-art="cats" data-src="/cats-family.webp?v=94b9d587" aria-hidden="true"></canvas>
+    </span>
+    <span class="cat-whisper" aria-live="polite">已持续收录 66 期 AI 情报 · 喵</span>
+  </button>
+  <div class="header-tools">
+    <button class="theme-toggle header-theme" type="button" aria-label="切换为浅色阅读" title="切换为浅色阅读">☼</button>
+    <button class="search" type="button" aria-label="搜索内容">⌕ 搜索 <kbd>⌘ K</kbd></button>
+  </div>
+</header>
+  <main><section class="reading-head">
+  <div class="breadcrumb"><a href="/">观测站</a> / <a href="/ai/">AI 情报</a></div>
+  <div class="eyebrow">ZHEN / READING</div>
+  <h1>2026-12-20｜日报｜模型提前拟好下一段，什么时候必须作废？</h1>
+  
+  <div class="card-pills" style="margin-top:14px"><a class="concept-chip" href="/knowledge-map/?concept=%E4%B8%8A%E4%B8%8B%E6%96%87%E6%B2%BB%E7%90%86">#上下文治理</a><a class="concept-chip" href="/knowledge-map/?concept=%E4%BA%A4%E4%BB%98%E5%A4%8D%E7%94%A8">#交付复用</a><a class="concept-chip" href="/knowledge-map/?concept=%E6%95%B0%E6%8D%AE%E8%AF%AD%E4%B9%89">#数据语义</a></div>
+  <div class="reading-meta">
+    <span>2026-12-20 · 每日简报</span>
+    
+    <div class="reading-tools">
+      <button class="tool-btn quote-card-btn" type="button" data-quote-card data-quote-title="2026-12-20｜日报｜模型提前拟好下一段，什么时候必须作废？" data-quote-text="提前生成下一段文字可以减少等待，也会产生最终用不上的计算。判断这项优化是否适合本地推理，要看用户等待期间有多少工作可以提前做，以及一旦猜错，能否把没有采用的结果彻底丢弃。" data-quote-meta="2026-12-20 · 每日简报" data-quote-date="2026-12-20" data-quote-url="/ai/daily/2026-12-20/" data-quote-tags="上下文治理|交付复用|数据语义">✦ 金句卡</button>
+      <button id="toggle-font" class="tool-btn" type="button">字号: 中</button>
+      <button id="toggle-zen" class="tool-btn" type="button" aria-pressed="false">聚焦阅读</button>
+      <button class="theme-toggle" type="button">☼ 浅色阅读</button>
+    </div>
+  </div>
+</section>
+<div class="reading-layout">
+  <aside class="toc">
+    <div class="eyebrow">目录 / CONTENTS</div>
+    <a href="#section-1">本期判断</a><a href="#section-2">证据与分析</a><a href="#section-3">对产品和研发的启示</a><a href="#section-4">后续跟踪</a>
+    <div id="toc-remaining" class="toc-remaining"></div>
+  </aside>
+  <article>
+    <details class="mobile-toc"><summary>目录 / CONTENTS（4 节）</summary><nav aria-label="文章目录"><a href="#section-1">本期判断</a><a href="#section-2">证据与分析</a><a href="#section-3">对产品和研发的启示</a><a href="#section-4">后续跟踪</a></nav></details>
+    <div class="reader-note">来源于已归档的 AI 资讯任务。文中研判与实践建议为 AI 辅助分析，请结合原始来源阅读。</div>
+    <div class="prose"><h2 id="section-1">本期判断</h2>
+<p>提前生成下一段文字可以减少等待，也会产生最终用不上的计算。判断这项优化是否适合本地推理，要看用户等待期间有多少工作可以提前做，以及一旦猜错，能否把没有采用的结果彻底丢弃。</p>
+<p>本期于北京时间 12 月 21 日补编，依据 12 月 20 日前已公开的版本与实现记录。</p>
+<h2 id="section-2">证据与分析</h2>
+<h3>今日技术深读｜先算一步，怎样避免把猜测写进正式状态？</h3>
+<p>Ollama 在 12 月 19 日发布的 0.40.25 版本中列出了一项针对 mlxrunner 的调整。只有一个请求正在解码时，可以在验证当前候选块的工作之后，紧接着排入下一块的起草工作。主机端这时还没有读到本轮验证结果。<a href="https://github.com/ollama/ollama/releases/tag/v0.40.25" rel="noopener noreferrer">版本说明</a></p>
+<p>理解这次改动，可以先把一次回答想成逐段校对。起草过程先给出一串候选，验证过程决定其中有多少可以留下。假如草稿写了八个位置，最终只接受前三个位置，下一轮的起点就要以实际接受的内容为准。余下五个位置即使已经计算出来，也不能直接作为后续文本的依据。</p>
+<p>按顺序执行时，主机可以等到接受数量确定，再安排下一轮工作。这样容易判断哪些内容有效，但也让设备在两次任务衔接时产生等待。此次实现让接受数量留在图形处理器上，通过掩码遮住超出接受范围的行。下一段草稿利用可见部分继续计算，减少了对主机读回结果的依赖。<a href="https://github.com/ollama/ollama/pull/20590" rel="noopener noreferrer">开发者对调度、缓存和采样的说明</a></p>
+<p><strong>提前计算的内容只有通过下一轮核对才能生效。</strong> 实现会比对已接受的行数、下一个词元和候选块大小。只要有一项不符，就放弃这次预先起草，按实际情况重算。起草缓存也要等到采用时才写入。这样即使另一个请求突然加入，调度器决定改用批量处理，先前算出的内容也有明确的退出路径。</p>
+<p>还有一项容易忽略的状态是随机采样。设想用户给两次运行指定同一个随机种子，希望查明一次回答为何变化。若系统在后台尝试了一段最终被丢掉的草稿，却已经消耗了随机数，后续生成序列也可能跟着变化。开发者说明，预先生成所用的随机抽取只在草稿被接纳时才推进请求自身的随机序列。</p>
+<p>这也解释了为何“丢掉草稿”与“不同软件版本输出完全相同”要分开核对。开发者提到，固定深度路径改变了参与投影的行数，底层矩阵运算可能随之改变。对照新版本内部的提前和顺序执行，与对照新旧版本，回答的是两个不同的问题。</p>
+<p>适用条件相当具体。首轮生成要尽快交付第一个词元，提前安排后续工作可能适得其反。可用输出预算已接近尾声时，下一块的大小可能发生变化。自适应深度和多个请求同时解码也有各自的调度方式。实现说明将提前起草限制在单请求、固定深度且剩余输出预算充足的场合。</p>
+<p>对一台由个人使用的电脑，长篇整理任务可能有较长时间满足条件。共享推理服务则可能在短时间内收到许多请求。此时把不同用户的工作合并处理，可能比替其中一人提前多算一段更划算。公开变更记录没有提供足以推算这两类环境总体收益的流量分布。</p>
+<h3>多源信号雷达</h3>
+<ul>
+<li>【产品发布】北京时间 12 月 20 日，OpenCode 2.6.5 增加提示输入区的快捷键配置，允许把发送和换行分配给不同按键组合。<a href="https://github.com/anomalyco/opencode/releases/tag/v2.6.5" rel="noopener noreferrer">发布说明</a>｜需要反复编辑长指令的团队可以把提交动作与普通换行区分开，误提交是否减少仍待观察。｜归类依据：智能体开发工具的交互改动
+证据缺口：检索了运营商、国内云、语义层和开源版本记录｜部分材料只有版本号，其他命中超出当期窗口，本期只保留一条可核实的独立变化。</li>
+</ul>
+<h2 id="section-3">对产品和研发的启示</h2>
+<p>评估提前起草时，可以先问用户究竟在等什么。短问答常常关心首字出现的时间，长报告还要关心后续输出是否连续。若只报告整段平均速度，首轮变慢和中间等待减少可能互相抵消。按两种任务分别记录，更容易解释使用者感受到的差异。</p>
+<p>还要把作废的计算计入资源账。可以按请求记录提前起草次数、实际采用次数、调度改变导致的重算，以及同一时间其他用户的等待。若低负载下收益可见，高峰时却频繁丢弃候选，保留顺序执行和批量执行两条退路就有实际价值。</p>
+<p>审核人员复查生成差异时，应当知道使用了哪个版本、哪种解码方式以及是否发生过并发切换。对于需要追溯的业务回答，保留最终确认文本与所依据的资料，比事后依靠随机种子重新生成更可靠。</p>
+<h2 id="section-4">后续跟踪</h2>
+<p>在长文本生成过程中插入第二个请求，提前起草的采用率和其他用户的等待会怎样变化？需要对齐请求到达时间和调度记录。</p>
+<p>当输出预算接近上限时，省掉的等待能否抵消被丢弃的计算？需要分别查看短问答与长文本的分段时延和资源占用。</p>
+</div>
+    <div class="ai-share-bar">
+    <span>研究工具 · 快速引用或带入 AI 深入讨论</span>
+    <div class="ai-share-actions">
+      <button id="copy-citation" class="tool-btn" type="button">复制 Markdown 引用</button>
+      <button id="copy-ai-context" class="tool-btn" type="button">✦ 复制给 AI 追问</button>
+    </div>
+  </div>
+    <nav class="issue-nav" aria-label="相邻期次"><a class="nav-prev" href="/ai/daily/2026-12-19/"><small>← 上一期 · 2026-12-19</small><span>2026-12-19｜日报｜图算法移出数据库，为什么业务查询仍可能变慢？</span></a><a class="nav-next" href="/ai/daily/2026-12-21/"><small>下一期 · 2026-12-21 →</small><span>2026-12-21｜日报｜客户改了一句话，原来的隐私检查还算数吗？</span></a></nav>
+    
+    <section class="related-box">
+        <h3>相关阅读与延伸讨论</h3>
+        <div class="related-list"><a class="related-item" href="/ai/daily/2026-12-08/">
+          <small>相关讨论 · 上下文治理 / 交付复用 · 2026-12-08</small>
+          <strong>2026-12-08｜日报｜每个答案都附SQL，为什么业务专家还得复核？ ↗</strong>
+        </a><a class="related-item" href="/ai/daily/2026-12-07/">
+          <small>相关讨论 · 上下文治理 / 交付复用 · 2026-12-07</small>
+          <strong>2026-12-07｜日报｜模型服务中断时，什么时候可以换一家继续？ ↗</strong>
+        </a><a class="related-item" href="/ai/daily/2026-12-14/">
+          <small>相关讨论 · 上下文治理 / 交付复用 · 2026-12-14</small>
+          <strong>2026-12-14｜日报｜两位助手同时改一份知识，谁该保留最后一句话？ ↗</strong>
+        </a></div>
+      </section>
+    <div class="issue-end">
+      <a href="/ai/">浏览全部情报 ↗</a>
+      <a href="/knowledge-map/">在知识星图中探索 ↗</a>
+      <a href="/#articles">阅读观点文章 ↗</a>
+    </div>
+  </article>
+</div></main>
+  <footer class="family-footer">
+  <div class="footer-copy">
+    <span>© 2026 朕有话说 · 观前沿，积所学，言所思。</span>
+    <div class="footer-links">
+      <a href="/ai/">AI 情报归档 ↗</a>
+      <a href="/topics/">主题与概念 ↗</a>
+      <a href="/knowledge-map/">知识星图 2.0 ↗</a>
+      <a href="/rss.xml">RSS 订阅 ↗</a>
+    </div>
+  </div>
+  <div class="living-art-box footer-scene-box">
+    <picture class="living-art-fallback">
+      <source srcset="/mother-cats-footer.webp?v=991c6886" type="image/webp">
+      <img class="footer-family-scene" src="/mother-cats-footer.png?v=991c6886" alt="妈妈坐在长凳上，轻抚狸花妈妈，三花小猫依偎在身旁" width="320" height="214" loading="lazy" decoding="async">
+    </picture>
+    <canvas class="living-art-canvas footer-family-canvas" data-living-art="footer" data-lazy="true" data-src="/mother-cats-footer.webp?v=991c6886" aria-hidden="true"></canvas>
+  </div>
+</footer>
+  <div id="hover-preview" role="tooltip" aria-hidden="true"></div>
+  <dialog id="search-dialog" aria-label="全站命令与全文搜索">
+    <div class="search-head">
+      <span id="search-meta" class="search-meta">全文搜索文章、主题或期刊 · 输入 &gt; 执行快捷命令</span>
+      <button id="close-search" type="button" aria-label="关闭搜索">关闭 ×</button>
+    </div>
+    <input id="search-input" type="search" aria-label="搜索关键词或命令" placeholder="输入关键词全文检索，或输入 > 查看快捷命令…">
+    <div class="search-shortcuts" aria-label="快捷入口">
+      <button type="button" data-search-preset=">">&gt; 快捷命令</button>
+      <button type="button" data-search-preset="数据语义">#数据语义</button>
+      <button type="button" data-search-preset="权限与授权">#权限与授权</button>
+      <button type="button" data-search-preset="交付复用">#交付复用</button>
+      <button type="button" data-search-preset="Claude Code">Claude Code</button>
+    </div>
+    <div id="search-results"></div>
+  </dialog>
+  <dialog id="quote-poster-dialog" class="poster-dialog" aria-label="导出玄黑哑金金句海报">
+    <div class="poster-head">
+      <div>
+        <span class="eyebrow">ZHEN QUOTE POSTER</span>
+        <strong class="poster-head-title">玄黑哑金金句海报</strong>
+      </div>
+      <button id="close-poster" type="button" aria-label="关闭海报弹窗">关闭 ×</button>
+    </div>
+    <div class="poster-body">
+      <div class="poster-preview-wrap">
+        <canvas id="quote-poster-canvas" width="1080" height="1440"></canvas>
+      </div>
+      <div class="poster-controls">
+        <label class="poster-field">
+          <span>金句正文（支持先划选文中段落再点击生成，或直接编辑）</span>
+          <textarea id="poster-quote-input" rows="4" maxlength="220"></textarea>
+        </label>
+        <div class="poster-theme-row" role="group" aria-label="海报版式切换">
+          <button type="button" class="tool-btn is-active" data-poster-theme="dark">玄黑哑金</button>
+          <button type="button" class="tool-btn" data-poster-theme="light">宣纸古籍</button>
+        </div>
+        <div class="poster-actions">
+          <button type="button" class="primary" id="poster-download">下载高清 PNG <span>↓</span></button>
+          <button type="button" class="tool-btn" id="poster-copy">复制图片</button>
+        </div>
+        <div class="poster-status" id="poster-status" aria-live="polite">1080 × 1440 高清竖版海报 · 纯本地零延迟生成</div>
+      </div>
+    </div>
+  </dialog>
+  <script src="/site.js?v=589c6a95" defer></script>
+  <script src="/living-art.js?v=b70c1dac" defer></script>
+</body>
+</html>

@@ -1,0 +1,645 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>为什么团队应该从 CLAUDE.md 开始 · 朕有话说</title>
+  <meta name="description" content="团队稳定使用 AI 的起点，是把项目目标、约束和协作方式写清楚。CLAUDE.md 应当简洁、可维护，并与确定性校验各司其职。">
+  <link rel="canonical" href="https://yuanzhen84.github.io/articles/2e7eca7a746ab8ae/">
+  <meta property="og:site_name" content="朕有话说">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="为什么团队应该从 CLAUDE.md 开始 · 朕有话说">
+  <meta property="og:description" content="团队稳定使用 AI 的起点，是把项目目标、约束和协作方式写清楚。CLAUDE.md 应当简洁、可维护，并与确定性校验各司其职。">
+  <meta property="og:url" content="https://yuanzhen84.github.io/articles/2e7eca7a746ab8ae/">
+  <meta property="og:image" content="https://yuanzhen84.github.io/og-cover.jpg?v=9ee4f73c">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="为什么团队应该从 CLAUDE.md 开始 · 朕有话说">
+  <meta name="twitter:description" content="团队稳定使用 AI 的起点，是把项目目标、约束和协作方式写清楚。CLAUDE.md 应当简洁、可维护，并与确定性校验各司其职。">
+  <meta name="twitter:image" content="https://yuanzhen84.github.io/og-cover.jpg?v=9ee4f73c">
+  <link rel="alternate" type="application/rss+xml" title="朕有话说 · RSS" href="/rss.xml">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png">
+  <link rel="stylesheet" href="/style.css?v=aef62193">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"为什么团队应该从 CLAUDE.md 开始","description":"团队稳定使用 AI 的起点，是把项目目标、约束和协作方式写清楚。CLAUDE.md 应当简洁、可维护，并与确定性校验各司其职。","datePublished":"2026-10-09","inLanguage":"zh-CN","mainEntityOfPage":"https://yuanzhen84.github.io/articles/2e7eca7a746ab8ae/","author":{"@type":"Person","name":"朕有话说"},"publisher":{"@type":"Organization","name":"朕有话说"}}</script>
+</head>
+<body class="story-version version-flight">
+  <script>try{if(localStorage.getItem('zhen-reading')==='light')document.body.classList.add('light');var fs=localStorage.getItem('zhen-font-size');if(fs)document.body.dataset.fontSize=fs;}catch{}</script>
+  <div class="progress"></div>
+  <header>
+  <a class="brand" href="/">
+    <span class="brand-seal-wrap">
+      <picture>
+        <source srcset="/brand-emblem.webp?v=58c306db" type="image/webp">
+        <img class="seal-art" src="/brand-emblem.png?v=58c306db" alt="盘龙环绕朕字徽章" width="52" height="52" decoding="async">
+      </picture>
+    </span>
+    <span>朕有话说<small>ZHEN · AI OBSERVATORY</small></span>
+  </a>
+  <nav aria-label="主导航"><a href="/" class="">观测站</a><a href="/knowledge-map/" class="">知识星图</a><a href="/ai/" class="">情报</a><a href="/#articles" class="active">观点</a></nav>
+  <button class="header-companions" type="button" data-issue-count="66" aria-label="狸花妈妈与三花小猫，点击查看观测站签语" title="狸花妈妈与三花小猫">
+    <span class="living-art-box header-cats-box">
+      <picture class="living-art-fallback">
+        <source srcset="/cats-family.webp?v=94b9d587" type="image/webp">
+        <img src="/cats-family.png?v=94b9d587" alt="依偎在一起的狸花妈妈和三花小猫" width="88" height="58" decoding="async">
+      </picture>
+      <canvas class="living-art-canvas" data-living-art="cats" data-src="/cats-family.webp?v=94b9d587" aria-hidden="true"></canvas>
+    </span>
+    <span class="cat-whisper" aria-live="polite">已持续收录 66 期 AI 情报 · 喵</span>
+  </button>
+  <div class="header-tools">
+    <button class="theme-toggle header-theme" type="button" aria-label="切换为浅色阅读" title="切换为浅色阅读">☼</button>
+    <button class="search" type="button" aria-label="搜索内容">⌕ 搜索 <kbd>⌘ K</kbd></button>
+  </div>
+</header>
+  <main><section class="reading-head">
+  <div class="breadcrumb"><a href="/">观测站</a> / <a href="/#articles">观点文章</a></div>
+  <div class="eyebrow">ZHEN / READING</div>
+  <h1>为什么团队应该从 CLAUDE.md 开始</h1>
+  <p class="lead">团队稳定使用 AI 的起点，是把项目目标、约束和协作方式写清楚。CLAUDE.md 应当简洁、可维护，并与确定性校验各司其职。</p>
+  <div class="card-pills" style="margin-top:14px"><a class="concept-chip" href="/knowledge-map/?concept=%E6%9D%83%E9%99%90%E4%B8%8E%E6%8E%88%E6%9D%83">#权限与授权</a><a class="concept-chip" href="/knowledge-map/?concept=%E4%B8%8A%E4%B8%8B%E6%96%87%E6%B2%BB%E7%90%86">#上下文治理</a><a class="concept-chip" href="/knowledge-map/?concept=%E5%B7%A5%E5%85%B7%E5%8D%8F%E8%AE%AE">#工具协议</a><a class="concept-chip" href="/knowledge-map/?concept=%E4%BA%A4%E4%BB%98%E5%A4%8D%E7%94%A8">#交付复用</a></div>
+  <div class="reading-meta">
+    <span>2026-10-09 · 19 分钟阅读</span>
+    
+    <div class="reading-tools">
+      <button class="tool-btn quote-card-btn" type="button" data-quote-card data-quote-title="为什么团队应该从 CLAUDE.md 开始" data-quote-text="团队稳定使用 AI 的起点，是把项目目标、约束和协作方式写清楚。CLAUDE.md 应当简洁、可维护，并与确定性校验各司其职。" data-quote-meta="2026-10-09 · 19 分钟阅读" data-quote-date="2026-10-09" data-quote-url="/articles/2e7eca7a746ab8ae/" data-quote-tags="权限与授权|上下文治理|工具协议">✦ 金句卡</button>
+      <button id="toggle-font" class="tool-btn" type="button">字号: 中</button>
+      <button id="toggle-zen" class="tool-btn" type="button" aria-pressed="false">聚焦阅读</button>
+      <button class="theme-toggle" type="button">☼ 浅色阅读</button>
+    </div>
+  </div>
+</section>
+<div class="reading-layout">
+  <aside class="toc">
+    <div class="eyebrow">目录 / CONTENTS</div>
+    <a href="#article-1">为什么说 CLAUDE.md 是 Claude Code 的杠杆点</a><a href="#article-2">很多人把 CLAUDE.md 用错了</a><a href="#article-3">什么内容应该写进去，什么不应该</a><a href="#article-4">WHAT / WHY / HOW，为什么是一个好框架</a><a href="#article-5">我的 60 行取舍：让顶层上下文尽量收敛</a><a href="#article-6">Progressive Disclosure：别把所有东西塞进一个文件</a><a href="#article-7">团队最容易犯的几个错误</a><a href="#article-8">一个生产级 CLAUDE.md，应该长什么样</a><a href="#article-9">如何在团队里长期维护 CLAUDE.md</a><a href="#article-10">CLAUDE.md 只是起点：区分指令、设置与自动记忆</a><a href="#article-11">读完这一篇，你应该得到什么</a><a href="#article-12">配置参考</a><a href="#article-13">延伸阅读</a>
+    <div id="toc-remaining" class="toc-remaining"></div>
+  </aside>
+  <article>
+    <details class="mobile-toc"><summary>目录 / CONTENTS（13 节）</summary><nav aria-label="文章目录"><a href="#article-1">为什么说 CLAUDE.md 是 Claude Code 的杠杆点</a><a href="#article-2">很多人把 CLAUDE.md 用错了</a><a href="#article-3">什么内容应该写进去，什么不应该</a><a href="#article-4">WHAT / WHY / HOW，为什么是一个好框架</a><a href="#article-5">我的 60 行取舍：让顶层上下文尽量收敛</a><a href="#article-6">Progressive Disclosure：别把所有东西塞进一个文件</a><a href="#article-7">团队最容易犯的几个错误</a><a href="#article-8">一个生产级 CLAUDE.md，应该长什么样</a><a href="#article-9">如何在团队里长期维护 CLAUDE.md</a><a href="#article-10">CLAUDE.md 只是起点：区分指令、设置与自动记忆</a><a href="#article-11">读完这一篇，你应该得到什么</a><a href="#article-12">配置参考</a><a href="#article-13">延伸阅读</a></nav></details>
+    <div class="reader-note">个人文章与实践记录</div>
+    <div class="prose"><blockquote>
+<p>初稿写于 2026 年 4 月；2026 年 10 月核查并更新配置与记忆说明。方法论是我的实践判断，具体配置以官方文档为准。</p>
+</blockquote>
+<p>在团队里认真使用 AI 编码工具之后，我越来越意识到一件事：</p>
+<p>Claude Code 真正难的，从来不是“会不会用”，而是<strong>怎么稳定地用、长期地用、团队化地用。</strong></p>
+<p>一个人偶尔把 Claude Code 当成助手，问题不大。<br />今天问一个问题，明天改一段代码，后天让它帮忙整理一份文档，这些都很自然。</p>
+<p>但只要你开始认真思考下面这些问题：</p>
+<ul>
+<li>为什么有时候它表现很好，有时候又很飘</li>
+<li>为什么有的任务它能快速进入状态，有的任务却总像在猜</li>
+<li>为什么同样一个项目，过几天再开一个新会话，就好像又得从头解释一遍</li>
+<li>为什么个人觉得它很好用，但一旦想带到团队里，事情就马上变复杂</li>
+</ul>
+<p>你就会发现，真正的问题并不在“模型聪不聪明”，而在：</p>
+<blockquote>
+<p><strong>它有没有足够稳定、足够高质量、足够长期有效的上下文。</strong></p>
+</blockquote>
+<p>而这，就是 CLAUDE.md 要解决的事。</p>
+<p>很多人第一次听到 CLAUDE.md，会把它理解成：</p>
+<ul>
+<li>给 Claude 看的说明书</li>
+<li>一个项目备注文件</li>
+<li>一份高级 prompt</li>
+<li>一点团队约定的文字记录</li>
+</ul>
+<p>这些说法都沾边，但又都差了一点。</p>
+<p>如果只把它理解成“提示词文件”，你会低估它。<br />如果把它写成“什么都往里塞的总说明书”，你又会把它用坏。</p>
+<p>我越来越倾向于把 CLAUDE.md 理解成下面这句话：</p>
+<blockquote>
+<p><strong>它不是一个附属文件，而是团队把工程上下文、工作方式和协作原则显式交给 AI 的入口。</strong></p>
+</blockquote>
+<p>从这个意义上说，团队想把 Claude Code 真正用起来，最应该先认真做的事，不是研究 prompt 技巧，不是先追 Hooks，也不是一开始就上 MCP、Multi-Agent，而是先把 CLAUDE.md 想明白、写明白、维护明白。</p>
+<p>因为它本质上解决的是一个更底层的问题：</p>
+<p><strong>如何让 AI 在一个真实项目里，不是“偶尔帮一下忙”，而是持续在正确方向上工作。</strong></p>
+<hr />
+<h2 id="article-1">为什么说 CLAUDE.md 是 Claude Code 的杠杆点</h2>
+<p>大模型有一个非常重要、但又经常被低估的特点：</p>
+<p><strong>模型的会话上下文，不等于团队所需的完整、可靠的长期项目知识。</strong></p>
+<p>更准确地说，它当然可以在一个会话窗口里记住很多东西，<br />产品可以借助持久化指令和自动记忆跨会话携带信息，但不会自动完整理解所有项目决策。项目规范仍需要明确组织、维护和检查。</p>
+<p>这件事一旦想明白，很多现象你就都能解释了：</p>
+<ul>
+<li>为什么新会话一开，总得重新讲背景</li>
+<li>为什么同一个任务，不同说法会有明显差异</li>
+<li>为什么没有清晰上下文时，它特别容易“看起来懂了，其实没真正懂”</li>
+<li>为什么越复杂的项目，越不能只靠临场对话去驱动</li>
+</ul>
+<p>这就是 CLAUDE.md 的第一个价值：</p>
+<h3>1. 它让项目有了一个稳定上下文入口</h3>
+<p>你不能指望每次都靠人在聊天框里重新讲完整个项目。<br />那样不仅成本高，而且非常不稳定。</p>
+<p>Claude Code 真正用得越深，你越会意识到一件事：</p>
+<blockquote>
+<p><strong>上下文不是“补充信息”，上下文本身就是生产力。</strong></p>
+</blockquote>
+<p>而 CLAUDE.md，正是把这部分生产力稳定化的入口。</p>
+<hr />
+<h3>2. 它让团队协作方式第一次被显式交给 AI</h3>
+<p>在没有 Claude Code 之前，很多团队规范其实是隐性的。</p>
+<p>比如：</p>
+<ul>
+<li>新人通常怎么进入项目</li>
+<li>写代码时哪些原则默认不能碰</li>
+<li>哪些目录最关键</li>
+<li>哪些约定是强约束，哪些只是习惯</li>
+<li>改代码前应该先做什么，改完之后又应该验证什么</li>
+</ul>
+<p>这些东西过去也很重要，<br />但很多时候，它们只是藏在：</p>
+<ul>
+<li>老同事经验里</li>
+<li>文档碎片里</li>
+<li>口头传承里</li>
+<li>习惯动作里</li>
+</ul>
+<p>而一旦 Claude Code 进入团队工作流，这些原本隐性的东西就必须开始外显。</p>
+<p>因为 AI 不会自动吸收“默契”。</p>
+<p>你不说清楚，它就只能猜。<br />你不写下来，它就只能从局部上下文里自己归纳。<br />而一旦项目复杂起来，这种“让它自己猜”的成本会非常高。</p>
+<p>所以从团队视角看，CLAUDE.md 不是简单地“给 AI 看一份说明”，而是第一次逼着团队认真回答一个问题：</p>
+<blockquote>
+<p><strong>我们到底希望一个新加入协作的人，怎样理解这个项目、怎样工作、怎样做判断？</strong></p>
+</blockquote>
+<p>只不过这个“新加入协作的人”，现在不只是新人，也包括 AI。</p>
+<hr />
+<h3>3. 它会放大高质量工程认知</h3>
+<p>这一点是我越来越有感触的地方。</p>
+<p>很多人会把 CLAUDE.md 写成：</p>
+<ul>
+<li>指令清单</li>
+<li>命令列表</li>
+<li>一堆零散规范</li>
+<li>各种提醒的堆叠</li>
+</ul>
+<p>这种写法通常不会特别好。</p>
+<p>因为好的 CLAUDE.md，并不是把一切内容塞进去，而是把真正重要的工程认知提炼出来。</p>
+<p>也就是说，它不是在考验你会不会“写提示词”，而是在考验你：</p>
+<ul>
+<li>你到底有没有想清楚这个项目的核心目标</li>
+<li>你是否知道哪些上下文是真正长期重要的</li>
+<li>你是否知道一个协作者最先该知道什么</li>
+<li>你是否能把业务理解和工程方法变成高信噪比的表达</li>
+</ul>
+<p>从这个角度看，CLAUDE.md 其实是一面镜子。</p>
+<p>写得好的团队，往往本来就具备：</p>
+<ul>
+<li>更清晰的项目认知</li>
+<li>更成熟的工程判断</li>
+<li>更稳定的协作方式</li>
+</ul>
+<p>而写不好的团队，问题通常也不在“提示词技巧差”，而在于：</p>
+<blockquote>
+<p><strong>很多事情本来就没真正想明白。</strong></p>
+</blockquote>
+<p>所以它为什么是杠杆点？
+因为它会把团队原本模糊、分散、隐性存在的工程认知，第一次逼到台面上来。</p>
+<p>这既是挑战，也是机会。</p>
+<hr />
+<h2 id="article-2">很多人把 CLAUDE.md 用错了</h2>
+<p>CLAUDE.md 重要，不代表它天然就会被写好。</p>
+<p>恰恰相反，我觉得它是 Claude Code 使用中最容易被高估、也最容易被用坏的部分之一。</p>
+<p>最常见的误区，大概有下面几种。</p>
+<hr />
+<h3>误区 1：把它写成一个“什么都往里放的总说明书”</h3>
+<p>很多人一开始很认真：</p>
+<ul>
+<li>想把项目讲清楚</li>
+<li>想把规范讲清楚</li>
+<li>想把命令讲清楚</li>
+<li>想把注意事项讲清楚</li>
+</ul>
+<p>结果最后写出来的是一个越来越长、越来越杂、越来越像项目大杂烩的文件。</p>
+<p>表面上看，这种文件信息很全；<br />但真正的问题在于：</p>
+<p><strong>信息越多，不等于越有效。</strong></p>
+<p>Claude Code 并不会因为你写了更多内容，就自动理解得更好。<br />相反，如果文件里混入太多：</p>
+<ul>
+<li>局部场景信息</li>
+<li>短期任务信息</li>
+<li>很少用到的细节</li>
+<li>与大多数任务关系不大的说明</li>
+</ul>
+<p>那它真正有价值的内容，反而会被淹没。</p>
+<p>这也是为什么，我越来越认同一个很朴素的原则：</p>
+<blockquote>
+<p><strong>CLAUDE.md 不是越全越好，而是越“高信噪比”越好。</strong></p>
+</blockquote>
+<hr />
+<h3>误区 2：把它写成一份“高级 prompt”</h3>
+<p>还有一种常见写法，是把 CLAUDE.md 当作长期 prompt 去堆规则。</p>
+<p>比如：</p>
+<ul>
+<li>一定要这样说</li>
+<li>一定不要那样做</li>
+<li>遇到什么情况必须怎么回答</li>
+<li>所有风格偏好都往里塞</li>
+<li>各种流程要求全部写进去</li>
+</ul>
+<p>这种做法的问题在于，它很容易把 CLAUDE.md 变成一个“长期提示词堆栈”。</p>
+<p>短期看，似乎有点效果；<br />长期看，却会出现两个问题：</p>
+<h3>第一，真正重要的内容被稀释</h3>
+<p>长期有效的项目上下文，会和大量风格性、局部性、小技巧类指令混在一起。</p>
+<h3>第二，文件越来越难维护</h3>
+<p>因为很多内容本来就不该放在顶层长期上下文里。<br />一旦都塞进来，后面就只能不断补丁式增长。</p>
+<p>最后，CLAUDE.md 会变成一个团队里没人愿意认真维护、但每个人又都觉得它很重要的文件。</p>
+<p>这是非常典型的失控方式。</p>
+<hr />
+<h3>误区 3：把代码规范、格式要求、工具职责都交给 AI 主观执行</h3>
+<p>这是另一个特别常见的问题。</p>
+<p>有些团队会把很多内容写进 CLAUDE.md，比如：</p>
+<ul>
+<li>代码风格</li>
+<li>格式规则</li>
+<li>lint 规则</li>
+<li>测试覆盖率要求</li>
+<li>提交信息格式</li>
+</ul>
+<p>这些内容不是不能提，但关键在于：</p>
+<blockquote>
+<p><strong>不要把应该由确定性工具负责的事情，全部推给 AI 主观执行。</strong></p>
+</blockquote>
+<p>因为 AI 再强，它也不是最佳的格式检查器，不是最稳定的 linter，也不是最可靠的测试守门工具。</p>
+<p>所以更成熟的做法应该是：</p>
+<ul>
+<li>CLAUDE.md 负责告诉 AI 项目是什么、为什么这样做、工作方式是什么</li>
+<li>lint / formatter / test / CI 负责具体的确定性校验</li>
+<li>Hooks 再把这些确定性工具和 Claude Code 工作流接起来</li>
+</ul>
+<p>这才是更合理的分工。</p>
+<p>CLAUDE.md 很重要，<br />但它不是万能入口。<br />你不能把所有工程问题都往它身上压。</p>
+<hr />
+<h2 id="article-3">什么内容应该写进去，什么不应该</h2>
+<p>如果你想把 CLAUDE.md 真正写好，我觉得最重要的，不是先问“格式”，而是先问：</p>
+<blockquote>
+<p><strong>哪些信息，是这个项目里几乎所有任务都会反复需要的？</strong></p>
+</blockquote>
+<p>只有想清楚这个问题，CLAUDE.md 才会开始变得靠谱。</p>
+<p>我比较推荐把内容分成三层来理解。</p>
+<hr />
+<h3>第一层：项目是什么</h3>
+<p>这部分最重要，也最基础。</p>
+<p>它回答的是：</p>
+<ul>
+<li>这个项目到底是干什么的</li>
+<li>核心目标是什么</li>
+<li>技术栈是什么</li>
+<li>主要目录和模块怎么理解</li>
+<li>关键组件分别承担什么职责</li>
+</ul>
+<p>这部分内容的价值在于，它能让 Claude Code 迅速建立一个“项目地图”。</p>
+<p>不是所有细节都要写进去，<br />但至少要让它知道：</p>
+<ul>
+<li>这个项目的核心是什么</li>
+<li>应该先去哪里看</li>
+<li>哪些模块最关键</li>
+</ul>
+<p>如果这一层没写好，后面很多任务它都会显得像在摸黑。</p>
+<hr />
+<h3>第二层：为什么要这样做</h3>
+<p>这是很多团队最容易忽略、但其实很重要的一层。</p>
+<p>很多文档都喜欢写“怎么做”，但不太写“为什么这样做”。</p>
+<p>对人来说，很多时候还可以靠经验补上；<br />但对 AI 来说，如果你只告诉它规则，却不告诉它规则背后的原因，它的判断会变得很机械。</p>
+<p>比如：</p>
+<ul>
+<li>为什么某个目录不能随便改</li>
+<li>为什么某类接口必须保持兼容</li>
+<li>为什么这个项目特别强调测试</li>
+<li>为什么某些约定不能轻易突破</li>
+</ul>
+<p>这些“为什么”，会显著提升 AI 在复杂场景里的稳定性。</p>
+<p>因为它不再只是执行指令，而是更容易理解：</p>
+<p><strong>什么是底层约束。</strong></p>
+<hr />
+<h3>第三层：应该怎样工作</h3>
+<p>这部分回答的是：</p>
+<ul>
+<li>开始任务前应该做什么</li>
+<li>修改代码时需要注意什么</li>
+<li>完成后应该怎么验证</li>
+<li>遇到不确定情况时优先怎么处理</li>
+</ul>
+<p>这一层不是让你把所有流程都写成 SOP，<br />而是把团队里最稳定、最核心、最需要被持续遵守的工作方式写下来。</p>
+<p>也就是说，这一层更接近：</p>
+<ul>
+<li>协作原则</li>
+<li>工作习惯</li>
+<li>工程护栏</li>
+</ul>
+<p>而不是“所有可能操作的完整手册”。</p>
+<hr />
+<h2 id="article-4">WHAT / WHY / HOW，为什么是一个好框架</h2>
+<p>如果让我给一个最值得长期坚持的结构，我还是会推荐用：</p>
+<ul>
+<li><strong>WHAT</strong></li>
+<li><strong>WHY</strong></li>
+<li><strong>HOW</strong></li>
+</ul>
+<p>不是因为它多高级，而是因为它刚好对应了一个协作者最需要知道的三件事。</p>
+<h3>WHAT：这个项目是什么</h3>
+<p>让它先知道自己面对的对象。</p>
+<h3>WHY：这个项目为什么这样设计</h3>
+<p>让它理解约束、目标和权衡。</p>
+<h3>HOW：在这里应该怎样工作</h3>
+<p>让它知道行动方式，而不是临场瞎猜。</p>
+<p>你会发现，这个结构很像你带一个新人加入项目时，最合理的介绍顺序。</p>
+<p>这也是它好用的原因。</p>
+<p>因为本质上，Claude Code 也是一个协作者。<br />只不过，它不是人类同事，而是一个需要高质量上下文才能稳定发挥的 AI 协作者。</p>
+<hr />
+<h2 id="article-5">我的 60 行取舍：让顶层上下文尽量收敛</h2>
+<p>我现在越来越认同一个判断：</p>
+<p><strong>真正高质量的 CLAUDE.md，通常不会太长。</strong></p>
+<p>60 行是我用于约束顶层信息的经验目标，不是产品限制。重点是保留高频约束，并把局部细节放到合适的位置。</p>
+<p>很多人第一次写时，会觉得：</p>
+<ul>
+<li>这个也重要</li>
+<li>那个也想补充</li>
+<li>这个不写怕 Claude 不知道</li>
+<li>那个不写怕它做错</li>
+</ul>
+<p>最后写着写着，文件就会不断膨胀。</p>
+<p>但问题是，顶层上下文一旦过长，后续每次使用它的成本都会上升。<br />更糟的是，你很难再分辨：</p>
+<ul>
+<li>哪些是长期核心信息</li>
+<li>哪些只是临时场景信息</li>
+</ul>
+<p>所以“60 行原则”真正想表达的，不是死卡数字，而是一种约束：</p>
+<blockquote>
+<p><strong>你必须有能力把最重要的信息压缩出来。</strong></p>
+</blockquote>
+<p>这件事其实很考验人。</p>
+<p>因为它背后不是写作技巧，而是认知取舍能力。<br />你得真的知道：</p>
+<ul>
+<li>什么值得长期保留</li>
+<li>什么应该下沉到别的文件</li>
+<li>什么只是短期任务说明</li>
+<li>什么不应该出现在顶层上下文里</li>
+</ul>
+<p>越短越难，正是因为它逼着你把真正重要的东西想清楚。</p>
+<hr />
+<h2 id="article-6">Progressive Disclosure：别把所有东西塞进一个文件</h2>
+<p>如果说 60 行原则解决的是“顶层要收敛”，那么 Progressive Disclosure 解决的就是另一个问题：</p>
+<blockquote>
+<p><strong>收不进去的内容应该怎么办？</strong></p>
+</blockquote>
+<p>答案不是继续塞。</p>
+<p>而是把上下文分层。</p>
+<p>也就是说：</p>
+<ul>
+<li>顶层 CLAUDE.md 只保留高频、长期、全局重要的信息</li>
+<li>更具体的内容，拆到子文档里</li>
+<li>需要时再让 Claude 去读</li>
+</ul>
+<p>这就是 Progressive Disclosure 的意义。</p>
+<p>它的核心不是“少写”，而是：</p>
+<p><strong>把正确的信息，放到正确的层级。</strong></p>
+<p>比如：</p>
+<ul>
+<li>项目总体目标放顶层</li>
+<li>详细测试策略放专项文档</li>
+<li>数据库约束放架构文档</li>
+<li>某个复杂模块的实现说明放模块说明文件</li>
+</ul>
+<p>这样做的好处非常明显：</p>
+<h3>1. 顶层不失控</h3>
+<p>CLAUDE.md 保持清晰。</p>
+<h3>2. 细节不丢失</h3>
+<p>需要时还能深入。</p>
+<h3>3. 更适合长期维护</h3>
+<p>不同内容可以各自演化，不会所有东西都耦在一个文件里。</p>
+<p>从团队视角看，这一点非常重要。<br />因为它会决定 CLAUDE.md 是成为一个长期高质量的入口，还是很快变成一个没人敢动的大杂烩。</p>
+<hr />
+<h2 id="article-7">团队最容易犯的几个错误</h2>
+<p>如果让我总结几个最典型的团队误区，大概会有这几种。</p>
+<h3>1. 觉得 CLAUDE.md 不重要，随便写一点就行</h3>
+<p>这通常发生在团队还没真正理解它的杠杆作用时。</p>
+<h3>2. 觉得它很重要，于是什么都往里塞</h3>
+<p>这通常发生在团队意识到它重要，但还不知道怎么做收敛时。</p>
+<h3>3. 把它当作提示词垃圾场</h3>
+<p>什么风格偏好、什么一时想到的限制、什么临时提醒，全部扔进去。</p>
+<h3>4. 没有人对它长期负责</h3>
+<p>结果就是：</p>
+<ul>
+<li>每个人都觉得该有</li>
+<li>但没人真的维护</li>
+<li>最后它慢慢失效</li>
+</ul>
+<h3>5. 把所有工程规范都寄托给它</h3>
+<p>这是最容易失衡的一点。<br />CLAUDE.md 可以增强工作稳定性，但不能替代：</p>
+<ul>
+<li>lint</li>
+<li>formatter</li>
+<li>test</li>
+<li>CI</li>
+<li>Hooks</li>
+</ul>
+<p>团队真正成熟的做法，永远是：</p>
+<ul>
+<li>顶层上下文清楚</li>
+<li>工作流护栏明确</li>
+<li>确定性校验工具各司其职</li>
+</ul>
+<p>而不是把一切都写进一个 Markdown 文件，期待 AI 自动帮你维持秩序。</p>
+<hr />
+<h2 id="article-8">一个生产级 CLAUDE.md，应该长什么样</h2>
+<p>如果只用一句话来概括，我觉得生产级 CLAUDE.md 至少应该具备这几个特征：</p>
+<h3>1. 一眼能看懂项目是什么</h3>
+<p>不要让 AI 先猜项目定位。</p>
+<h3>2. 能快速建立项目地图</h3>
+<p>要知道该先看哪里，哪些模块最重要。</p>
+<h3>3. 能理解底层约束</h3>
+<p>不是只知道规则，还知道为什么有这些规则。</p>
+<h3>4. 能知道工作方式</h3>
+<p>它应该知道：</p>
+<ul>
+<li>开始前先做什么</li>
+<li>修改时要注意什么</li>
+<li>完成后如何验证</li>
+</ul>
+<h3>5. 足够短，足够稳，足够长期有效</h3>
+<p>这点最难，也最关键。</p>
+<p>生产级，不等于写得花哨。<br />真正的生产级，是：</p>
+<ul>
+<li>长期有用</li>
+<li>长期可维护</li>
+<li>长期不失真</li>
+</ul>
+<hr />
+<h2 id="article-9">如何在团队里长期维护 CLAUDE.md</h2>
+<p>最后一个问题也很关键：</p>
+<p>即使你第一次写得不错，后面怎么维护？</p>
+<p>这是很多团队都会忽略的。</p>
+<p>我比较建议这样做。</p>
+<h3>第一，明确它是“入口文件”，不是垃圾桶</h3>
+<p>所有人都应该知道：</p>
+<ul>
+<li>这里只放长期重要信息</li>
+<li>临时任务不要塞进来</li>
+<li>细节说明要下沉到子文档</li>
+</ul>
+<h3>第二，明确有人负责质量</h3>
+<p>不一定是一个人永远负责，<br />但至少要有人对它的质量负责。</p>
+<p>否则它迟早会失控。</p>
+<h3>第三，每次重要变化都顺手更新</h3>
+<p>比如：</p>
+<ul>
+<li>项目结构变了</li>
+<li>核心工作流变了</li>
+<li>关键目录职责变了</li>
+<li>协作方式明显调整了</li>
+</ul>
+<p>这时候 CLAUDE.md 应该同步跟上。</p>
+<h3>第四，把它当成团队工程认知的一部分来维护</h3>
+<p>也就是说，它不是一个“给 AI 用的小文件”，而是团队工程方法的一部分。</p>
+<p>一旦你这样看待它，你就不会再用补丁思维去维护它，而会把它纳入真正的工程治理中。</p>
+<hr />
+<h2 id="article-10">CLAUDE.md 只是起点：区分指令、设置与自动记忆</h2>
+<p>截至 2026 年 10 月核查官方文档，CLAUDE.md 与自动记忆是两种互补机制：前者由人维护指令，后者保存跨会话可复用的经验。二者都需要检查，不能代替确定性校验。</p>
+<p>一个常见的项目结构可以这样组织：</p>
+<pre><code class="language-text">your-project/
+├── CLAUDE.md                   # 项目指令
+├── .mcp.json                   # 项目范围的 MCP 服务配置
+└── .claude/
+    ├── settings.json           # 项目设置，例如权限与 Hooks
+    ├── settings.local.json     # 个人本地设置
+    ├── rules/                  # 可拆分的规则
+    ├── skills/
+    │   └── review-pr/
+    │       └── SKILL.md
+    └── agents/                 # 自定义子代理定义
+</code></pre>
+<p>默认自动记忆位于用户目录下的 <code>~/.claude/projects/&lt;project&gt;/memory/</code>，以 <code>MEMORY.md</code> 为索引；它不是项目 <code>.claude/memory.json</code>。实际路径与作用域以版本和配置为准。</p>
+<p>我建议先明确项目指令，再按任务需要扩展设置、规则和技能。顶层文件保持简洁，具体操作的配置以官方说明为准。</p>
+<hr />
+<h2 id="article-11">读完这一篇，你应该得到什么</h2>
+<p>如果这一篇真正讲清楚了，那么读完之后，你应该至少带走下面几个判断。</p>
+<h3>第一，团队想真正用好 Claude Code，起点不是 prompt，而是上下文治理</h3>
+<p>而 CLAUDE.md，就是这个治理入口。</p>
+<h3>第二，CLAUDE.md 的价值，不在于它是个文件，而在于它是 AI 进入项目的长期入口</h3>
+<p>它解决的是稳定性问题，而不是一时技巧问题。</p>
+<h3>第三，写好 CLAUDE.md，本质上是在逼团队把真正重要的工程认知显式化</h3>
+<p>这也是它为什么会成为杠杆点。</p>
+<h3>第四，好的 CLAUDE.md 一定是高信噪比、可维护、长期有效的</h3>
+<p>不是越长越好，也不是越全越好。</p>
+<h3>第五，真正成熟的团队，不会把所有规范都寄托给 AI</h3>
+<p>而是会让：</p>
+<ul>
+<li>CLAUDE.md</li>
+<li>Hooks</li>
+<li>lint</li>
+<li>formatter</li>
+<li>test</li>
+<li>CI</li>
+</ul>
+<p>各自承担自己该承担的职责。</p>
+<h2 id="article-12">配置参考</h2>
+<ul>
+<li><a href="https://code.claude.com/docs/en/memory" rel="noopener noreferrer">Claude Code：项目指令与自动记忆</a></li>
+<li><a href="https://code.claude.com/docs/en/settings" rel="noopener noreferrer">Claude Code：设置</a></li>
+<li><a href="https://code.claude.com/docs/en/mcp" rel="noopener noreferrer">Claude Code：MCP 配置</a></li>
+</ul>
+<h2 id="article-13">延伸阅读</h2>
+<ul>
+<li><a href="/articles/c23306c2e557b10d/" rel="noopener noreferrer">收藏夹吃灰多年后，我用 Obsidian + Claude Code + html-anything 搭了一个 Karpathy 式个人知识库</a></li>
+<li><a href="/articles/aa304abef646ca42/" rel="noopener noreferrer">导读：为什么现在必须认真学习 Claude Code</a></li>
+</ul>
+</div>
+    <div class="ai-share-bar">
+    <span>研究工具 · 快速引用或带入 AI 深入讨论</span>
+    <div class="ai-share-actions">
+      <button id="copy-citation" class="tool-btn" type="button">复制 Markdown 引用</button>
+      <button id="copy-ai-context" class="tool-btn" type="button">✦ 复制给 AI 追问</button>
+    </div>
+  </div>
+    
+    <section class="related-box">
+        <h3>被后续内容引用与回应（双向反链 · 2）</h3>
+        <div class="related-list"><a class="related-item" href="/articles/c23306c2e557b10d/">
+          <small>观点长文 · 2026-10-09</small>
+          <strong>收藏夹吃灰多年后，我用 Obsidian + Claude Code + html-anything 搭了一个 Karpathy 式个人知识库 ↗</strong>
+        </a><a class="related-item" href="/articles/aa304abef646ca42/">
+          <small>观点长文 · 2026-10-09</small>
+          <strong>导读：为什么现在必须认真学习 Claude Code ↗</strong>
+        </a></div>
+      </section>
+    <section class="related-box">
+        <h3>相关阅读与延伸讨论</h3>
+        <div class="related-list"><a class="related-item" href="/articles/c23306c2e557b10d/">
+          <small>被此文引用 · 2026-10-09</small>
+          <strong>收藏夹吃灰多年后，我用 Obsidian + Claude Code + html-anything 搭了一个 Karpathy 式个人知识库 ↗</strong>
+        </a><a class="related-item" href="/articles/aa304abef646ca42/">
+          <small>被此文引用 · 2026-10-09</small>
+          <strong>导读：为什么现在必须认真学习 Claude Code ↗</strong>
+        </a><a class="related-item" href="/ai/daily/2026-12-27/">
+          <small>相关讨论 · 上下文治理 / 工具协议 · 2026-12-27</small>
+          <strong>2026-12-27｜日报｜屏幕上只多了一个换行，交给下游的文件还一样吗？ ↗</strong>
+        </a></div>
+      </section>
+    <div class="issue-end">
+      <a href="/ai/">浏览全部情报 ↗</a>
+      <a href="/knowledge-map/">在知识星图中探索 ↗</a>
+      <a href="/#articles">阅读观点文章 ↗</a>
+    </div>
+  </article>
+</div></main>
+  <footer class="family-footer">
+  <div class="footer-copy">
+    <span>© 2026 朕有话说 · 观前沿，积所学，言所思。</span>
+    <div class="footer-links">
+      <a href="/ai/">AI 情报归档 ↗</a>
+      <a href="/topics/">主题与概念 ↗</a>
+      <a href="/knowledge-map/">知识星图 2.0 ↗</a>
+      <a href="/rss.xml">RSS 订阅 ↗</a>
+    </div>
+  </div>
+  <div class="living-art-box footer-scene-box">
+    <picture class="living-art-fallback">
+      <source srcset="/mother-cats-footer.webp?v=991c6886" type="image/webp">
+      <img class="footer-family-scene" src="/mother-cats-footer.png?v=991c6886" alt="妈妈坐在长凳上，轻抚狸花妈妈，三花小猫依偎在身旁" width="320" height="214" loading="lazy" decoding="async">
+    </picture>
+    <canvas class="living-art-canvas footer-family-canvas" data-living-art="footer" data-lazy="true" data-src="/mother-cats-footer.webp?v=991c6886" aria-hidden="true"></canvas>
+  </div>
+</footer>
+  <div id="hover-preview" role="tooltip" aria-hidden="true"></div>
+  <dialog id="search-dialog" aria-label="全站命令与全文搜索">
+    <div class="search-head">
+      <span id="search-meta" class="search-meta">全文搜索文章、主题或期刊 · 输入 &gt; 执行快捷命令</span>
+      <button id="close-search" type="button" aria-label="关闭搜索">关闭 ×</button>
+    </div>
+    <input id="search-input" type="search" aria-label="搜索关键词或命令" placeholder="输入关键词全文检索，或输入 > 查看快捷命令…">
+    <div class="search-shortcuts" aria-label="快捷入口">
+      <button type="button" data-search-preset=">">&gt; 快捷命令</button>
+      <button type="button" data-search-preset="数据语义">#数据语义</button>
+      <button type="button" data-search-preset="权限与授权">#权限与授权</button>
+      <button type="button" data-search-preset="交付复用">#交付复用</button>
+      <button type="button" data-search-preset="Claude Code">Claude Code</button>
+    </div>
+    <div id="search-results"></div>
+  </dialog>
+  <dialog id="quote-poster-dialog" class="poster-dialog" aria-label="导出玄黑哑金金句海报">
+    <div class="poster-head">
+      <div>
+        <span class="eyebrow">ZHEN QUOTE POSTER</span>
+        <strong class="poster-head-title">玄黑哑金金句海报</strong>
+      </div>
+      <button id="close-poster" type="button" aria-label="关闭海报弹窗">关闭 ×</button>
+    </div>
+    <div class="poster-body">
+      <div class="poster-preview-wrap">
+        <canvas id="quote-poster-canvas" width="1080" height="1440"></canvas>
+      </div>
+      <div class="poster-controls">
+        <label class="poster-field">
+          <span>金句正文（支持先划选文中段落再点击生成，或直接编辑）</span>
+          <textarea id="poster-quote-input" rows="4" maxlength="220"></textarea>
+        </label>
+        <div class="poster-theme-row" role="group" aria-label="海报版式切换">
+          <button type="button" class="tool-btn is-active" data-poster-theme="dark">玄黑哑金</button>
+          <button type="button" class="tool-btn" data-poster-theme="light">宣纸古籍</button>
+        </div>
+        <div class="poster-actions">
+          <button type="button" class="primary" id="poster-download">下载高清 PNG <span>↓</span></button>
+          <button type="button" class="tool-btn" id="poster-copy">复制图片</button>
+        </div>
+        <div class="poster-status" id="poster-status" aria-live="polite">1080 × 1440 高清竖版海报 · 纯本地零延迟生成</div>
+      </div>
+    </div>
+  </dialog>
+  <script src="/site.js?v=589c6a95" defer></script>
+  <script src="/living-art.js?v=b70c1dac" defer></script>
+</body>
+</html>

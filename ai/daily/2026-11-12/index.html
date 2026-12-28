@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>2026-11-12｜日报｜何时把业务决策交给模型路由？ · 朕有话说</title>
+  <meta name="description" content="今日最值得关注的变化：Google 推出了专门用于 AI 决策的 Gemini Decisions API。 它不再要求大模型逐字生成判断结果，而是通过一次推理完成大量候选项评分。">
+  <link rel="canonical" href="https://yuanzhen84.github.io/ai/daily/2026-11-12/">
+  <meta property="og:site_name" content="朕有话说">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="2026-11-12｜日报｜何时把业务决策交给模型路由？ · 朕有话说">
+  <meta property="og:description" content="今日最值得关注的变化：Google 推出了专门用于 AI 决策的 Gemini Decisions API。 它不再要求大模型逐字生成判断结果，而是通过一次推理完成大量候选项评分。">
+  <meta property="og:url" content="https://yuanzhen84.github.io/ai/daily/2026-11-12/">
+  <meta property="og:image" content="https://yuanzhen84.github.io/og-cover.jpg?v=9ee4f73c">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2026-11-12｜日报｜何时把业务决策交给模型路由？ · 朕有话说">
+  <meta name="twitter:description" content="今日最值得关注的变化：Google 推出了专门用于 AI 决策的 Gemini Decisions API。 它不再要求大模型逐字生成判断结果，而是通过一次推理完成大量候选项评分。">
+  <meta name="twitter:image" content="https://yuanzhen84.github.io/og-cover.jpg?v=9ee4f73c">
+  <link rel="alternate" type="application/rss+xml" title="朕有话说 · RSS" href="/rss.xml">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png">
+  <link rel="stylesheet" href="/style.css?v=aef62193">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"2026-11-12｜日报｜何时把业务决策交给模型路由？","description":"今日最值得关注的变化：Google 推出了专门用于 AI 决策的 Gemini Decisions API。 它不再要求大模型逐字生成判断结果，而是通过一次推理完成大量候选项评分。","datePublished":"2026-11-12","inLanguage":"zh-CN","mainEntityOfPage":"https://yuanzhen84.github.io/ai/daily/2026-11-12/","author":{"@type":"Person","name":"朕有话说"},"publisher":{"@type":"Organization","name":"朕有话说"}}</script>
+</head>
+<body class="story-version version-flight">
+  <script>try{if(localStorage.getItem('zhen-reading')==='light')document.body.classList.add('light');var fs=localStorage.getItem('zhen-font-size');if(fs)document.body.dataset.fontSize=fs;}catch{}</script>
+  <div class="progress"></div>
+  <header>
+  <a class="brand" href="/">
+    <span class="brand-seal-wrap">
+      <picture>
+        <source srcset="/brand-emblem.webp?v=58c306db" type="image/webp">
+        <img class="seal-art" src="/brand-emblem.png?v=58c306db" alt="盘龙环绕朕字徽章" width="52" height="52" decoding="async">
+      </picture>
+    </span>
+    <span>朕有话说<small>ZHEN · AI OBSERVATORY</small></span>
+  </a>
+  <nav aria-label="主导航"><a href="/" class="">观测站</a><a href="/knowledge-map/" class="">知识星图</a><a href="/ai/" class="active">情报</a><a href="/#articles" class="">观点</a></nav>
+  <button class="header-companions" type="button" data-issue-count="66" aria-label="狸花妈妈与三花小猫，点击查看观测站签语" title="狸花妈妈与三花小猫">
+    <span class="living-art-box header-cats-box">
+      <picture class="living-art-fallback">
+        <source srcset="/cats-family.webp?v=94b9d587" type="image/webp">
+        <img src="/cats-family.png?v=94b9d587" alt="依偎在一起的狸花妈妈和三花小猫" width="88" height="58" decoding="async">
+      </picture>
+      <canvas class="living-art-canvas" data-living-art="cats" data-src="/cats-family.webp?v=94b9d587" aria-hidden="true"></canvas>
+    </span>
+    <span class="cat-whisper" aria-live="polite">已持续收录 66 期 AI 情报 · 喵</span>
+  </button>
+  <div class="header-tools">
+    <button class="theme-toggle header-theme" type="button" aria-label="切换为浅色阅读" title="切换为浅色阅读">☼</button>
+    <button class="search" type="button" aria-label="搜索内容">⌕ 搜索 <kbd>⌘ K</kbd></button>
+  </div>
+</header>
+  <main><section class="reading-head">
+  <div class="breadcrumb"><a href="/">观测站</a> / <a href="/ai/">AI 情报</a></div>
+  <div class="eyebrow">ZHEN / READING</div>
+  <h1>2026-11-12｜日报｜何时把业务决策交给模型路由？</h1>
+  
+  <div class="card-pills" style="margin-top:14px"><a class="concept-chip" href="/knowledge-map/?concept=%E6%9D%83%E9%99%90%E4%B8%8E%E6%8E%88%E6%9D%83">#权限与授权</a><a class="concept-chip" href="/knowledge-map/?concept=%E5%9B%9E%E5%BD%92%E4%B8%8E%E8%AF%84%E6%B5%8B">#回归与评测</a><a class="concept-chip" href="/knowledge-map/?concept=%E4%B8%8A%E4%B8%8B%E6%96%87%E6%B2%BB%E7%90%86">#上下文治理</a><a class="concept-chip" href="/knowledge-map/?concept=%E5%B7%A5%E5%85%B7%E5%8D%8F%E8%AE%AE">#工具协议</a><a class="concept-chip" href="/knowledge-map/?concept=%E4%BA%A4%E4%BB%98%E5%A4%8D%E7%94%A8">#交付复用</a></div>
+  <div class="reading-meta">
+    <span>2026-11-12 · 每日简报</span>
+    
+    <div class="reading-tools">
+      <button class="tool-btn quote-card-btn" type="button" data-quote-card data-quote-title="2026-11-12｜日报｜何时把业务决策交给模型路由？" data-quote-text="今日最值得关注的变化：Google 推出了专门用于 AI 决策的 Gemini Decisions API。 它不再要求大模型逐字生成判断结果，而是通过一次推理完成大量候选项评分。" data-quote-meta="2026-11-12 · 每日简报" data-quote-date="2026-11-12" data-quote-url="/ai/daily/2026-11-12/" data-quote-tags="权限与授权|回归与评测|上下文治理">✦ 金句卡</button>
+      <button id="toggle-font" class="tool-btn" type="button">字号: 中</button>
+      <button id="toggle-zen" class="tool-btn" type="button" aria-pressed="false">聚焦阅读</button>
+      <button class="theme-toggle" type="button">☼ 浅色阅读</button>
+    </div>
+  </div>
+</section>
+<div class="reading-layout">
+  <aside class="toc">
+    <div class="eyebrow">目录 / CONTENTS</div>
+    <a href="#section-1">本期判断</a><a href="#section-2">证据与分析</a><a href="#section-3">对产品和研发的启示</a><a href="#section-4">后续跟踪</a>
+    <div id="toc-remaining" class="toc-remaining"></div>
+  </aside>
+  <article>
+    <details class="mobile-toc"><summary>目录 / CONTENTS（4 节）</summary><nav aria-label="文章目录"><a href="#section-1">本期判断</a><a href="#section-2">证据与分析</a><a href="#section-3">对产品和研发的启示</a><a href="#section-4">后续跟踪</a></nav></details>
+    <div class="reader-note">来源于已归档的 AI 资讯任务。文中研判与实践建议为 AI 辅助分析，请结合原始来源阅读。</div>
+    <div class="prose"><h2 id="section-1">本期判断</h2>
+<p>第9期 · 北京时间 07:06 · 重点关注 Agent 工程化、模型路由与研发组织能力</p>
+<p><strong>今日最值得关注的变化：Google 推出了专门用于 AI 决策的 Gemini Decisions API。</strong> 它不再要求大模型逐字生成判断结果，而是通过一次推理完成大量候选项评分。这为 Agent 的工具选择、模型路由、权限预检查和上下文筛选提供了一种新的技术路径。</p>
+<p>另一个重要信号是 Google Cloud 发布 Agentic Architect 专业认证，表明企业 Agent 的架构设计、治理和工程交付正在形成更系统化的能力要求。</p>
+<p>今日关注重点</p>
+<p><strong>6 条精选动态</strong></p>
+<p><strong>1 项深度研究</strong></p>
+<p><strong>3 条研发实践建议</strong></p>
+<p>检索以11月11日公开发布的信息为主。部分来源只有发布日期、没有精确时分，不能全部证明处于严格滚动24小时内。</p>
+<h2 id="section-2">证据与分析</h2>
+<h3>一、今日精选6条资讯</h3>
+<h4>01｜Google 发布 Gemini Decisions API：让模型直接做决策，而非生成长文本</h4>
+<p>(今日重点)</p>
+<p>2026年11月11日 · Google 官方 · 模型推理 / Agent 基础设施</p>
+<p><strong>事实摘要：</strong> Google 发布 Gemini Decisions API，基于新模型 <code>gemini-decision-1</code>，支持对文本、图片、音频、视频和 PDF 等输入进行封闭式决策。一次请求最多可评估1,000个独立问题，输入上下文上限为256K Token。</p>
+<p>Google 公布的技术指标包括：</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="资讯表格"><table>
+<thead>
+<tr>
+<th>指标</th>
+<th>官方披露</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>单次请求最大问题数</td>
+<td>1,000</td>
+</tr>
+<tr>
+<td>端到端延迟</td>
+<td>150–250毫秒</td>
+</tr>
+<tr>
+<td>输入价格</td>
+<td>$0.10 / 百万 Token</td>
+</tr>
+<tr>
+<td>输出 Token 计费</td>
+<td>0</td>
+</tr>
+<tr>
+<td>返回形式</td>
+<td>选项概率与置信度</td>
+</tr>
+</tbody></table></div>
+<p>这些属于官方公布的服务指标，实际延迟和决策质量仍需在具体任务中验证。</p>
+<p><strong>技术亮点：</strong> 通过单次前向计算完成候选项评分，避免传统生成式模型逐 Token 输出判断过程。</p>
+<p><strong>应用价值：</strong> 可用于 Agent 工具路由、数据分类、上下文相关性评分、策略预筛选等环节。涉及敏感权限的操作仍应由确定性授权系统最终裁决。</p>
+<p><strong>分析判断：</strong> Agent 架构可能逐步区分“负责复杂推理的大模型”和“负责高频判断的专用模型”，从而改善成本与响应速度。</p>
+<p>原文：<a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/" rel="noopener noreferrer">Google Gemini Decisions API 官方技术介绍</a></p>
+<hr />
+<h4>02｜Google Cloud 发布 Professional Agentic Architect 专业认证</h4>
+<p>2026年11月11日 · Google Cloud 官方 · Agent 工程化 / 人才能力</p>
+<p><strong>事实摘要：</strong> Google Cloud 宣布推出 Professional Agentic Architect 认证，面向设计、构建和部署企业级 Agent 系统的开发者、架构师及工程师。</p>
+<p>认证包括两部分：监考的基础知识考试，以及通过 Google Skills 实验环境进行的实际操作考核。Google 表示，过去四个月已为数千名内部工程师和合作伙伴开展相关培训。</p>
+<p><strong>技术亮点：</strong> 将多步骤、多应用工作流、安全部署与工程实践纳入同一能力评价体系，而不只是考察提示词使用。</p>
+<p><strong>应用价值：</strong> 研发部门可以借鉴其思路，建立 Agent 架构师、Agent 工程师和业务场景专家的分层能力要求。</p>
+<p><strong>分析判断：</strong> Agent 工程能力正在从个人工具经验，发展为可培养、可考核的专业能力体系。</p>
+<p>原文：<a href="https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/professional-agentic-architect/" rel="noopener noreferrer">Google Cloud Agentic Architect 官方公告</a></p>
+<hr />
+<h4>03｜GitHub 扩展 Issue 类型和字段管理，强化研发任务结构化能力</h4>
+<p>2026年11月11日 · GitHub Changelog · 软件研发 / 项目管理</p>
+<p><strong>事实摘要：</strong> GitHub 将自定义 Issue 类型和字段能力正式开放给个人账户拥有的代码仓库。</p>
+<p>开发者可以配置 Bug、Task、Feature 等类型，以及 Priority、Effort、Start date、Target date 等字段。最多可创建25种自定义类型和25个自定义字段，并通过 REST、GraphQL API 和 Webhook 进行自动化管理。</p>
+<p><strong>技术亮点：</strong> 任务元数据可以标准化并通过 API 管理，为自动化任务分派和执行状态跟踪提供基础。</p>
+<p><strong>应用价值：</strong> 可将需求拆分、缺陷管理、Agent 任务执行和验收结果关联起来，为 AI Coding 的实际交付效果分析提供结构化数据。</p>
+<p><strong>分析判断：</strong> 当 Agent 逐渐参与研发任务执行，清晰的任务类型、验收标准和状态信息将比单纯增加 Agent 数量更重要。</p>
+<p>原文：<a href="https://github.blog/changelog/2026-11-11-issue-types-and-fields-are-available-for-personal-accounts/" rel="noopener noreferrer">GitHub 官方更新日志</a></p>
+<hr />
+<h4>04｜Google Labs 推出 Tabletop：通过自然语言生成多人协作工具</h4>
+<p>2026年11月11日 · Google Labs 官方 · AI 应用 / 软件生成</p>
+<p><strong>事实摘要：</strong> Google Labs 推出 Tabletop 实验产品。用户可以上传链接、文件和想法，再通过自然语言生成可交互的多人协作空间，例如旅行计划、投票工具、费用分摊和比赛安排。</p>
+<p>生成后的协作空间可通过邀请链接共享，支持多人实时参与。目前通过美国地区、18岁以上用户的候补名单逐步开放。</p>
+<p><strong>技术亮点：</strong> 将 AI 生成的交互应用与多人实时协作结合，而不只是输出静态网页或一次性回答。</p>
+<p><strong>应用价值：</strong> 对内部管理工具、轻量业务应用和客户自定义 UC 有参考意义。</p>
+<p><strong>分析判断：</strong> 自然语言生成软件正在从个人原型制作，进一步走向可供多人共同使用的应用场景。但生成应用的安全、权限和长期维护能力仍需要验证。</p>
+<p>原文：<a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/" rel="noopener noreferrer">Google Labs Tabletop 官方介绍</a></p>
+<hr />
+<h4>05｜Google Africa Applied AI Lab 公布首批10家企业，覆盖运营商语音 Agent</h4>
+<p>2026年11月11日 · Google Research Africa · AI 商业落地</p>
+<p><strong>事实摘要：</strong> Google 公布首批入选 Africa Applied AI Lab 的10家初创企业，提供模型早期访问、技术辅导及投资支持。</p>
+<p>其中，AethexAI 面向银行、运营商和客服中心提供 AI 语音 Agent；其他项目涉及低成本设备离线 AI、非洲口音语音识别、身份验证以及卫星端计算。</p>
+<p><strong>技术亮点：</strong> 强调模型能力与本地语言、低成本终端、网络条件及行业工作流的结合。</p>
+<p><strong>应用价值：</strong> 对运营商业务尤其值得关注的是多语言语音 Agent、低带宽场景，以及 AI 与客户服务流程的深度集成。</p>
+<p><strong>分析判断：</strong> 企业 AI 的落地竞争力不一定来自最大的模型，而可能来自对本地业务约束的理解和系统集成能力。</p>
+<p>原文：<a href="https://blog.google/intl/en-africa/company-news/outreach-and-initiatives/applied-ai-lab-cohort-2026/" rel="noopener noreferrer">Google Africa Applied AI Lab 首批项目</a></p>
+<hr />
+<h4>06｜Gemini Live 登陆 Apple CarPlay，AI 助手进入驾驶场景</h4>
+<p>2026年11月11日 · Google 官方 · AI 产品应用 / 多模态交互</p>
+<p><strong>事实摘要：</strong> Google 宣布将 Gemini Live 引入 Apple CarPlay，用户可以通过车载界面进行免手持对话，用于日程管理、邮件摘要和想法讨论。对话内容可与 iPhone 同步。</p>
+<p><strong>技术亮点：</strong> 将语音交互、个人上下文和跨设备会话连续性整合到车载场景。</p>
+<p><strong>应用价值：</strong> 可借鉴其低交互成本、语音优先的产品思路，用于现场运维、移动办公和设备巡检等场景。</p>
+<p><strong>分析判断：</strong> AI 助手正在逐渐嵌入具体业务环境，而不是要求用户始终打开独立聊天应用。</p>
+<p>原文：<a href="https://blog.google/innovation-and-ai/products/gemini-app/gemini-on-apple-carplay/" rel="noopener noreferrer">Gemini on Apple CarPlay 官方公告</a></p>
+<hr />
+<h3>二、今日深度研究：Gemini Decisions API 与 Agent 智能路由</h3>
+<p><strong>推荐优先级：★★★★★</strong></p>
+<p>今天最值得研究的是如何在 Agent 架构中引入专门的决策层。</p>
+<p>传统 Agent 通常使用同一个大模型完成任务理解、工具选择、执行规划和结果生成。但这些工作并不都需要复杂的生成式推理。</p>
+<p>例如，用户提出“分析某地区用户离网风险”时，系统可能只需要快速判断应该调用哪个分析工具、使用哪类模型、是否需要进一步补充上下文。</p>
+<h4>建议的实验架构</h4>
+<p><strong>业务请求</strong></p>
+<p>用户自然语言输入 / Agent 子任务</p>
+<p><strong>决策模型层</strong></p>
+<p>任务分类 · 工具选择 · 模型路由 · 上下文评分</p>
+<p>DataChat</p>
+<p>DAAgent</p>
+<p>Smart Datacube</p>
+<p><strong>执行结果与质量评测</strong></p>
+<p>正确率 · 延迟 · 成本 · 权限审计</p>
+<p>以上是面向运营商数据智能产品的建议实验架构，不是 Google 官方系统架构。权限验证仍应由独立策略层执行。</p>
+<h4>推荐上手路径</h4>
+<ol>
+<li><strong>阅读官方文档并开通测试环境。</strong> 从 <a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/" rel="noopener noreferrer">Gemini Decisions API</a> 入手，确认 API 权限、请求格式、定价及地区可用性。</li>
+<li><strong>建立100—200条真实任务样本。</strong> 覆盖指标查询、数据分析、异常诊断、报告生成、工具调用等类型，并由工程师标注预期路由结果。</li>
+<li><strong>开展对照测试。</strong> A组使用现有大模型进行工具选择，B组使用专用决策模型。保持相同的候选工具、输入和权限条件。</li>
+<li><strong>比较执行效果。</strong> 统计工具选择准确率、端到端时延、错误路由率、单位任务成本，以及低置信度时转人工或强模型处理的比例。</li>
+<li><strong>逐步集成。</strong> 如果决策模型能够在保证正确率的前提下降低延迟和成本，再将其引入非关键任务的正式工作流。</li>
+</ol>
+<h4>建议重点评测的指标</h4>
+<div class="table-scroll" tabindex="0" role="region" aria-label="资讯表格"><table>
+<thead>
+<tr>
+<th>指标</th>
+<th>评测目标</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>路由准确率</td>
+<td>是否选择正确的工具或模型</td>
+</tr>
+<tr>
+<td>低置信度识别率</td>
+<td>能否识别需要进一步判断的任务</td>
+</tr>
+<tr>
+<td>P95 决策延迟</td>
+<td>高负载下的响应稳定性</td>
+</tr>
+<tr>
+<td>每千次决策成本</td>
+<td>判断是否具备规模化经济性</td>
+</tr>
+<tr>
+<td>端到端任务成功率</td>
+<td>防止局部路由优化损害最终结果</td>
+</tr>
+</tbody></table></div>
+<p><strong>最重要的研究问题：</strong> 能否把 Agent 大量重复、简单的判断工作从昂贵的生成式模型中剥离出来，同时保持整体任务质量？</p>
+<hr />
+<h2 id="section-3">对产品和研发的启示</h2>
+<h3>三、对研发团队的3条实践启示</h3>
+<p><strong>1. 建立 Agent 任务级模型路由能力</strong></p>
+<p>建议周期：2—4周 · 优先级：高</p>
+<p>选择一个 DataChat 或 DAAgent 场景，将任务分类、模型选择和工具选择从主执行模型中分离，验证专用决策模型是否能降低 Token 成本与响应时延。</p>
+<p><strong>验收重点：</strong> 路由准确率、端到端任务成功率、单位任务成本。</p>
+<hr />
+<p><strong>2. 建立部门级 Agent 工程师能力模型</strong></p>
+<p>建议周期：1个月 · 优先级：高</p>
+<p>借鉴 Google Agentic Architect 的考核思路，围绕 Agent 架构、工具协议、权限治理、评测、成本优化和业务集成建立能力矩阵。采用真实项目实操考核，而非仅凭工具使用频率评价员工能力。</p>
+<p><strong>验收重点：</strong> 独立完成 Agent 方案设计、部署和质量验证的人员比例。</p>
+<hr />
+<p><strong>3. 将研发任务结构化作为多 Agent 协作的基础</strong></p>
+<p>建议周期：2周 · 优先级：高</p>
+<p>参考 GitHub Issue 字段能力，统一需求、缺陷和技术任务的类型、优先级、工作量、验收标准及责任主体，为后续 Codex、Claude Code 等 Agent 自动领取和执行任务建立清晰的任务契约。</p>
+<p><strong>验收重点：</strong> 任务验收标准覆盖率、Agent 执行返工率、任务流转时间。</p>
+<h2 id="section-4">后续跟踪</h2>
+<h3>四、今日技术趋势雷达</h3>
+<div class="table-scroll" tabindex="0" role="region" aria-label="资讯表格"><table>
+<thead>
+<tr>
+<th>方向</th>
+<th>今日信号</th>
+<th>建议</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>专用决策模型</td>
+<td>Gemini Decisions API</td>
+<td>重点预研</td>
+</tr>
+<tr>
+<td>Agent 工程化</td>
+<td>Agentic Architect 认证</td>
+<td>建设人才体系</td>
+</tr>
+<tr>
+<td>研发流程</td>
+<td>GitHub 结构化 Issue</td>
+<td>尽快试点</td>
+</tr>
+<tr>
+<td>AI 应用生成</td>
+<td>Tabletop 实时协作</td>
+<td>关注客户自定义 UC</td>
+</tr>
+<tr>
+<td>运营商 AI</td>
+<td>AethexAI 语音 Agent</td>
+<td>研究业务适配</td>
+</tr>
+<tr>
+<td>多模态应用</td>
+<td>Gemini CarPlay</td>
+<td>持续观察</td>
+</tr>
+</tbody></table></div>
+<h3>五、信息核验与覆盖说明</h3>
+<p>本期6条均有2026年11月11日的官方发布日期，主要依据 Google 官方博客、Google Research Africa 和 GitHub Changelog。由于部分公告未公开精确发布时间，无法逐条证明它们全部处于北京时间11月11日07:06至11月12日07:06的严格24小时范围内。</p>
+<p>对 X、GitHub、YouTube、今日头条及模型厂商发布信息进行了检索。GitHub 的更新已通过官方日志核实；但没有找到足够可靠、能够交叉验证的 X、YouTube 或今日头条独家首发，因此未加入未经核实的二次转载。</p>
+<p>本期也没有确认 Codex、Claude Code、Cursor 在这一窗口内存在值得单独列入的重大新版本。11月9日至10日已经介绍过的 Claude Fable 5.2、Gemini 4 Carbon 等模型动态不再重复收录。</p>
+<p><strong>今日最值得带回团队的结论：</strong></p>
+<blockquote>
+<p>AI Agent 的下一阶段工程优化，不一定是让所有任务都使用更强的模型，而是让不同模型承担适合自己的职责，并通过明确的任务契约、权限治理和质量评测形成可靠的执行体系。</p>
+</blockquote>
+<p><strong>本期优先阅读：</strong> <a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/" rel="noopener noreferrer">Gemini Decisions API</a>、<a href="https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/professional-agentic-architect/" rel="noopener noreferrer">Agentic Architect</a>、<a href="https://github.blog/changelog/2026-11-11-issue-types-and-fields-are-available-for-personal-accounts/" rel="noopener noreferrer">GitHub Issue 更新</a>。</p>
+</div>
+    <div class="ai-share-bar">
+    <span>研究工具 · 快速引用或带入 AI 深入讨论</span>
+    <div class="ai-share-actions">
+      <button id="copy-citation" class="tool-btn" type="button">复制 Markdown 引用</button>
+      <button id="copy-ai-context" class="tool-btn" type="button">✦ 复制给 AI 追问</button>
+    </div>
+  </div>
+    <nav class="issue-nav" aria-label="相邻期次"><a class="nav-prev" href="/ai/daily/2026-11-11/"><small>← 上一期 · 2026-11-11</small><span>2026-11-11｜日报｜开发者使用率如何转化为研发效率证据？</span></a><a class="nav-next" href="/ai/daily/2026-11-13/"><small>下一期 · 2026-11-13 →</small><span>2026-11-13｜日报｜动态界面如何承接 Agent 的执行结果？</span></a></nav>
+    <section class="related-box">
+        <h3>被后续内容引用与回应（双向反链 · 1）</h3>
+        <div class="related-list"><a class="related-item" href="/ai/weekly/2026-11-10_16/">
+          <small>每周研究 · 2026-11-16</small>
+          <strong>2026-11-10 至 2026-11-16｜周报｜Agent 工具升级后，怎样判断交付能力真的提高了？ ↗</strong>
+        </a></div>
+      </section>
+    <section class="related-box">
+        <h3>相关阅读与延伸讨论</h3>
+        <div class="related-list"><a class="related-item" href="/ai/daily/2026-11-11/">
+          <small>相关讨论 · 权限与授权 / 回归与评测 · 2026-11-11</small>
+          <strong>2026-11-11｜日报｜开发者使用率如何转化为研发效率证据？ ↗</strong>
+        </a><a class="related-item" href="/ai/daily/2026-12-21/">
+          <small>相关讨论 · 权限与授权 / 回归与评测 · 2026-12-21</small>
+          <strong>2026-12-21｜日报｜客户改了一句话，原来的隐私检查还算数吗？ ↗</strong>
+        </a><a class="related-item" href="/ai/monthly/2026-10/">
+          <small>相关讨论 · 权限与授权 / 回归与评测 · 2026-11-04</small>
+          <strong>2026-10｜月报｜模型、技能和执行授权如何进入研发工作流？ ↗</strong>
+        </a></div>
+      </section>
+    <div class="issue-end">
+      <a href="/ai/">浏览全部情报 ↗</a>
+      <a href="/knowledge-map/">在知识星图中探索 ↗</a>
+      <a href="/#articles">阅读观点文章 ↗</a>
+    </div>
+  </article>
+</div></main>
+  <footer class="family-footer">
+  <div class="footer-copy">
+    <span>© 2026 朕有话说 · 观前沿，积所学，言所思。</span>
+    <div class="footer-links">
+      <a href="/ai/">AI 情报归档 ↗</a>
+      <a href="/topics/">主题与概念 ↗</a>
+      <a href="/knowledge-map/">知识星图 2.0 ↗</a>
+      <a href="/rss.xml">RSS 订阅 ↗</a>
+    </div>
+  </div>
+  <div class="living-art-box footer-scene-box">
+    <picture class="living-art-fallback">
+      <source srcset="/mother-cats-footer.webp?v=991c6886" type="image/webp">
+      <img class="footer-family-scene" src="/mother-cats-footer.png?v=991c6886" alt="妈妈坐在长凳上，轻抚狸花妈妈，三花小猫依偎在身旁" width="320" height="214" loading="lazy" decoding="async">
+    </picture>
+    <canvas class="living-art-canvas footer-family-canvas" data-living-art="footer" data-lazy="true" data-src="/mother-cats-footer.webp?v=991c6886" aria-hidden="true"></canvas>
+  </div>
+</footer>
+  <div id="hover-preview" role="tooltip" aria-hidden="true"></div>
+  <dialog id="search-dialog" aria-label="全站命令与全文搜索">
+    <div class="search-head">
+      <span id="search-meta" class="search-meta">全文搜索文章、主题或期刊 · 输入 &gt; 执行快捷命令</span>
+      <button id="close-search" type="button" aria-label="关闭搜索">关闭 ×</button>
+    </div>
+    <input id="search-input" type="search" aria-label="搜索关键词或命令" placeholder="输入关键词全文检索，或输入 > 查看快捷命令…">
+    <div class="search-shortcuts" aria-label="快捷入口">
+      <button type="button" data-search-preset=">">&gt; 快捷命令</button>
+      <button type="button" data-search-preset="数据语义">#数据语义</button>
+      <button type="button" data-search-preset="权限与授权">#权限与授权</button>
+      <button type="button" data-search-preset="交付复用">#交付复用</button>
+      <button type="button" data-search-preset="Claude Code">Claude Code</button>
+    </div>
+    <div id="search-results"></div>
+  </dialog>
+  <dialog id="quote-poster-dialog" class="poster-dialog" aria-label="导出玄黑哑金金句海报">
+    <div class="poster-head">
+      <div>
+        <span class="eyebrow">ZHEN QUOTE POSTER</span>
+        <strong class="poster-head-title">玄黑哑金金句海报</strong>
+      </div>
+      <button id="close-poster" type="button" aria-label="关闭海报弹窗">关闭 ×</button>
+    </div>
+    <div class="poster-body">
+      <div class="poster-preview-wrap">
+        <canvas id="quote-poster-canvas" width="1080" height="1440"></canvas>
+      </div>
+      <div class="poster-controls">
+        <label class="poster-field">
+          <span>金句正文（支持先划选文中段落再点击生成，或直接编辑）</span>
+          <textarea id="poster-quote-input" rows="4" maxlength="220"></textarea>
+        </label>
+        <div class="poster-theme-row" role="group" aria-label="海报版式切换">
+          <button type="button" class="tool-btn is-active" data-poster-theme="dark">玄黑哑金</button>
+          <button type="button" class="tool-btn" data-poster-theme="light">宣纸古籍</button>
+        </div>
+        <div class="poster-actions">
+          <button type="button" class="primary" id="poster-download">下载高清 PNG <span>↓</span></button>
+          <button type="button" class="tool-btn" id="poster-copy">复制图片</button>
+        </div>
+        <div class="poster-status" id="poster-status" aria-live="polite">1080 × 1440 高清竖版海报 · 纯本地零延迟生成</div>
+      </div>
+    </div>
+  </dialog>
+  <script src="/site.js?v=589c6a95" defer></script>
+  <script src="/living-art.js?v=b70c1dac" defer></script>
+</body>
+</html>

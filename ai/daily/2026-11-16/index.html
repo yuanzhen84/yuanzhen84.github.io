@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>2026-11-16｜日报｜怎样让编码 Agent 的回归评测可重复？ · 朕有话说</title>
+  <meta name="description" content="检索窗口：北京时间11月15日07:36—11月16日07:36。">
+  <link rel="canonical" href="https://yuanzhen84.github.io/ai/daily/2026-11-16/">
+  <meta property="og:site_name" content="朕有话说">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="2026-11-16｜日报｜怎样让编码 Agent 的回归评测可重复？ · 朕有话说">
+  <meta property="og:description" content="检索窗口：北京时间11月15日07:36—11月16日07:36。">
+  <meta property="og:url" content="https://yuanzhen84.github.io/ai/daily/2026-11-16/">
+  <meta property="og:image" content="https://yuanzhen84.github.io/og-cover.jpg?v=9ee4f73c">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2026-11-16｜日报｜怎样让编码 Agent 的回归评测可重复？ · 朕有话说">
+  <meta name="twitter:description" content="检索窗口：北京时间11月15日07:36—11月16日07:36。">
+  <meta name="twitter:image" content="https://yuanzhen84.github.io/og-cover.jpg?v=9ee4f73c">
+  <link rel="alternate" type="application/rss+xml" title="朕有话说 · RSS" href="/rss.xml">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png">
+  <link rel="stylesheet" href="/style.css?v=aef62193">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"2026-11-16｜日报｜怎样让编码 Agent 的回归评测可重复？","description":"检索窗口：北京时间11月15日07:36—11月16日07:36。","datePublished":"2026-11-16","inLanguage":"zh-CN","mainEntityOfPage":"https://yuanzhen84.github.io/ai/daily/2026-11-16/","author":{"@type":"Person","name":"朕有话说"},"publisher":{"@type":"Organization","name":"朕有话说"}}</script>
+</head>
+<body class="story-version version-flight">
+  <script>try{if(localStorage.getItem('zhen-reading')==='light')document.body.classList.add('light');var fs=localStorage.getItem('zhen-font-size');if(fs)document.body.dataset.fontSize=fs;}catch{}</script>
+  <div class="progress"></div>
+  <header>
+  <a class="brand" href="/">
+    <span class="brand-seal-wrap">
+      <picture>
+        <source srcset="/brand-emblem.webp?v=58c306db" type="image/webp">
+        <img class="seal-art" src="/brand-emblem.png?v=58c306db" alt="盘龙环绕朕字徽章" width="52" height="52" decoding="async">
+      </picture>
+    </span>
+    <span>朕有话说<small>ZHEN · AI OBSERVATORY</small></span>
+  </a>
+  <nav aria-label="主导航"><a href="/" class="">观测站</a><a href="/knowledge-map/" class="">知识星图</a><a href="/ai/" class="active">情报</a><a href="/#articles" class="">观点</a></nav>
+  <button class="header-companions" type="button" data-issue-count="66" aria-label="狸花妈妈与三花小猫，点击查看观测站签语" title="狸花妈妈与三花小猫">
+    <span class="living-art-box header-cats-box">
+      <picture class="living-art-fallback">
+        <source srcset="/cats-family.webp?v=94b9d587" type="image/webp">
+        <img src="/cats-family.png?v=94b9d587" alt="依偎在一起的狸花妈妈和三花小猫" width="88" height="58" decoding="async">
+      </picture>
+      <canvas class="living-art-canvas" data-living-art="cats" data-src="/cats-family.webp?v=94b9d587" aria-hidden="true"></canvas>
+    </span>
+    <span class="cat-whisper" aria-live="polite">已持续收录 66 期 AI 情报 · 喵</span>
+  </button>
+  <div class="header-tools">
+    <button class="theme-toggle header-theme" type="button" aria-label="切换为浅色阅读" title="切换为浅色阅读">☼</button>
+    <button class="search" type="button" aria-label="搜索内容">⌕ 搜索 <kbd>⌘ K</kbd></button>
+  </div>
+</header>
+  <main><section class="reading-head">
+  <div class="breadcrumb"><a href="/">观测站</a> / <a href="/ai/">AI 情报</a></div>
+  <div class="eyebrow">ZHEN / READING</div>
+  <h1>2026-11-16｜日报｜怎样让编码 Agent 的回归评测可重复？</h1>
+  
+  <div class="card-pills" style="margin-top:14px"><a class="concept-chip" href="/knowledge-map/?concept=%E6%9D%83%E9%99%90%E4%B8%8E%E6%8E%88%E6%9D%83">#权限与授权</a><a class="concept-chip" href="/knowledge-map/?concept=%E5%AE%89%E5%85%A8%E9%9A%94%E7%A6%BB">#安全隔离</a><a class="concept-chip" href="/knowledge-map/?concept=%E5%9B%9E%E5%BD%92%E4%B8%8E%E8%AF%84%E6%B5%8B">#回归与评测</a><a class="concept-chip" href="/knowledge-map/?concept=%E4%B8%8A%E4%B8%8B%E6%96%87%E6%B2%BB%E7%90%86">#上下文治理</a><a class="concept-chip" href="/knowledge-map/?concept=%E5%B7%A5%E5%85%B7%E5%8D%8F%E8%AE%AE">#工具协议</a><a class="concept-chip" href="/knowledge-map/?concept=%E4%BA%A4%E4%BB%98%E5%A4%8D%E7%94%A8">#交付复用</a><a class="concept-chip" href="/knowledge-map/?concept=%E6%95%B0%E6%8D%AE%E8%AF%AD%E4%B9%89">#数据语义</a></div>
+  <div class="reading-meta">
+    <span>2026-11-16 · 每日简报</span>
+    
+    <div class="reading-tools">
+      <button class="tool-btn quote-card-btn" type="button" data-quote-card data-quote-title="2026-11-16｜日报｜怎样让编码 Agent 的回归评测可重复？" data-quote-text="检索窗口：北京时间11月15日07:36—11月16日07:36。" data-quote-meta="2026-11-16 · 每日简报" data-quote-date="2026-11-16" data-quote-url="/ai/daily/2026-11-16/" data-quote-tags="权限与授权|安全隔离|回归与评测">✦ 金句卡</button>
+      <button id="toggle-font" class="tool-btn" type="button">字号: 中</button>
+      <button id="toggle-zen" class="tool-btn" type="button" aria-pressed="false">聚焦阅读</button>
+      <button class="theme-toggle" type="button">☼ 浅色阅读</button>
+    </div>
+  </div>
+</section>
+<div class="reading-layout">
+  <aside class="toc">
+    <div class="eyebrow">目录 / CONTENTS</div>
+    <a href="#section-1">本期判断</a><a href="#section-2">证据与分析</a><a href="#section-3">对产品和研发的启示</a><a href="#section-4">后续跟踪</a>
+    <div id="toc-remaining" class="toc-remaining"></div>
+  </aside>
+  <article>
+    <details class="mobile-toc"><summary>目录 / CONTENTS（4 节）</summary><nav aria-label="文章目录"><a href="#section-1">本期判断</a><a href="#section-2">证据与分析</a><a href="#section-3">对产品和研发的启示</a><a href="#section-4">后续跟踪</a></nav></details>
+    <div class="reader-note">来源于已归档的 AI 资讯任务。文中研判与实践建议为 AI 辅助分析，请结合原始来源阅读。</div>
+    <div class="prose"><h2 id="section-1">本期判断</h2>
+<p><strong>检索窗口：北京时间11月15日07:36—11月16日07:36。</strong></p>
+<p><strong>本期结论：尚未获得足够可靠的原始证据，确认过去24小时内有符合收录标准的重大 AI 技术发布。</strong> 本期不凑足5—10条新闻，也不将11月13日的工具版本或更早的模型公告重新包装为今日动态。</p>
+<h2 id="section-2">证据与分析</h2>
+<h3>一、近期值得持续跟踪的三项技术进展</h3>
+<p>以下均为窗口外背景研究，不计入今日新增新闻。</p>
+<p><strong>1. AI Coding 工具的工程化与权限治理。</strong> 已检索的版本索引显示，Codex CLI 0.169.0、Claude Code 2.1.325、GitHub Copilot CLI 1.0.112 的稳定版本发布日期均为11月13日。重点趋势是多任务上下文管理、MCP 权限控制、插件兼容性和执行环境可靠性。官方版本入口：<a href="https://github.com/openai/codex/releases" rel="noopener noreferrer">Codex Releases</a>、<a href="https://github.com/anthropics/claude-code/releases" rel="noopener noreferrer">Claude Code Releases</a>。版本日期可与<a href="https://aicoderclass.com/whats-new" rel="noopener noreferrer">更新索引</a>交叉核对，但功能应以官方记录为准。</p>
+<p><strong>2. MCP 与 Agent Skills 正在形成互补的能力标准。</strong> Google 11月的开源技术访谈强调：MCP 负责连接实时工具与数据，Skills 通过按需加载封装操作知识；未来仍需完善技能包发现、命名冲突和版本管理。这对 DataChat、DAAgent 的业务能力复用具有直接参考价值。来源：<a href="https://opensource.googleblog.com/2026/11/scaling-ai-agents-open-standards-mcp-aaif.html" rel="noopener noreferrer">Google Open Source：Scaling AI Agents with Open Standards</a>。</p>
+<p><strong>3. AI Coding 的可靠性需要独立于模型能力进行评测。</strong> 一项发表于2026年3月的实证研究分析了 Claude Code、Codex 和 Gemini CLI 仓库中的3800余项公开缺陷报告，指出工具调用、命令执行和集成配置是重要故障来源。该研究不是本周新闻，但适合用于设计研发部门的 Agent 回归测试。来源：<a href="https://arxiv.org/abs/2603.20847" rel="noopener noreferrer">arXiv：Engineering Pitfalls in AI Coding Tools</a>。</p>
+<h3>二、深度研究：建立可重复的 AI Coding Agent 回归评测</h3>
+<p><strong>研究对象：</strong> <a href="https://github.com/openai/codex" rel="noopener noreferrer">OpenAI Codex</a>。本研究属于既有项目的延伸，不计入本期新闻。</p>
+<p>建议以一个隔离的真实业务仓库开展验证：先记录 Codex 版本、模型、沙箱权限及 MCP 配置；再准备10个具有明确验收标准的任务，覆盖缺陷修复、单元测试、跨文件修改、文档更新和异常恢复；最后在相同任务与环境下比较不同工具版本的结果。测试时使用虚构数据，禁止接入生产密钥和客户敏感信息。</p>
+<p><strong>重点指标：</strong> 端到端任务成功率、测试通过率、人工干预次数、P95完成时间、总推理成本、权限异常次数。重点验证不受信任目录的项目配置和 MCP 权限边界。不要仅凭生成代码速度宣称研发效率提升。</p>
+<h2 id="section-3">对产品和研发的启示</h2>
+<h3>三、对研发团队的三项实践建议</h3>
+<ol>
+<li><strong>一周内建立 Agent 工具版本台账。</strong> 覆盖 Codex、Claude Code、Cursor、OpenCode，记录版本、发布日期、重大变更、回滚方式。验收标准：试点环境100%可追溯。</li>
+<li><strong>两周内形成 Agent 权限测试基线。</strong> 覆盖不受信任目录、MCP Server、敏感文件和高风险命令。验收标准：所有高风险用例均有明确的允许或拒绝结果，未经授权执行次数为零。</li>
+<li><strong>四周内开展 DataChat/DAAgent 能力标准化验证。</strong> 选择一个离网或网络体验分析场景，将数据访问接口与业务操作知识分别封装为工具和 Skill。验收指标：任务成功率、Skill 复用率、客户 UC 配置时间及错误操作次数。</li>
+</ol>
+<h2 id="section-4">后续跟踪</h2>
+<h3>四、来源覆盖与核验说明</h3>
+<p>本期实际进行了近期 AI 模型、Agent、AI Coding 发布记录的网页检索，并检查了 Codex 官方 Release、Google Open Source Blog、AI Coding 版本汇总、模型发布索引以及相关研究论文。搜索结果主要集中在11月10日至14日的既有发布，未取得足够证据将它们列为11月15日至16日的新事件。</p>
+<p>本次没有完成 X、YouTube、今日头条、Hugging Face、TM Forum、GSMA 等平台的全面逐项监测；部分 GitHub 页面也无法完整展示版本发布时间。因此，<strong>未核实到符合标准的新事件，不等于行业过去24小时没有任何更新</strong>。所有上述研究材料均已与今日新闻严格区分。</p>
+<p><strong>本期核心判断：</strong> 当前更值得研发团队持续积累的，是 Agent 执行可靠性、MCP/Skills 能力复用和真实任务评测体系。它们能够将近期 AI Coding 与 Agent 技术进展转化为可验证的工程能力。</p>
+</div>
+    <div class="ai-share-bar">
+    <span>研究工具 · 快速引用或带入 AI 深入讨论</span>
+    <div class="ai-share-actions">
+      <button id="copy-citation" class="tool-btn" type="button">复制 Markdown 引用</button>
+      <button id="copy-ai-context" class="tool-btn" type="button">✦ 复制给 AI 追问</button>
+    </div>
+  </div>
+    <nav class="issue-nav" aria-label="相邻期次"><a class="nav-prev" href="/ai/daily/2026-11-15/"><small>← 上一期 · 2026-11-15</small><span>2026-11-15｜日报｜编码工具升级后怎样识别安全回归？</span></a><a class="nav-next" href="/ai/daily/2026-11-17/"><small>下一期 · 2026-11-17 →</small><span>2026-11-17｜日报｜企业迁移 Copilot Harness 时要保留哪些治理能力？</span></a></nav>
+    <section class="related-box">
+        <h3>被后续内容引用与回应（双向反链 · 1）</h3>
+        <div class="related-list"><a class="related-item" href="/ai/weekly/2026-11-10_16/">
+          <small>每周研究 · 2026-11-16</small>
+          <strong>2026-11-10 至 2026-11-16｜周报｜Agent 工具升级后，怎样判断交付能力真的提高了？ ↗</strong>
+        </a></div>
+      </section>
+    <section class="related-box">
+        <h3>相关阅读与延伸讨论</h3>
+        <div class="related-list"><a class="related-item" href="/ai/daily/2026-11-15/">
+          <small>相关讨论 · 权限与授权 / 安全隔离 · 2026-11-15</small>
+          <strong>2026-11-15｜日报｜编码工具升级后怎样识别安全回归？ ↗</strong>
+        </a><a class="related-item" href="/ai/monthly/2026-11/">
+          <small>相关讨论 · 权限与授权 / 安全隔离 · 2026-11-30</small>
+          <strong>2026-11｜月报｜从技能复用到可接手能力，11月证据改变了什么？ ↗</strong>
+        </a><a class="related-item" href="/ai/weekly/2026-11-23_2026-11-29/">
+          <small>相关讨论 · 权限与授权 / 安全隔离 · 2026-11-29</small>
+          <strong>2026-11-23 至 2026-11-29｜周报｜Agent接手任务以后，谁解释边界与承担成本？ ↗</strong>
+        </a></div>
+      </section>
+    <div class="issue-end">
+      <a href="/ai/">浏览全部情报 ↗</a>
+      <a href="/knowledge-map/">在知识星图中探索 ↗</a>
+      <a href="/#articles">阅读观点文章 ↗</a>
+    </div>
+  </article>
+</div></main>
+  <footer class="family-footer">
+  <div class="footer-copy">
+    <span>© 2026 朕有话说 · 观前沿，积所学，言所思。</span>
+    <div class="footer-links">
+      <a href="/ai/">AI 情报归档 ↗</a>
+      <a href="/topics/">主题与概念 ↗</a>
+      <a href="/knowledge-map/">知识星图 2.0 ↗</a>
+      <a href="/rss.xml">RSS 订阅 ↗</a>
+    </div>
+  </div>
+  <div class="living-art-box footer-scene-box">
+    <picture class="living-art-fallback">
+      <source srcset="/mother-cats-footer.webp?v=991c6886" type="image/webp">
+      <img class="footer-family-scene" src="/mother-cats-footer.png?v=991c6886" alt="妈妈坐在长凳上，轻抚狸花妈妈，三花小猫依偎在身旁" width="320" height="214" loading="lazy" decoding="async">
+    </picture>
+    <canvas class="living-art-canvas footer-family-canvas" data-living-art="footer" data-lazy="true" data-src="/mother-cats-footer.webp?v=991c6886" aria-hidden="true"></canvas>
+  </div>
+</footer>
+  <div id="hover-preview" role="tooltip" aria-hidden="true"></div>
+  <dialog id="search-dialog" aria-label="全站命令与全文搜索">
+    <div class="search-head">
+      <span id="search-meta" class="search-meta">全文搜索文章、主题或期刊 · 输入 &gt; 执行快捷命令</span>
+      <button id="close-search" type="button" aria-label="关闭搜索">关闭 ×</button>
+    </div>
+    <input id="search-input" type="search" aria-label="搜索关键词或命令" placeholder="输入关键词全文检索，或输入 > 查看快捷命令…">
+    <div class="search-shortcuts" aria-label="快捷入口">
+      <button type="button" data-search-preset=">">&gt; 快捷命令</button>
+      <button type="button" data-search-preset="数据语义">#数据语义</button>
+      <button type="button" data-search-preset="权限与授权">#权限与授权</button>
+      <button type="button" data-search-preset="交付复用">#交付复用</button>
+      <button type="button" data-search-preset="Claude Code">Claude Code</button>
+    </div>
+    <div id="search-results"></div>
+  </dialog>
+  <dialog id="quote-poster-dialog" class="poster-dialog" aria-label="导出玄黑哑金金句海报">
+    <div class="poster-head">
+      <div>
+        <span class="eyebrow">ZHEN QUOTE POSTER</span>
+        <strong class="poster-head-title">玄黑哑金金句海报</strong>
+      </div>
+      <button id="close-poster" type="button" aria-label="关闭海报弹窗">关闭 ×</button>
+    </div>
+    <div class="poster-body">
+      <div class="poster-preview-wrap">
+        <canvas id="quote-poster-canvas" width="1080" height="1440"></canvas>
+      </div>
+      <div class="poster-controls">
+        <label class="poster-field">
+          <span>金句正文（支持先划选文中段落再点击生成，或直接编辑）</span>
+          <textarea id="poster-quote-input" rows="4" maxlength="220"></textarea>
+        </label>
+        <div class="poster-theme-row" role="group" aria-label="海报版式切换">
+          <button type="button" class="tool-btn is-active" data-poster-theme="dark">玄黑哑金</button>
+          <button type="button" class="tool-btn" data-poster-theme="light">宣纸古籍</button>
+        </div>
+        <div class="poster-actions">
+          <button type="button" class="primary" id="poster-download">下载高清 PNG <span>↓</span></button>
+          <button type="button" class="tool-btn" id="poster-copy">复制图片</button>
+        </div>
+        <div class="poster-status" id="poster-status" aria-live="polite">1080 × 1440 高清竖版海报 · 纯本地零延迟生成</div>
+      </div>
+    </div>
+  </dialog>
+  <script src="/site.js?v=589c6a95" defer></script>
+  <script src="/living-art.js?v=b70c1dac" defer></script>
+</body>
+</html>

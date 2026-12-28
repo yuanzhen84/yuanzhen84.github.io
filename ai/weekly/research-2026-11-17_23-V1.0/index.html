@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>2026-11-17 至 2026-11-23｜周报｜第二个 Agent 场景还要重做哪些交付工作？ · 朕有话说</title>
+  <meta name="description" content="这一周，几项看似分散的更新回答了同一个交付问题。有人把能力放进已有工作界面，有人把插件分发给整个团队，也有人开始逐步核查 Agent 的执行过程。把观察放到第二次交付，差异就清楚了。">
+  <link rel="canonical" href="https://yuanzhen84.github.io/ai/weekly/research-2026-11-17_23-V1.0/">
+  <meta property="og:site_name" content="朕有话说">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="2026-11-17 至 2026-11-23｜周报｜第二个 Agent 场景还要重做哪些交付工作？ · 朕有话说">
+  <meta property="og:description" content="这一周，几项看似分散的更新回答了同一个交付问题。有人把能力放进已有工作界面，有人把插件分发给整个团队，也有人开始逐步核查 Agent 的执行过程。把观察放到第二次交付，差异就清楚了。">
+  <meta property="og:url" content="https://yuanzhen84.github.io/ai/weekly/research-2026-11-17_23-V1.0/">
+  <meta property="og:image" content="https://yuanzhen84.github.io/og-cover.jpg?v=9ee4f73c">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2026-11-17 至 2026-11-23｜周报｜第二个 Agent 场景还要重做哪些交付工作？ · 朕有话说">
+  <meta name="twitter:description" content="这一周，几项看似分散的更新回答了同一个交付问题。有人把能力放进已有工作界面，有人把插件分发给整个团队，也有人开始逐步核查 Agent 的执行过程。把观察放到第二次交付，差异就清楚了。">
+  <meta name="twitter:image" content="https://yuanzhen84.github.io/og-cover.jpg?v=9ee4f73c">
+  <link rel="alternate" type="application/rss+xml" title="朕有话说 · RSS" href="/rss.xml">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png">
+  <link rel="stylesheet" href="/style.css?v=aef62193">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"2026-11-17 至 2026-11-23｜周报｜第二个 Agent 场景还要重做哪些交付工作？","description":"这一周，几项看似分散的更新回答了同一个交付问题。有人把能力放进已有工作界面，有人把插件分发给整个团队，也有人开始逐步核查 Agent 的执行过程。把观察放到第二次交付，差异就清楚了。","datePublished":"2026-11-23","inLanguage":"zh-CN","mainEntityOfPage":"https://yuanzhen84.github.io/ai/weekly/research-2026-11-17_23-V1.0/","author":{"@type":"Person","name":"朕有话说"},"publisher":{"@type":"Organization","name":"朕有话说"}}</script>
+</head>
+<body class="story-version version-flight">
+  <script>try{if(localStorage.getItem('zhen-reading')==='light')document.body.classList.add('light');var fs=localStorage.getItem('zhen-font-size');if(fs)document.body.dataset.fontSize=fs;}catch{}</script>
+  <div class="progress"></div>
+  <header>
+  <a class="brand" href="/">
+    <span class="brand-seal-wrap">
+      <picture>
+        <source srcset="/brand-emblem.webp?v=58c306db" type="image/webp">
+        <img class="seal-art" src="/brand-emblem.png?v=58c306db" alt="盘龙环绕朕字徽章" width="52" height="52" decoding="async">
+      </picture>
+    </span>
+    <span>朕有话说<small>ZHEN · AI OBSERVATORY</small></span>
+  </a>
+  <nav aria-label="主导航"><a href="/" class="">观测站</a><a href="/knowledge-map/" class="">知识星图</a><a href="/ai/" class="active">情报</a><a href="/#articles" class="">观点</a></nav>
+  <button class="header-companions" type="button" data-issue-count="66" aria-label="狸花妈妈与三花小猫，点击查看观测站签语" title="狸花妈妈与三花小猫">
+    <span class="living-art-box header-cats-box">
+      <picture class="living-art-fallback">
+        <source srcset="/cats-family.webp?v=94b9d587" type="image/webp">
+        <img src="/cats-family.png?v=94b9d587" alt="依偎在一起的狸花妈妈和三花小猫" width="88" height="58" decoding="async">
+      </picture>
+      <canvas class="living-art-canvas" data-living-art="cats" data-src="/cats-family.webp?v=94b9d587" aria-hidden="true"></canvas>
+    </span>
+    <span class="cat-whisper" aria-live="polite">已持续收录 66 期 AI 情报 · 喵</span>
+  </button>
+  <div class="header-tools">
+    <button class="theme-toggle header-theme" type="button" aria-label="切换为浅色阅读" title="切换为浅色阅读">☼</button>
+    <button class="search" type="button" aria-label="搜索内容">⌕ 搜索 <kbd>⌘ K</kbd></button>
+  </div>
+</header>
+  <main><section class="reading-head">
+  <div class="breadcrumb"><a href="/">观测站</a> / <a href="/ai/">AI 情报</a></div>
+  <div class="eyebrow">ZHEN / READING</div>
+  <h1>2026-11-17 至 2026-11-23｜周报｜第二个 Agent 场景还要重做哪些交付工作？</h1>
+  
+  <div class="card-pills" style="margin-top:14px"><a class="concept-chip" href="/knowledge-map/?concept=%E6%9D%83%E9%99%90%E4%B8%8E%E6%8E%88%E6%9D%83">#权限与授权</a><a class="concept-chip" href="/knowledge-map/?concept=%E5%9B%9E%E5%BD%92%E4%B8%8E%E8%AF%84%E6%B5%8B">#回归与评测</a><a class="concept-chip" href="/knowledge-map/?concept=%E5%B7%A5%E5%85%B7%E5%8D%8F%E8%AE%AE">#工具协议</a><a class="concept-chip" href="/knowledge-map/?concept=%E4%BA%A4%E4%BB%98%E5%A4%8D%E7%94%A8">#交付复用</a><a class="concept-chip" href="/knowledge-map/?concept=%E6%95%B0%E6%8D%AE%E8%AF%AD%E4%B9%89">#数据语义</a></div>
+  <div class="reading-meta">
+    <span>2026-11-23 · 每周研究</span>
+    
+    <div class="reading-tools">
+      <button class="tool-btn quote-card-btn" type="button" data-quote-card data-quote-title="2026-11-17 至 2026-11-23｜周报｜第二个 Agent 场景还要重做哪些交付工作？" data-quote-text="这一周，几项看似分散的更新回答了同一个交付问题。有人把能力放进已有工作界面，有人把插件分发给整个团队，也有人开始逐步核查 Agent 的执行过程。把观察放到第二次交付，差异就清楚了。" data-quote-meta="2026-11-23 · 每周研究" data-quote-date="2026-11-23" data-quote-url="/ai/weekly/research-2026-11-17_23-V1.0/" data-quote-tags="权限与授权|回归与评测|工具协议">✦ 金句卡</button>
+      <button id="toggle-font" class="tool-btn" type="button">字号: 中</button>
+      <button id="toggle-zen" class="tool-btn" type="button" aria-pressed="false">聚焦阅读</button>
+      <button class="theme-toggle" type="button">☼ 浅色阅读</button>
+    </div>
+  </div>
+</section>
+<div class="reading-layout">
+  <aside class="toc">
+    <div class="eyebrow">目录 / CONTENTS</div>
+    <a href="#section-1">本期判断</a><a href="#section-2">证据与分析</a><a href="#section-3">对产品和研发的启示</a><a href="#section-4">后续跟踪</a>
+    <div id="toc-remaining" class="toc-remaining"></div>
+  </aside>
+  <article>
+    <details class="mobile-toc"><summary>目录 / CONTENTS（4 节）</summary><nav aria-label="文章目录"><a href="#section-1">本期判断</a><a href="#section-2">证据与分析</a><a href="#section-3">对产品和研发的启示</a><a href="#section-4">后续跟踪</a></nav></details>
+    <div class="reader-note">来源于已归档的 AI 资讯任务。文中研判与实践建议为 AI 辅助分析，请结合原始来源阅读。</div>
+    <div class="prose"><h2 id="section-1">本期判断</h2>
+<p>这一周，几项看似分散的更新回答了同一个交付问题。有人把能力放进已有工作界面，有人把插件分发给整个团队，也有人开始逐步核查 Agent 的执行过程。把观察放到第二次交付，差异就清楚了。首次演示能回答某项能力是否可用，再换一个使用者、一个数据源或一套权限，更容易看出平台替团队省下了哪部分工作。<a href="https://yuanzhen84.github.io/ai/daily/2026-11-17/" rel="noopener noreferrer">17 日日报</a> · <a href="https://yuanzhen84.github.io/ai/daily/2026-11-19/" rel="noopener noreferrer">19 日日报</a> · <a href="https://yuanzhen84.github.io/ai/daily/2026-11-21/" rel="noopener noreferrer">21 日日报</a></p>
+<h2 id="section-2">证据与分析</h2>
+<h3>01 智能入口｜把业务问题带进来</h3>
+<p>Databricks 在 23 日发布的 SQL 告警分析 Beta 保留了异常发生的位置。本周补读的 11 日公告提供了另一种路径，管理员在 ChatGPT 配置 Genie 插件，用户登录自己的数据平台账户后即可提问。一种路径省去重新描述异常的工作，另一种减少切换应用的成本。研究入口体验时，可以沿一个具体问题看用户带入了哪些信息、何时需要再次授权、答案如何回到原工作流程。<a href="https://docs.databricks.com/gcp/en/sql/release-notes/2026" rel="noopener noreferrer">SQL 告警分析</a> · <a href="https://docs.databricks.com/aws/en/release-notes/product/2026/november" rel="noopener noreferrer">Genie 插件发布说明</a></p>
+<h3>02 开放工具链｜谁能接手资产</h3>
+<p>GitHub 在 18 日公布了团队默认插件。直接成员可获得这些配置，组织策略仍然优先。对照 16 日 Databricks 的 Skill 共享 Beta，后者允许适用的接收方只读获取，提供方的变更异步传递。团队默认解决成员重复安装，共享机制解决资产由谁维护。这为产品选型提供了两个具体问题：新成员加入时要做多少配置？原作者升级后，第二个团队如何知道自己在用哪个版本？<a href="https://github.blog/changelog/2026-11-18-customize-github-copilot-for-your-team/" rel="noopener noreferrer">GitHub 团队配置</a> · <a href="https://docs.databricks.com/aws/en/release-notes/product/2026/november" rel="noopener noreferrer">Databricks Skill 共享</a></p>
+<h3>03 领域智能｜从记录过程到解释结果</h3>
+<p>17 日进入公开预览的 GitHub Copilot Evals 支持检查 Agent 的结果和执行过程。23 日发表的一项单系统研究发现，部分传给下游 Agent 的要求缺少可执行检查。对于有专业口径的任务，应分别追问能否回放步骤、哪项约束生效、业务结果如何复核。下一份值得读的领域案例，是能指出某条规则如何纠正一次具体误判的案例。<a href="https://github.blog/changelog/2026-11-17-github-copilot-evals-is-now-in-public-preview/" rel="noopener noreferrer">GitHub 公告</a> · <a href="https://discuss.huggingface.co/t/research-release-formalize-or-lose-it-experimental-results-on-executable-oversight-in-agent-swarms/192381" rel="noopener noreferrer">研究者原文</a></p>
+<h3>04 数据底座｜接口开放之后的迁移工作</h3>
+<p>23 日 Acceldata 的组件升级说明把注意力拉回到旧作业。另一项周前背景来自 Databricks 的 Iceberg REST Catalog 视图访问 Beta。官方文档列出两个关键条件，消费引擎需要能执行相应 SQL，使用者需要具有访问依赖对象的权限。比较平台时，用同一条旧作业逐项读兼容说明，通常比统计支持的接口数量更能看清改造范围。<a href="https://www.acceldata.io/blog/introducing-odp-3-4-3-0-key-updates-in-odp-3-3-6-6" rel="noopener noreferrer">Acceldata 公告</a> · <a href="https://docs.databricks.com/aws/en/external-access/views" rel="noopener noreferrer">Databricks 视图访问条件</a></p>
+<h3>05 竞争力与战略｜辨认谁为哪一环付费</h3>
+<p>德国电信 19 日披露其基金向 Mistral D 轮投资一亿欧元。23 日 CrowdStrike 披露企业 Agent 安全产品的年化经常性收入。前者说明运营商愿意投入资本组织伙伴关系，后者提供安全产品收入的厂商口径。判断一项企业数据服务的商业潜力，仍需找到采购方、计费对象与续用条件。下周值得追读那些能同时交代软件交付范围、集成服务责任和客户接手情况的案例。<a href="https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/11/deutsche-telekom-advances-sovereign-ai-in-germany" rel="noopener noreferrer">德国电信公告</a> · <a href="https://www.sec.gov/Archives/edgar/data/1535527/000153552726000035/crwd-20261123xex991.htm" rel="noopener noreferrer">财报原文</a></p>
+<h2 id="section-3">对产品和研发的启示</h2>
+<p>比较第二次交付时，可分别记录接收者能沿用的工具配置、需要重新映射的业务语义，以及只能由原团队维护的环节。</p>
+<h2 id="section-4">后续跟踪</h2>
+<p>寻找披露二次交付范围与维护责任的客户案例，区分平台复用与专家重新实施。</p>
+</div>
+    <div class="ai-share-bar">
+    <span>研究工具 · 快速引用或带入 AI 深入讨论</span>
+    <div class="ai-share-actions">
+      <button id="copy-citation" class="tool-btn" type="button">复制 Markdown 引用</button>
+      <button id="copy-ai-context" class="tool-btn" type="button">✦ 复制给 AI 追问</button>
+    </div>
+  </div>
+    <nav class="issue-nav" aria-label="相邻期次"><a class="nav-prev" href="/ai/weekly/2026-11-10_16/"><small>← 上一期 · 2026-11-16</small><span>2026-11-10 至 2026-11-16｜周报｜Agent 工具升级后，怎样判断交付能力真的提高了？</span></a><a class="nav-next" href="/ai/weekly/2026-11-23_2026-11-29/"><small>下一期 · 2026-11-29 →</small><span>2026-11-23 至 2026-11-29｜周报｜Agent接手任务以后，谁解释边界与承担成本？</span></a></nav>
+    <section class="related-box">
+        <h3>被后续内容引用与回应（双向反链 · 1）</h3>
+        <div class="related-list"><a class="related-item" href="/ai/weekly/2026-11-23_2026-11-29/">
+          <small>每周研究 · 2026-11-29</small>
+          <strong>2026-11-23 至 2026-11-29｜周报｜Agent接手任务以后，谁解释边界与承担成本？ ↗</strong>
+        </a></div>
+      </section>
+    <section class="related-box">
+        <h3>相关阅读与延伸讨论</h3>
+        <div class="related-list"><a class="related-item" href="/ai/weekly/2026-11-10_16/">
+          <small>相关讨论 · 权限与授权 / 回归与评测 · 2026-11-16</small>
+          <strong>2026-11-10 至 2026-11-16｜周报｜Agent 工具升级后，怎样判断交付能力真的提高了？ ↗</strong>
+        </a><a class="related-item" href="/ai/weekly/2026-11-30_2026-12-06/">
+          <small>相关讨论 · 权限与授权 / 回归与评测 · 2026-12-06</small>
+          <strong>2026-11-30 至 2026-12-06｜周报｜同一位客户，为什么营销清单和收入报表不能共用一条连接？ ↗</strong>
+        </a><a class="related-item" href="/ai/daily/2026-11-13/">
+          <small>相关讨论 · 权限与授权 / 回归与评测 · 2026-11-13</small>
+          <strong>2026-11-13｜日报｜动态界面如何承接 Agent 的执行结果？ ↗</strong>
+        </a></div>
+      </section>
+    <div class="issue-end">
+      <a href="/ai/">浏览全部情报 ↗</a>
+      <a href="/knowledge-map/">在知识星图中探索 ↗</a>
+      <a href="/#articles">阅读观点文章 ↗</a>
+    </div>
+  </article>
+</div></main>
+  <footer class="family-footer">
+  <div class="footer-copy">
+    <span>© 2026 朕有话说 · 观前沿，积所学，言所思。</span>
+    <div class="footer-links">
+      <a href="/ai/">AI 情报归档 ↗</a>
+      <a href="/topics/">主题与概念 ↗</a>
+      <a href="/knowledge-map/">知识星图 2.0 ↗</a>
+      <a href="/rss.xml">RSS 订阅 ↗</a>
+    </div>
+  </div>
+  <div class="living-art-box footer-scene-box">
+    <picture class="living-art-fallback">
+      <source srcset="/mother-cats-footer.webp?v=991c6886" type="image/webp">
+      <img class="footer-family-scene" src="/mother-cats-footer.png?v=991c6886" alt="妈妈坐在长凳上，轻抚狸花妈妈，三花小猫依偎在身旁" width="320" height="214" loading="lazy" decoding="async">
+    </picture>
+    <canvas class="living-art-canvas footer-family-canvas" data-living-art="footer" data-lazy="true" data-src="/mother-cats-footer.webp?v=991c6886" aria-hidden="true"></canvas>
+  </div>
+</footer>
+  <div id="hover-preview" role="tooltip" aria-hidden="true"></div>
+  <dialog id="search-dialog" aria-label="全站命令与全文搜索">
+    <div class="search-head">
+      <span id="search-meta" class="search-meta">全文搜索文章、主题或期刊 · 输入 &gt; 执行快捷命令</span>
+      <button id="close-search" type="button" aria-label="关闭搜索">关闭 ×</button>
+    </div>
+    <input id="search-input" type="search" aria-label="搜索关键词或命令" placeholder="输入关键词全文检索，或输入 > 查看快捷命令…">
+    <div class="search-shortcuts" aria-label="快捷入口">
+      <button type="button" data-search-preset=">">&gt; 快捷命令</button>
+      <button type="button" data-search-preset="数据语义">#数据语义</button>
+      <button type="button" data-search-preset="权限与授权">#权限与授权</button>
+      <button type="button" data-search-preset="交付复用">#交付复用</button>
+      <button type="button" data-search-preset="Claude Code">Claude Code</button>
+    </div>
+    <div id="search-results"></div>
+  </dialog>
+  <dialog id="quote-poster-dialog" class="poster-dialog" aria-label="导出玄黑哑金金句海报">
+    <div class="poster-head">
+      <div>
+        <span class="eyebrow">ZHEN QUOTE POSTER</span>
+        <strong class="poster-head-title">玄黑哑金金句海报</strong>
+      </div>
+      <button id="close-poster" type="button" aria-label="关闭海报弹窗">关闭 ×</button>
+    </div>
+    <div class="poster-body">
+      <div class="poster-preview-wrap">
+        <canvas id="quote-poster-canvas" width="1080" height="1440"></canvas>
+      </div>
+      <div class="poster-controls">
+        <label class="poster-field">
+          <span>金句正文（支持先划选文中段落再点击生成，或直接编辑）</span>
+          <textarea id="poster-quote-input" rows="4" maxlength="220"></textarea>
+        </label>
+        <div class="poster-theme-row" role="group" aria-label="海报版式切换">
+          <button type="button" class="tool-btn is-active" data-poster-theme="dark">玄黑哑金</button>
+          <button type="button" class="tool-btn" data-poster-theme="light">宣纸古籍</button>
+        </div>
+        <div class="poster-actions">
+          <button type="button" class="primary" id="poster-download">下载高清 PNG <span>↓</span></button>
+          <button type="button" class="tool-btn" id="poster-copy">复制图片</button>
+        </div>
+        <div class="poster-status" id="poster-status" aria-live="polite">1080 × 1440 高清竖版海报 · 纯本地零延迟生成</div>
+      </div>
+    </div>
+  </dialog>
+  <script src="/site.js?v=589c6a95" defer></script>
+  <script src="/living-art.js?v=b70c1dac" defer></script>
+</body>
+</html>

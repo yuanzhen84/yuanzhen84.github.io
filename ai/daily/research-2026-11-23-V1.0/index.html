@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>2026-11-23｜日报｜数据告警如何成为智能分析入口？ · 朕有话说</title>
+  <meta name="description" content="今天最值得留意的一项变化发生在数据分析的第一步。过去，业务人员看到异常，往往要打开另一款工具，重新交代“哪项指标、哪个时段、为什么值得查”。Databricks SQL 在 11 月 23 日的更新里把调查入口放进了告警历史。">
+  <link rel="canonical" href="https://yuanzhen84.github.io/ai/daily/research-2026-11-23-V1.0/">
+  <meta property="og:site_name" content="朕有话说">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="2026-11-23｜日报｜数据告警如何成为智能分析入口？ · 朕有话说">
+  <meta property="og:description" content="今天最值得留意的一项变化发生在数据分析的第一步。过去，业务人员看到异常，往往要打开另一款工具，重新交代“哪项指标、哪个时段、为什么值得查”。Databricks SQL 在 11 月 23 日的更新里把调查入口放进了告警历史。">
+  <meta property="og:url" content="https://yuanzhen84.github.io/ai/daily/research-2026-11-23-V1.0/">
+  <meta property="og:image" content="https://yuanzhen84.github.io/og-cover.jpg?v=9ee4f73c">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2026-11-23｜日报｜数据告警如何成为智能分析入口？ · 朕有话说">
+  <meta name="twitter:description" content="今天最值得留意的一项变化发生在数据分析的第一步。过去，业务人员看到异常，往往要打开另一款工具，重新交代“哪项指标、哪个时段、为什么值得查”。Databricks SQL 在 11 月 23 日的更新里把调查入口放进了告警历史。">
+  <meta name="twitter:image" content="https://yuanzhen84.github.io/og-cover.jpg?v=9ee4f73c">
+  <link rel="alternate" type="application/rss+xml" title="朕有话说 · RSS" href="/rss.xml">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png">
+  <link rel="stylesheet" href="/style.css?v=aef62193">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"2026-11-23｜日报｜数据告警如何成为智能分析入口？","description":"今天最值得留意的一项变化发生在数据分析的第一步。过去，业务人员看到异常，往往要打开另一款工具，重新交代“哪项指标、哪个时段、为什么值得查”。Databricks SQL 在 11 月 23 日的更新里把调查入口放进了告警历史。","datePublished":"2026-11-23","inLanguage":"zh-CN","mainEntityOfPage":"https://yuanzhen84.github.io/ai/daily/research-2026-11-23-V1.0/","author":{"@type":"Person","name":"朕有话说"},"publisher":{"@type":"Organization","name":"朕有话说"}}</script>
+</head>
+<body class="story-version version-flight">
+  <script>try{if(localStorage.getItem('zhen-reading')==='light')document.body.classList.add('light');var fs=localStorage.getItem('zhen-font-size');if(fs)document.body.dataset.fontSize=fs;}catch{}</script>
+  <div class="progress"></div>
+  <header>
+  <a class="brand" href="/">
+    <span class="brand-seal-wrap">
+      <picture>
+        <source srcset="/brand-emblem.webp?v=58c306db" type="image/webp">
+        <img class="seal-art" src="/brand-emblem.png?v=58c306db" alt="盘龙环绕朕字徽章" width="52" height="52" decoding="async">
+      </picture>
+    </span>
+    <span>朕有话说<small>ZHEN · AI OBSERVATORY</small></span>
+  </a>
+  <nav aria-label="主导航"><a href="/" class="">观测站</a><a href="/knowledge-map/" class="">知识星图</a><a href="/ai/" class="active">情报</a><a href="/#articles" class="">观点</a></nav>
+  <button class="header-companions" type="button" data-issue-count="66" aria-label="狸花妈妈与三花小猫，点击查看观测站签语" title="狸花妈妈与三花小猫">
+    <span class="living-art-box header-cats-box">
+      <picture class="living-art-fallback">
+        <source srcset="/cats-family.webp?v=94b9d587" type="image/webp">
+        <img src="/cats-family.png?v=94b9d587" alt="依偎在一起的狸花妈妈和三花小猫" width="88" height="58" decoding="async">
+      </picture>
+      <canvas class="living-art-canvas" data-living-art="cats" data-src="/cats-family.webp?v=94b9d587" aria-hidden="true"></canvas>
+    </span>
+    <span class="cat-whisper" aria-live="polite">已持续收录 66 期 AI 情报 · 喵</span>
+  </button>
+  <div class="header-tools">
+    <button class="theme-toggle header-theme" type="button" aria-label="切换为浅色阅读" title="切换为浅色阅读">☼</button>
+    <button class="search" type="button" aria-label="搜索内容">⌕ 搜索 <kbd>⌘ K</kbd></button>
+  </div>
+</header>
+  <main><section class="reading-head">
+  <div class="breadcrumb"><a href="/">观测站</a> / <a href="/ai/">AI 情报</a></div>
+  <div class="eyebrow">ZHEN / READING</div>
+  <h1>2026-11-23｜日报｜数据告警如何成为智能分析入口？</h1>
+  
+  <div class="card-pills" style="margin-top:14px"><a class="concept-chip" href="/knowledge-map/?concept=%E4%B8%8A%E4%B8%8B%E6%96%87%E6%B2%BB%E7%90%86">#上下文治理</a><a class="concept-chip" href="/knowledge-map/?concept=%E5%B7%A5%E5%85%B7%E5%8D%8F%E8%AE%AE">#工具协议</a><a class="concept-chip" href="/knowledge-map/?concept=%E6%95%B0%E6%8D%AE%E8%AF%AD%E4%B9%89">#数据语义</a></div>
+  <div class="reading-meta">
+    <span>2026-11-23 · 每日简报</span>
+    
+    <div class="reading-tools">
+      <button class="tool-btn quote-card-btn" type="button" data-quote-card data-quote-title="2026-11-23｜日报｜数据告警如何成为智能分析入口？" data-quote-text="今天最值得留意的一项变化发生在数据分析的第一步。过去，业务人员看到异常，往往要打开另一款工具，重新交代“哪项指标、哪个时段、为什么值得查”。Databricks SQL 在 11 月 23 日的更新里把调查入口放进了告警历史。" data-quote-meta="2026-11-23 · 每日简报" data-quote-date="2026-11-23" data-quote-url="/ai/daily/research-2026-11-23-V1.0/" data-quote-tags="上下文治理|工具协议|数据语义">✦ 金句卡</button>
+      <button id="toggle-font" class="tool-btn" type="button">字号: 中</button>
+      <button id="toggle-zen" class="tool-btn" type="button" aria-pressed="false">聚焦阅读</button>
+      <button class="theme-toggle" type="button">☼ 浅色阅读</button>
+    </div>
+  </div>
+</section>
+<div class="reading-layout">
+  <aside class="toc">
+    <div class="eyebrow">目录 / CONTENTS</div>
+    <a href="#section-1">本期判断</a><a href="#section-2">证据与分析</a><a href="#section-3">对产品和研发的启示</a><a href="#section-4">后续跟踪</a>
+    <div id="toc-remaining" class="toc-remaining"></div>
+  </aside>
+  <article>
+    <details class="mobile-toc"><summary>目录 / CONTENTS（4 节）</summary><nav aria-label="文章目录"><a href="#section-1">本期判断</a><a href="#section-2">证据与分析</a><a href="#section-3">对产品和研发的启示</a><a href="#section-4">后续跟踪</a></nav></details>
+    <div class="reader-note">来源于已归档的 AI 资讯任务。文中研判与实践建议为 AI 辅助分析，请结合原始来源阅读。</div>
+    <div class="prose"><h2 id="section-1">本期判断</h2>
+<p>今天最值得留意的一项变化发生在数据分析的第一步。过去，业务人员看到异常，往往要打开另一款工具，重新交代“哪项指标、哪个时段、为什么值得查”。Databricks SQL 在 11 月 23 日的更新里把调查入口放进了告警历史。启用相应 Beta 功能后，告警进入触发或错误状态会启动 Genie Code 调查，负责人可以回到这条告警查看。产品公告交代了调查如何开始，调查能否找到正确原因，还要看实际案例。<a href="https://docs.databricks.com/gcp/en/sql/release-notes/2026" rel="noopener noreferrer">Databricks SQL 发布说明</a></p>
+<h2 id="section-2">证据与分析</h2>
+<p><strong>开放数据平台的升级成本。</strong> Acceldata 当天公布 ODP 3.4.3.0，列出对新 Java、Python 运行时的支持，以及组件升级和 Apache SeaTunnel 集成。对手里有老作业的团队，一份可信的迁移说明应能回答哪些连接器可沿用、哪些任务必须改写、切换后由谁维护。版本公告给出了迁移路径，实际工作量仍取决于现有依赖。<a href="https://www.acceldata.io/blog/introducing-odp-3-4-3-0-key-updates-in-odp-3-3-6-6" rel="noopener noreferrer">Acceldata 工程公告</a></p>
+<p><strong>多 Agent 的规则能传多远？</strong> 一项当天发布的研究审计了一个系统中的 84 条监督规则。作者报告，39 条只存在于自然语言指令中，从主 Agent 传给工作 Agent 的 23 项要求里，19 项缺少可执行检查。这组数字只适用于该实现。它留下了一个值得用于审读其他案例的问题：任务日志能展示执行过程，哪份记录能进一步说明某条业务约束确实在关键步骤生效？<a href="https://discuss.huggingface.co/t/research-release-formalize-or-lose-it-experimental-results-on-executable-oversight-in-agent-swarms/192381" rel="noopener noreferrer">作者发布及研究材料</a></p>
+<p><strong>商业信号与既有部署条件。</strong> CrowdStrike 在 11 月 23 日财报中披露，保护企业 Agent 的 Falcon Guardian 在季度结束后、上线首年内超过一亿美元年化经常性收入。可继续追踪客户把哪些控制列为单独采购项。另一条较早的工程背景来自 Google Workspace，其开发者公告要求自 11 月 11 日起，调用相关 MCP 服务的 OAuth 客户端标记为 Agent 用途。前者是厂商披露的收入口径，后者是会直接影响集成的配置要求。<a href="https://www.sec.gov/Archives/edgar/data/1535527/000153552726000035/crwd-20261123xex991.htm" rel="noopener noreferrer">SEC 财报附件</a> · <a href="https://developers.google.com/workspace/release-notes" rel="noopener noreferrer">Google Workspace 开发者公告</a></p>
+<h2 id="section-3">对产品和研发的启示</h2>
+<p><strong>对数据产品的启示。</strong> 评价一个智能入口，可以从用户已经付出的那一步开始。假设运营人员刚看到某地区宽带业务指标下滑，下一屏最有价值的信息往往是地区、指标口径和对比周期。如果三项都要重填，更强的模型也难以弥补这段重复劳动。反过来，若系统带错指标，自动生成的流畅解释会放大误解。两种情况值得在阅读客户案例时分别留意。</p>
+<h2 id="section-4">后续跟踪</h2>
+<p>跟踪后续公开案例能否还原告警触发时带入的指标、地区和时间窗口，以及使用者纠正上下文的成本。</p>
+</div>
+    <div class="ai-share-bar">
+    <span>研究工具 · 快速引用或带入 AI 深入讨论</span>
+    <div class="ai-share-actions">
+      <button id="copy-citation" class="tool-btn" type="button">复制 Markdown 引用</button>
+      <button id="copy-ai-context" class="tool-btn" type="button">✦ 复制给 AI 追问</button>
+    </div>
+  </div>
+    <nav class="issue-nav" aria-label="相邻期次"><a class="nav-prev" href="/ai/daily/2026-11-22/"><small>← 上一期 · 2026-11-22</small><span>2026-11-22｜日报｜语音模型更新后，已有应用要改多少接入代码？</span></a><a class="nav-next" href="/ai/daily/2026-11-24/"><small>下一期 · 2026-11-24 →</small><span>2026-11-24｜日报｜运营商最希望 AI 先改善哪一段网络作业？</span></a></nav>
+    
+    <section class="related-box">
+        <h3>相关阅读与延伸讨论</h3>
+        <div class="related-list"><a class="related-item" href="/articles/aa304abef646ca42/">
+          <small>相关讨论 · 上下文治理 / 工具协议 · 2026-10-09</small>
+          <strong>导读：为什么现在必须认真学习 Claude Code ↗</strong>
+        </a><a class="related-item" href="/ai/daily/2026-12-22/">
+          <small>相关讨论 · 工具协议 / 数据语义 · 2026-12-22</small>
+          <strong>2026-12-22｜日报｜贷款合同改了，哪一季的杠杆率要重算？ ↗</strong>
+        </a><a class="related-item" href="/articles/2e7eca7a746ab8ae/">
+          <small>相关讨论 · 上下文治理 / 工具协议 · 2026-10-09</small>
+          <strong>为什么团队应该从 CLAUDE.md 开始 ↗</strong>
+        </a></div>
+      </section>
+    <div class="issue-end">
+      <a href="/ai/">浏览全部情报 ↗</a>
+      <a href="/knowledge-map/">在知识星图中探索 ↗</a>
+      <a href="/#articles">阅读观点文章 ↗</a>
+    </div>
+  </article>
+</div></main>
+  <footer class="family-footer">
+  <div class="footer-copy">
+    <span>© 2026 朕有话说 · 观前沿，积所学，言所思。</span>
+    <div class="footer-links">
+      <a href="/ai/">AI 情报归档 ↗</a>
+      <a href="/topics/">主题与概念 ↗</a>
+      <a href="/knowledge-map/">知识星图 2.0 ↗</a>
+      <a href="/rss.xml">RSS 订阅 ↗</a>
+    </div>
+  </div>
+  <div class="living-art-box footer-scene-box">
+    <picture class="living-art-fallback">
+      <source srcset="/mother-cats-footer.webp?v=991c6886" type="image/webp">
+      <img class="footer-family-scene" src="/mother-cats-footer.png?v=991c6886" alt="妈妈坐在长凳上，轻抚狸花妈妈，三花小猫依偎在身旁" width="320" height="214" loading="lazy" decoding="async">
+    </picture>
+    <canvas class="living-art-canvas footer-family-canvas" data-living-art="footer" data-lazy="true" data-src="/mother-cats-footer.webp?v=991c6886" aria-hidden="true"></canvas>
+  </div>
+</footer>
+  <div id="hover-preview" role="tooltip" aria-hidden="true"></div>
+  <dialog id="search-dialog" aria-label="全站命令与全文搜索">
+    <div class="search-head">
+      <span id="search-meta" class="search-meta">全文搜索文章、主题或期刊 · 输入 &gt; 执行快捷命令</span>
+      <button id="close-search" type="button" aria-label="关闭搜索">关闭 ×</button>
+    </div>
+    <input id="search-input" type="search" aria-label="搜索关键词或命令" placeholder="输入关键词全文检索，或输入 > 查看快捷命令…">
+    <div class="search-shortcuts" aria-label="快捷入口">
+      <button type="button" data-search-preset=">">&gt; 快捷命令</button>
+      <button type="button" data-search-preset="数据语义">#数据语义</button>
+      <button type="button" data-search-preset="权限与授权">#权限与授权</button>
+      <button type="button" data-search-preset="交付复用">#交付复用</button>
+      <button type="button" data-search-preset="Claude Code">Claude Code</button>
+    </div>
+    <div id="search-results"></div>
+  </dialog>
+  <dialog id="quote-poster-dialog" class="poster-dialog" aria-label="导出玄黑哑金金句海报">
+    <div class="poster-head">
+      <div>
+        <span class="eyebrow">ZHEN QUOTE POSTER</span>
+        <strong class="poster-head-title">玄黑哑金金句海报</strong>
+      </div>
+      <button id="close-poster" type="button" aria-label="关闭海报弹窗">关闭 ×</button>
+    </div>
+    <div class="poster-body">
+      <div class="poster-preview-wrap">
+        <canvas id="quote-poster-canvas" width="1080" height="1440"></canvas>
+      </div>
+      <div class="poster-controls">
+        <label class="poster-field">
+          <span>金句正文（支持先划选文中段落再点击生成，或直接编辑）</span>
+          <textarea id="poster-quote-input" rows="4" maxlength="220"></textarea>
+        </label>
+        <div class="poster-theme-row" role="group" aria-label="海报版式切换">
+          <button type="button" class="tool-btn is-active" data-poster-theme="dark">玄黑哑金</button>
+          <button type="button" class="tool-btn" data-poster-theme="light">宣纸古籍</button>
+        </div>
+        <div class="poster-actions">
+          <button type="button" class="primary" id="poster-download">下载高清 PNG <span>↓</span></button>
+          <button type="button" class="tool-btn" id="poster-copy">复制图片</button>
+        </div>
+        <div class="poster-status" id="poster-status" aria-live="polite">1080 × 1440 高清竖版海报 · 纯本地零延迟生成</div>
+      </div>
+    </div>
+  </dialog>
+  <script src="/site.js?v=589c6a95" defer></script>
+  <script src="/living-art.js?v=b70c1dac" defer></script>
+</body>
+</html>
