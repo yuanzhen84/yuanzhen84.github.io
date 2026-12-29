@@ -6,7 +6,15 @@
   <atom:link href="https://yuanzhen84.github.io/rss.xml" rel="self" type="application/rss+xml" />
   <description>个人 AI 前沿观测、技术积累与观点分享：每日 AI 情报、每周研究、月度学报与工程实践长文。</description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 28 Dec 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 00:00:00 GMT</lastBuildDate>
+  <item>
+    <title>2026-12-29｜日报｜任务一直显示运行中，为什么不宜马上重试？</title>
+    <link>https://yuanzhen84.github.io/ai/daily/2026-12-29/</link>
+    <guid isPermaLink="true">https://yuanzhen84.github.io/ai/daily/2026-12-29/</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <category>每日简报</category>
+    <description>作业一直显示“运行中”，可能是计算还没结束，也可能是负责记录进度的数据库已经写不进去。后一种情况下，集中重试会让更多任务争抢同一批连接。值班人员要先弄清上一次执行走到了哪里，尤其是下游有没有收到结果。</description>
+  </item>
   <item>
     <title>2026-12-28｜日报｜收件箱只查两次数据库，为什么还要看最后一条消息？</title>
     <link>https://yuanzhen84.github.io/ai/daily/2026-12-28/</link>
@@ -238,14 +246,6 @@
     <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     <category>每日简报</category>
     <description>两个账户都换过设备、修改过联系信息并办理过业务，关系图上看起来几乎一样。对客户服务团队而言，几分钟内连续变化与半年内逐步完成的操作，处置优先级却可能相差很大。图分析若只保留“发生过”，会丢掉最有解释力的差别。</description>
-  </item>
-  <item>
-    <title>2026-12-03｜日报｜合同进了知识图，为什么还得回到原文找例外？</title>
-    <link>https://yuanzhen84.github.io/ai/daily/2026-12-03/</link>
-    <guid isPermaLink="true">https://yuanzhen84.github.io/ai/daily/2026-12-03/</guid>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    <category>每日简报</category>
-    <description>业务问的是“今天能不能给这家分公司用集团折扣”，抽取器给出的却是“集团与供应商签了合同”。两句话之间隔着适用主体、例外条款和生效时间。文档转图最值得投入的环节，是让一线能够指出哪一段话支持了本次判断，并有地方纠正它。</description>
   </item>
 </channel>
 </rss>

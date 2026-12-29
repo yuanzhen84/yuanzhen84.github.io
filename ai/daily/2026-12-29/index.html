@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>2026-12-29｜日报｜任务一直显示运行中，为什么不宜马上重试？ · 朕有话说</title>
+  <meta name="description" content="作业一直显示“运行中”，可能是计算还没结束，也可能是负责记录进度的数据库已经写不进去。后一种情况下，集中重试会让更多任务争抢同一批连接。值班人员要先弄清上一次执行走到了哪里，尤其是下游有没有收到结果。">
+  <link rel="canonical" href="https://yuanzhen84.github.io/ai/daily/2026-12-29/">
+  <meta property="og:site_name" content="朕有话说">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="2026-12-29｜日报｜任务一直显示运行中，为什么不宜马上重试？ · 朕有话说">
+  <meta property="og:description" content="作业一直显示“运行中”，可能是计算还没结束，也可能是负责记录进度的数据库已经写不进去。后一种情况下，集中重试会让更多任务争抢同一批连接。值班人员要先弄清上一次执行走到了哪里，尤其是下游有没有收到结果。">
+  <meta property="og:url" content="https://yuanzhen84.github.io/ai/daily/2026-12-29/">
+  <meta property="og:image" content="https://yuanzhen84.github.io/og-cover.jpg?v=9ee4f73c">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2026-12-29｜日报｜任务一直显示运行中，为什么不宜马上重试？ · 朕有话说">
+  <meta name="twitter:description" content="作业一直显示“运行中”，可能是计算还没结束，也可能是负责记录进度的数据库已经写不进去。后一种情况下，集中重试会让更多任务争抢同一批连接。值班人员要先弄清上一次执行走到了哪里，尤其是下游有没有收到结果。">
+  <meta name="twitter:image" content="https://yuanzhen84.github.io/og-cover.jpg?v=9ee4f73c">
+  <link rel="alternate" type="application/rss+xml" title="朕有话说 · RSS" href="/rss.xml">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png">
+  <link rel="stylesheet" href="/style.css?v=aef62193">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"2026-12-29｜日报｜任务一直显示运行中，为什么不宜马上重试？","description":"作业一直显示“运行中”，可能是计算还没结束，也可能是负责记录进度的数据库已经写不进去。后一种情况下，集中重试会让更多任务争抢同一批连接。值班人员要先弄清上一次执行走到了哪里，尤其是下游有没有收到结果。","datePublished":"2026-12-29","inLanguage":"zh-CN","mainEntityOfPage":"https://yuanzhen84.github.io/ai/daily/2026-12-29/","author":{"@type":"Person","name":"朕有话说"},"publisher":{"@type":"Organization","name":"朕有话说"}}</script>
+</head>
+<body class="story-version version-flight">
+  <script>try{if(localStorage.getItem('zhen-reading')==='light')document.body.classList.add('light');var fs=localStorage.getItem('zhen-font-size');if(fs)document.body.dataset.fontSize=fs;}catch{}</script>
+  <div class="progress"></div>
+  <header>
+  <a class="brand" href="/">
+    <span class="brand-seal-wrap">
+      <picture>
+        <source srcset="/brand-emblem.webp?v=58c306db" type="image/webp">
+        <img class="seal-art" src="/brand-emblem.png?v=58c306db" alt="盘龙环绕朕字徽章" width="52" height="52" decoding="async">
+      </picture>
+    </span>
+    <span>朕有话说<small>ZHEN · AI OBSERVATORY</small></span>
+  </a>
+  <nav aria-label="主导航"><a href="/" class="">观测站</a><a href="/knowledge-map/" class="">知识星图</a><a href="/ai/" class="active">情报</a><a href="/#articles" class="">观点</a></nav>
+  <button class="header-companions" type="button" data-issue-count="67" aria-label="狸花妈妈与三花小猫，点击查看观测站签语" title="狸花妈妈与三花小猫">
+    <span class="living-art-box header-cats-box">
+      <picture class="living-art-fallback">
+        <source srcset="/cats-family.webp?v=94b9d587" type="image/webp">
+        <img src="/cats-family.png?v=94b9d587" alt="依偎在一起的狸花妈妈和三花小猫" width="88" height="58" decoding="async">
+      </picture>
+      <canvas class="living-art-canvas" data-living-art="cats" data-src="/cats-family.webp?v=94b9d587" aria-hidden="true"></canvas>
+    </span>
+    <span class="cat-whisper" aria-live="polite">已持续收录 67 期 AI 情报 · 喵</span>
+  </button>
+  <div class="header-tools">
+    <button class="theme-toggle header-theme" type="button" aria-label="切换为浅色阅读" title="切换为浅色阅读">☼</button>
+    <button class="search" type="button" aria-label="搜索内容">⌕ 搜索 <kbd>⌘ K</kbd></button>
+  </div>
+</header>
+  <main><section class="reading-head">
+  <div class="breadcrumb"><a href="/">观测站</a> / <a href="/ai/">AI 情报</a></div>
+  <div class="eyebrow">ZHEN / READING</div>
+  <h1>2026-12-29｜日报｜任务一直显示运行中，为什么不宜马上重试？</h1>
+  
+  <div class="card-pills" style="margin-top:14px"><a class="concept-chip" href="/knowledge-map/?concept=%E6%9D%83%E9%99%90%E4%B8%8E%E6%8E%88%E6%9D%83">#权限与授权</a><a class="concept-chip" href="/knowledge-map/?concept=%E5%B7%A5%E5%85%B7%E5%8D%8F%E8%AE%AE">#工具协议</a><a class="concept-chip" href="/knowledge-map/?concept=%E4%BA%A4%E4%BB%98%E5%A4%8D%E7%94%A8">#交付复用</a></div>
+  <div class="reading-meta">
+    <span>2026-12-29 · 每日简报</span>
+    
+    <div class="reading-tools">
+      <button class="tool-btn quote-card-btn" type="button" data-quote-card data-quote-title="2026-12-29｜日报｜任务一直显示运行中，为什么不宜马上重试？" data-quote-text="作业一直显示“运行中”，可能是计算还没结束，也可能是负责记录进度的数据库已经写不进去。后一种情况下，集中重试会让更多任务争抢同一批连接。值班人员要先弄清上一次执行走到了哪里，尤其是下游有没有收到结果。" data-quote-meta="2026-12-29 · 每日简报" data-quote-date="2026-12-29" data-quote-url="/ai/daily/2026-12-29/" data-quote-tags="权限与授权|工具协议|交付复用">✦ 金句卡</button>
+      <button id="toggle-font" class="tool-btn" type="button">字号: 中</button>
+      <button id="toggle-zen" class="tool-btn" type="button" aria-pressed="false">聚焦阅读</button>
+      <button class="theme-toggle" type="button">☼ 浅色阅读</button>
+    </div>
+  </div>
+</section>
+<div class="reading-layout">
+  <aside class="toc">
+    <div class="eyebrow">目录 / CONTENTS</div>
+    <a href="#section-1">本期判断</a><a href="#section-2">证据与分析</a><a href="#section-3">对产品和研发的启示</a><a href="#section-4">后续跟踪</a>
+    <div id="toc-remaining" class="toc-remaining"></div>
+  </aside>
+  <article>
+    <details class="mobile-toc"><summary>目录 / CONTENTS（4 节）</summary><nav aria-label="文章目录"><a href="#section-1">本期判断</a><a href="#section-2">证据与分析</a><a href="#section-3">对产品和研发的启示</a><a href="#section-4">后续跟踪</a></nav></details>
+    <div class="reader-note">来源于已归档的 AI 资讯任务。文中研判与实践建议为 AI 辅助分析，请结合原始来源阅读。</div>
+    <div class="prose"><h2 id="section-1">本期判断</h2>
+<p>作业一直显示“运行中”，可能是计算还没结束，也可能是负责记录进度的数据库已经写不进去。后一种情况下，集中重试会让更多任务争抢同一批连接。值班人员要先弄清上一次执行走到了哪里，尤其是下游有没有收到结果。</p>
+<p>今天的三条快讯分别涉及助手的授权、操作界面的设计和软件版本的交付。它们都影响同一个交接问题，接班的人凭什么决定下一步可以做什么？</p>
+<h2 id="section-2">证据与分析</h2>
+<h3>今日技术深读｜当记录进度的数据库先撑不住</h3>
+<p>12 月 28 日，AWS 在 <a href="https://aws.amazon.com/blogs/big-data/monitor-amazon-mwaa-database-health-using-amazon-cloudwatch/" rel="noopener noreferrer">Amazon MWAA 数据库健康监控指南</a> 中展示了一次连接数骤增的过程。演示使用的是 mw1.small 测试环境。文章解释了工作流为什么会在业务计算之外遇到瓶颈，也给出了如何从监控图上辨认压力累积的例子。它没有提供真实客户的故障发生率。</p>
+<p>在这个托管的 Apache Airflow 环境里，调度器负责安排工作，执行进程负责跑任务，网页供人查看和操作。三者都要用到存放元数据的 Aurora PostgreSQL 数据库。业务数据可以在其他地方处理，某个任务是否已经开始、执行到了哪一步，仍需要这套公共记录来协调。</p>
+<p>假设早上八点，六个部门同时生成报表。每张表又拆成多个分区并行处理。昨天失败的任务也恰好在这一刻自动重试。每个部门只看到自己多启动了几项作业，数据库看到的却是许多连接一起涌入。即使每项计算所需的时间没有增长，记录进度的环节也可能先排起队。</p>
+<p><strong>第一处值得看的变化是连接和内存有没有同时向相反方向走。</strong> 按 AWS 给出的演示，连接迅速增加时，可用内存随之下降。随后处理器利用率和写入延迟可能上升，调度器难以及时提交状态变化。严重时数据库引擎可能重启，恢复期间连管理页面也可能暂时失去响应。只盯着页面最后一次刷新时间，很容易把这段过程误读成所有作业同时卡在计算阶段。</p>
+<p>看图时还得把读写实例分开。AWS 按环境和数据库角色提供指标。若关心的是状态为什么迟迟写不进去，应该先看写入实例在同一时间段内的连接、内存和写入延迟。把它与读取实例的数字混到一起，可能让一端的压力被另一端的余量掩盖。反过来，连接增加后内存仍有余量，写入也很平稳，就应继续查具体任务在等什么，不能凭一条上升曲线认定数据库已经过载。</p>
+<p><strong>第二处更容易误判的地方，是把任务状态当成业务结果。</strong> 假设一份客户通知名单已经送到渠道，渠道也已接收，只是调度系统没能及时保存这一步的结果。此时重新跑一遍任务，取决于渠道如何识别重复请求，可能得到原回执，也可能生成第二个批次。这个例子是对业务后果的推演，AWS 的演示没有报告重复发送事件。</p>
+<p>可以把当班人员要查的证据分成三份。先找这次运行的编号和最后成功记录，再找交付物是否完整，最后到接收方按业务批次查回执。三份记录可能指向三个不同的时间点。若文件已经写完而接收方尚未收到，就从交付步骤恢复。若接收方已经确认，优先补齐本地记录。若请求已经发出却查不到回执，先保留待核状态，交给能核实渠道结果的人。</p>
+<p>这里有个反例。某些任务只在独立位置生成可替换的临时报表，旧结果没有交给外部系统，也不会被其他流程读到。此时逐项向人确认可能比重新生成还慢。在数据库压力已回落、确定旧任务不会继续写入的前提下，可以让这类任务小批恢复。对涉及客户触达或实际扣费的动作，判断依据就要严格得多。</p>
+<p><strong>怎样减少下一次集中重试？</strong> 若尖峰总出现在整点，先比较各部门的交付截止时间，把不依赖同一时刻数据的作业错开。若业务必须在一个狭窄窗口内完成，错峰会直接挤占交付时间，就要比较限制并行度与增加容量的代价。前者可能延长队列等待，后者需要持续付费。若尖峰主要来自失败后的反复重试，先调整重试节奏，才能看清平时真正需要多少容量。</p>
+<h3>多源信号雷达</h3>
+<ul>
+<li>【技术文档】西班牙电信 12 月 28 日刊文讨论智能体身份管理，提出限定自主行动范围并保留责任追踪记录。<a href="https://www.telefonica.com/en/communication-room/blog/blog-ai-agents-non-human-identities-cybersecurity/" rel="noopener noreferrer">原文</a>｜给助手开放任务查询和允许它重新提交业务请求，可以分别授权。｜归类依据：运营商对智能体行动权限的分析</li>
+<li>【生产复盘】Meta 工程团队 12 月 28 日回顾 Astryx 开源后的社区反馈，说明如何围绕人和智能体共同创建界面的需求调整设计系统。<a href="https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/" rel="noopener noreferrer">工程回顾</a>｜设计运维界面时，可把状态来源、更新时间与操作后果一并放入组件，实际效果仍需观察。｜归类依据：工程团队对设计系统维护过程的复盘</li>
+<li>【产品发布】Hermes Agent 1.1.2 的说明标注 12 月 27 日，GitHub 于北京时间 28 日发布，合并了上版以来的 343 项变更请求，覆盖桌面、命令行和云端等渠道。<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2" rel="noopener noreferrer">版本记录</a>｜复查失败任务时要记录实际运行版本，不能从统一发布日推断各端已经完成升级。｜归类依据：智能体工具多渠道交付</li>
+</ul>
+<h2 id="section-3">对产品和研发的启示</h2>
+<p>值班页面可以先做一项调整，把“上次收到进度”和“下游最后确认”放在同一行。若前者停在八点零三分，后者已经在八点零五分确认接收，接班人员就知道先补查哪一段。若下游没有提供查询接口，也应直接说明无法核实，避免让空白看起来像从未执行。</p>
+<p>再给批量恢复加一道简单的检查。先挑一项能安全重复的工作，观察状态能否及时写回、队列是否开始缩短。若恢复少量任务就再次出现连接上冲和写入变慢，继续扩大并发只会增加排查难度。至于每次恢复多少，应该参考本环境正常时段的记录，不能直接照搬小型演示环境的告警线。</p>
+<h2 id="section-4">后续跟踪</h2>
+<ol>
+<li>连接增长通常能比业务延迟提前多久出现？需要将多个工作日的连接数、可用内存、写入延迟和首个逾期任务按同一时间轴对齐。</li>
+<li>哪些人工重试实际只需要补回执？需要逐批核对原请求编号、接收方确认时间、重复提交次数和最终交付结果。</li>
+</ol>
+</div>
+    <div class="ai-share-bar">
+    <span>研究工具 · 快速引用或带入 AI 深入讨论</span>
+    <div class="ai-share-actions">
+      <button id="copy-citation" class="tool-btn" type="button">复制 Markdown 引用</button>
+      <button id="copy-ai-context" class="tool-btn" type="button">✦ 复制给 AI 追问</button>
+    </div>
+  </div>
+    <nav class="issue-nav" aria-label="相邻期次"><a class="nav-prev" href="/ai/daily/2026-12-28/"><small>← 上一期 · 2026-12-28</small><span>2026-12-28｜日报｜收件箱只查两次数据库，为什么还要看最后一条消息？</span></a><div></div></nav>
+    
+    <section class="related-box">
+        <h3>相关阅读与延伸讨论</h3>
+        <div class="related-list"><a class="related-item" href="/ai/daily/2026-12-02/">
+          <small>相关讨论 · 权限与授权 / 工具协议 · 2026-12-02</small>
+          <strong>2026-12-02｜日报｜企业说要把三成预算投向AI和5G，平台能拿到多少？ ↗</strong>
+        </a><a class="related-item" href="/ai/daily/2026-11-29/">
+          <small>相关讨论 · 权限与授权 / 工具协议 · 2026-11-29</small>
+          <strong>2026-11-29｜日报｜MCP连接成功为何不等于业务操作已获授权？ ↗</strong>
+        </a><a class="related-item" href="/ai/daily/2026-12-12/">
+          <small>相关讨论 · 权限与授权 / 交付复用 · 2026-12-12</small>
+          <strong>2026-12-12｜日报｜只重跑失败步骤，怎样知道已完成的结果还能用？ ↗</strong>
+        </a></div>
+      </section>
+    <div class="issue-end">
+      <a href="/ai/">浏览全部情报 ↗</a>
+      <a href="/knowledge-map/">在知识星图中探索 ↗</a>
+      <a href="/#articles">阅读观点文章 ↗</a>
+    </div>
+  </article>
+</div></main>
+  <footer class="family-footer">
+  <div class="footer-copy">
+    <span>© 2026 朕有话说 · 观前沿，积所学，言所思。</span>
+    <div class="footer-links">
+      <a href="/ai/">AI 情报归档 ↗</a>
+      <a href="/topics/">主题与概念 ↗</a>
+      <a href="/knowledge-map/">知识星图 2.0 ↗</a>
+      <a href="/rss.xml">RSS 订阅 ↗</a>
+    </div>
+  </div>
+  <div class="living-art-box footer-scene-box">
+    <picture class="living-art-fallback">
+      <source srcset="/mother-cats-footer.webp?v=991c6886" type="image/webp">
+      <img class="footer-family-scene" src="/mother-cats-footer.png?v=991c6886" alt="妈妈坐在长凳上，轻抚狸花妈妈，三花小猫依偎在身旁" width="320" height="214" loading="lazy" decoding="async">
+    </picture>
+    <canvas class="living-art-canvas footer-family-canvas" data-living-art="footer" data-lazy="true" data-src="/mother-cats-footer.webp?v=991c6886" aria-hidden="true"></canvas>
+  </div>
+</footer>
+  <div id="hover-preview" role="tooltip" aria-hidden="true"></div>
+  <dialog id="search-dialog" aria-label="全站命令与全文搜索">
+    <div class="search-head">
+      <span id="search-meta" class="search-meta">全文搜索文章、主题或期刊 · 输入 &gt; 执行快捷命令</span>
+      <button id="close-search" type="button" aria-label="关闭搜索">关闭 ×</button>
+    </div>
+    <input id="search-input" type="search" aria-label="搜索关键词或命令" placeholder="输入关键词全文检索，或输入 > 查看快捷命令…">
+    <div class="search-shortcuts" aria-label="快捷入口">
+      <button type="button" data-search-preset=">">&gt; 快捷命令</button>
+      <button type="button" data-search-preset="数据语义">#数据语义</button>
+      <button type="button" data-search-preset="权限与授权">#权限与授权</button>
+      <button type="button" data-search-preset="交付复用">#交付复用</button>
+      <button type="button" data-search-preset="Claude Code">Claude Code</button>
+    </div>
+    <div id="search-results"></div>
+  </dialog>
+  <dialog id="quote-poster-dialog" class="poster-dialog" aria-label="导出玄黑哑金金句海报">
+    <div class="poster-head">
+      <div>
+        <span class="eyebrow">ZHEN QUOTE POSTER</span>
+        <strong class="poster-head-title">玄黑哑金金句海报</strong>
+      </div>
+      <button id="close-poster" type="button" aria-label="关闭海报弹窗">关闭 ×</button>
+    </div>
+    <div class="poster-body">
+      <div class="poster-preview-wrap">
+        <canvas id="quote-poster-canvas" width="1080" height="1440"></canvas>
+      </div>
+      <div class="poster-controls">
+        <label class="poster-field">
+          <span>金句正文（支持先划选文中段落再点击生成，或直接编辑）</span>
+          <textarea id="poster-quote-input" rows="4" maxlength="220"></textarea>
+        </label>
+        <div class="poster-theme-row" role="group" aria-label="海报版式切换">
+          <button type="button" class="tool-btn is-active" data-poster-theme="dark">玄黑哑金</button>
+          <button type="button" class="tool-btn" data-poster-theme="light">宣纸古籍</button>
+        </div>
+        <div class="poster-actions">
+          <button type="button" class="primary" id="poster-download">下载高清 PNG <span>↓</span></button>
+          <button type="button" class="tool-btn" id="poster-copy">复制图片</button>
+        </div>
+        <div class="poster-status" id="poster-status" aria-live="polite">1080 × 1440 高清竖版海报 · 纯本地零延迟生成</div>
+      </div>
+    </div>
+  </dialog>
+  <script src="/site.js?v=589c6a95" defer></script>
+  <script src="/living-art.js?v=b70c1dac" defer></script>
+</body>
+</html>
